@@ -1,0 +1,6 @@
+.cache/
+.venv/
+__pycache__/
+*.sqlite
+*.sqlite.gz
+.DS_Store

@@ -1,0 +1,59 @@
+source_id,source_sheet,source_row,note,text
+dwp_fraud26,Notes,4,note 1,"A number of cases are removed from the headline overpayment estimates and categorised as 'Inconclusive', due to a review not being completed.  In Financial Year Ending (FYE) 2026, these cases are estimated to have a total monetary value of £1,100m (Universal Credit £410m, Housing Benefit £220m, Pension Credit £120m, State Pension £100m, Personal Independence Payment £100m, Attendance Allowance £70m, Employment Support Allowance £40m, Carer’s Allowance £30m, Disability Living Allowance £20m, Jobseeker’s Allowance rounded to £0m). For Attendance Allowance, Employment and Support Allowance and Carer's Allowance, the percentages of inconclusive cases found in FYE 2022, FYE 2023 and FYE 2025 respectively have been rolled forward and applied to the FYE 2026 expenditure for each benefit.  For more information, please see section 3.5.1.3 of the Background Information and Methodology note."
+dwp_fraud26,Notes,5,note 2,"From FYE 2023 onwards, estimates that were previously published as Claimant Error underpayments within the fraud and error statistics have been reclassified and will be published separately as estimates of Unfulfilled Eligibility (https://www.gov.uk/government/collections/unfulfilled-eligibility-in-the-benefit-system). As a result, they no longer appear in any breakdown of Underpayments. Their removal has also meant that they are no longer netted off overpayments.
+
+For more information, please see section 1.2 the Background Information and Methodology note."
+dwp_fraud26,Notes,6,note 3,"There have been small methodology changes made this year, and an issue spotted with State Pension expenditure used in FYE 2025.  Due to these revisions we have updated the FYE 2025 figures for the All benefits total monetary amounts, Universal Credit rates and monetary amounts, State Pension monetary amounts and Unreviewed rates and monetary amounts.
+
+For more information on these changes, please see section 1.8 of the Background Information and Methodology note."
+dwp_fraud26,Notes,7,note 4,"FYE 2022 was the first full measurement of State Pension (SP) since FYE 2006. In the years between, Official Error estimates were derived from a continuous measurement exercise, and fraud and claimant error estimates were based on the rates found in FYE 2006, with the relevant financial year's expenditure applied to provide the most up-to-date monetary values for SP fraud and error."
+dwp_fraud26,Notes,8,note 5,"Certain cases are removed from the headline overpayment estimates for Disability Living Allowance (DLA), Personal Independence Payment (PIP) and Attendance Allowance (AA).  These are cases where the claimant is assessed as having such a gradual improvement in their functional needs that they could not reasonably be expected to know when to report it. Based on Financial Year Ending (FYE) 2026 expenditure, the excluded DLA figure is now estimated to be £80m (£50m, £100m)   and the excluded AA figure is estimated to be £50m (£0m, £160m). The excluded PIP figure is estimated to be £1,030m (£800m, £1,280m) for FYE 2026. The numbers in brackets are 95% confidence intervals. For more information, please see section 3.5.1.12.1 of the Background Information and Methodology note."
+dwp_fraud26,Notes,9,note 6,Income Support cases are no longer stratified by client group. Totals for Lone Parents and Disabled and Others cannot be produced from Financial Year Ending (FYE) 2014 onwards.
+dwp_fraud26,Notes,10,note 7,Monetary values associated with Incapacity Benefit are displayed as zeros due to rounding.
+dwp_fraud26,Notes,11,note 8,"Interdependencies is the knock-on effect of disability benefit  fraud and error on DWP Benefits, where receipt of DLA or Personal Independence Payment is a qualifying condition. It is only included for overpayments."
+dwp_fraud26,Notes,12,note 9,"There was a change to Winter Fuel Payments this year, which are now no longer paid through Pension Credit. This has caused an increase in the expenditure within this category and has meant we have reverted the proxy measure that was used to estimate the monetary amount over and underpaid on Winter Fuel Payments back to what it was in FYE 2024. For more information on this change, please see section 1.8 of the Background Information and Methodology note.
+
+The Fraud and Error lines for benefits never reviewed should not be compared year on year due to the benefits that make up this line changing over time.
+
+Examples of previous changes to the unreviewed benefit line: Cost of Living Payments were included in the Unreviewed line in only FYE 2023 and FYE 2024. Attendance Allowance was included up until FYE 2021 after which it became a measured benefit. Social Fund fraud and error was included in Unreviewed (excluding Council Tax Benefit) until Financial Year Ending (FYE) 2015, when the expenditure was excluded from these estimates."
+dwp_fraud26,Notes,13,note 10,"A new legislation ruling for Personal Independence Payment means that some claimants may qualify for higher benefit awards than they were given at their assessment. Cases categorised since August 2018 will include this judgement, which means that prior to Financial Year Ending (FYE) 2020 we may be underestimating Official Error underpayments."
+dwp_fraud26,Notes,14,note 11,"There have been small methodology changes made this year.  Due to these changes we have revised the FYE 2025 net incorrectness figures for Universal Credit.
+
+For more information on these changes, please see section 1.8 of the Background Information and Methodology note."
+dwp_fraud26,Notes,15,note 12,Estimates of caseload incorrectness refer to the average proportion or number of claims incorrect at any one time. Estimates do not refer to the total number of individual claims that were incorrect during the year.
+dwp_fraud26,Notes,16,note 13,"From FYE 2022, all cases which only have an error value of 10p or less are removed from the headline measure and are placed in the de minimis line."
+dwp_fraud26,Notes,17,note 14,"Total incorrectness figures are less than the sum of fraud, claimant error and official error incorrectness because some cases are incorrect for more than one reason."
+dwp_fraud26,Notes,18,note 15,"Net loss is calculated by subtracting the overpayment debt that was recovered in that year (which includes recoveries relating to overpayments from previous years) from the monetary value of fraud and error overpayment estimates for that year. The fraud and error overpayments are estimates based on sample data, whereas the recoveries are actual amounts recovered.
+
+The last measured dates for each benefit are specified on the tables; the review periods do not align with the debt recovery periods for the Financial Year Ending (FYE) 2026 estimates. The Housing Benefit Recoveries and Fraud uses the latest four quarters of recoveries data which covers the period October 2024 to September 2025 .
+
+For some benefits the value of the recoveries may exceed the overpayment amount, for example Income Support. This occurs as most of the recoveries relate to overpayments made in previous years when the expenditure was much higher.
+
+For some benefits the net loss figure is similar to the overpayments. This normally occurs as the expenditure for the benefit is increasing and recoveries relate to overpayments made in previous years when the expenditure was much lower.
+
+Note that some recoveries made by DWP are not included in our net loss estimate as they do not relate to our fraud and error reporting (mainly recoveries of tax credits and of benefit advances).  Information on total recoveries made by DWP are included in the Annual Report and Accounts each year, usually published in late June or early July."
+dwp_fraud26,Notes,19,note 16,"In recent years we have updated the methodology for calculating the monetary value of fraud and error (MVFE) and have restated historic figures to ensure fair comparisons. Although we updated the MVFE figures for FYE 2019, 2020, 2021 and 2022 within our main MVFE tables (tables 1 and 2), we did not revise the corresponding net loss table, including the net loss percentage. Most of these revisions are minor, with most of the cells affected being components of net loss - including the MVFE figures shown in tables 1 and 2.
+
+In table 14, the full list of benefits which had incorrect MVFE figures in the years listed above (and thus were different to tables 1 and 2) are All Benefit total, Universal Credit, State Pension, Personal Independence Payments, Housing Benefit, Pension Credit, Employment and Support Allowance, Carer’s Allowance and Jobseeker’s Allowance.
+
+The net loss central estimates that were impacted were: All Benefit total – FYE 2022, Universal Credit – FYE 2021, Housing Benefit – FYE 2022 to FYE 2020, Pension Credit – FYE 2022 and FYE 2021, Employment and Support Allowance – FYE 2022 to FYE 2020, Carer’s Allowance – FYE 2022, Jobseeker’s Allowance – FYE 2022, FYE 2021 and FYE 2019, Income Support – FYE 2022 and FYE 2021 and Incapacity Benefit – FYE 2022.
+
+There were also some minor changes to net loss confidence intervals for those benefits in the years listed above."
+dwp_fraud26,Notes,20,note 17,Some recoveries have no overpayments as the benefits are no longer administered by the department. They have been included within the calculation for the All Benefits net loss estimate.
+dwp_fraud26,Notes,21,note 18,There is no recovery data available for Council Tax Benefit.
+dwp_fraud26,Last_measured_dates,4,Universal Credit,November 2024 to October 2025
+dwp_fraud26,Last_measured_dates,5,State Pension,November 2024 to October 2025
+dwp_fraud26,Last_measured_dates,6,Personal Independence Payment,September 2024 to August 2025
+dwp_fraud26,Last_measured_dates,7,Housing Benefit Total,November 2024 to October 2025
+dwp_fraud26,Last_measured_dates,8,Housing Benefit Working Age,November 2024 to October 2025
+dwp_fraud26,Last_measured_dates,9,Housing Benefit Pension Age,November 2024 to October 2025
+dwp_fraud26,Last_measured_dates,10,Disability Living Allowance,November 2024 to October 2025
+dwp_fraud26,Last_measured_dates,11,Pension Credit,November 2024 to October 2025
+dwp_fraud26,Last_measured_dates,12,Carer's Allowance,March 2024 to September 2024
+dwp_fraud26,Last_measured_dates,13,Employment and Support Allowance,September 2021 to August 2022
+dwp_fraud26,Last_measured_dates,14,Attendance Allowance,October 2020 to August 2021
+dwp_fraud26,Last_measured_dates,15,Jobseeker's Allowance,October 2017 to September 2018
+dwp_fraud26,Last_measured_dates,16,Income Support,October 2013 to September 2014
+dwp_fraud26,Last_measured_dates,17,Incapacity Benefit,October 2009 to September 2010
+dwp_fraud26,Last_measured_dates,18,Income Support Lone Parents,October 2012 to March 2013
+dwp_fraud26,Last_measured_dates,19,Incapacity Benefit,October 2009 to September 2010

@@ -1,0 +1,1013 @@
+source_id,source_row,line_as_published,financial_year,value_gbp_m
+scottish_outturn,5,Health,2017-18,13375.6
+scottish_outturn,5,Health,2018-19,13761.6
+scottish_outturn,5,Health,2019-20,14483.9
+scottish_outturn,5,Health,2020-21,17824.903
+scottish_outturn,5,Health,2021-22,18525.9
+scottish_outturn,5,Health,2022-23,17504.002
+scottish_outturn,5,Health,2023-24,18981.198
+scottish_outturn,5,Health,2024-25,20482.886
+scottish_outturn,6,Sport1,2017-18,0.0
+scottish_outturn,6,Sport1,2018-19,0.0
+scottish_outturn,6,Sport1,2019-20,0.0
+scottish_outturn,6,Sport1,2020-21,0.0
+scottish_outturn,6,Sport1,2021-22,0.0
+scottish_outturn,6,Sport1,2022-23,0.0
+scottish_outturn,6,Sport1,2023-24,0.0
+scottish_outturn,7,Food Standards Scotland,2017-18,15.7
+scottish_outturn,7,Food Standards Scotland,2018-19,16.733
+scottish_outturn,7,Food Standards Scotland,2019-20,17.7
+scottish_outturn,7,Food Standards Scotland,2020-21,17.066
+scottish_outturn,7,Food Standards Scotland,2021-22,21.2
+scottish_outturn,7,Food Standards Scotland,2022-23,26.046
+scottish_outturn,7,Food Standards Scotland,2023-24,22.984
+scottish_outturn,7,Food Standards Scotland,2024-25,23.286
+scottish_outturn,8,Total Health and Social Care,2017-18,13391.3
+scottish_outturn,8,Total Health and Social Care,2018-19,13778.333
+scottish_outturn,8,Total Health and Social Care,2019-20,14501.6
+scottish_outturn,8,Total Health and Social Care,2020-21,17841.969
+scottish_outturn,8,Total Health and Social Care,2021-22,18547.1
+scottish_outturn,8,Total Health and Social Care,2022-23,17530.048
+scottish_outturn,8,Total Health and Social Care,2023-24,19004.182
+scottish_outturn,8,Total Health and Social Care,2024-25,20506.172
+scottish_outturn,9,Local Government*,2017-18,10462.1
+scottish_outturn,9,Local Government*,2018-19,10703.604
+scottish_outturn,9,Local Government*,2019-20,11397.7
+scottish_outturn,9,Local Government*,2020-21,12668.944
+scottish_outturn,9,Local Government*,2021-22,12811.706
+scottish_outturn,9,Local Government*,2022-23,13370.357
+scottish_outturn,9,Local Government*,2023-24,13667.741
+scottish_outturn,9,Local Government*,2024-25,14359.251
+scottish_outturn,10,Scottish Public Pensions Agency,2017-18,4569.5
+scottish_outturn,10,Scottish Public Pensions Agency,2018-19,5841.5
+scottish_outturn,10,Scottish Public Pensions Agency,2019-20,4373.7
+scottish_outturn,10,Scottish Public Pensions Agency,2020-21,5207.284
+scottish_outturn,10,Scottish Public Pensions Agency,2021-22,6020.693
+scottish_outturn,10,Scottish Public Pensions Agency,2022-23,7166.311
+scottish_outturn,10,Scottish Public Pensions Agency,2023-24,3241.364
+scottish_outturn,10,Scottish Public Pensions Agency,2024-25,-357.929
+scottish_outturn,11,Finance,2017-18,36.2
+scottish_outturn,11,Finance,2018-19,53.3
+scottish_outturn,11,Finance,2019-20,103.5
+scottish_outturn,11,Finance,2020-21,149.196
+scottish_outturn,11,Finance,2021-22,126.882
+scottish_outturn,11,Finance,2022-23,77.437
+scottish_outturn,11,Finance,2023-24,73.026
+scottish_outturn,11,Finance,2024-25,70.438
+scottish_outturn,12,Planning,2017-18,6.6
+scottish_outturn,12,Planning,2018-19,10.4
+scottish_outturn,12,Planning,2019-20,11.2
+scottish_outturn,12,Planning,2020-21,13.374
+scottish_outturn,12,Planning,2021-22,13.232
+scottish_outturn,12,Planning,2022-23,10.208
+scottish_outturn,12,Planning,2023-24,10.473
+scottish_outturn,12,Planning,2024-25,6.39
+scottish_outturn,13,Governance and Reform,2017-18,0.1
+scottish_outturn,13,Governance and Reform,2018-19,1.068
+scottish_outturn,13,Governance and Reform,2019-20,4.5
+scottish_outturn,13,Governance and Reform,2020-21,4.987
+scottish_outturn,13,Governance and Reform,2021-22,3.68
+scottish_outturn,13,Governance and Reform,2022-23,2.653
+scottish_outturn,13,Governance and Reform,2023-24,3.794
+scottish_outturn,13,Governance and Reform,2024-25,4.424
+scottish_outturn,14,Consumer Policy and Advice,2017-18,0.0
+scottish_outturn,14,Consumer Policy and Advice,2018-19,0.0
+scottish_outturn,14,Consumer Policy and Advice,2019-20,0.0
+scottish_outturn,14,Consumer Policy and Advice,2020-21,0.0
+scottish_outturn,14,Consumer Policy and Advice,2021-22,0.0
+scottish_outturn,14,Consumer Policy and Advice,2022-23,0.0
+scottish_outturn,14,Consumer Policy and Advice,2023-24,2.254
+scottish_outturn,14,Consumer Policy and Advice,2024-25,1.323
+scottish_outturn,15,Accountant In Bankruptcy,2017-18,2.2
+scottish_outturn,15,Accountant In Bankruptcy,2018-19,1.731
+scottish_outturn,15,Accountant In Bankruptcy,2019-20,2.4
+scottish_outturn,15,Accountant In Bankruptcy,2020-21,1.856
+scottish_outturn,15,Accountant In Bankruptcy,2021-22,-0.054
+scottish_outturn,15,Accountant In Bankruptcy,2022-23,3.963
+scottish_outturn,15,Accountant In Bankruptcy,2023-24,1.834
+scottish_outturn,15,Accountant In Bankruptcy,2024-25,2.054
+scottish_outturn,16,Registers of Scotland,2017-18,0.0
+scottish_outturn,16,Registers of Scotland,2018-19,0.0
+scottish_outturn,16,Registers of Scotland,2019-20,-50.0
+scottish_outturn,16,Registers of Scotland,2020-21,26.15
+scottish_outturn,16,Registers of Scotland,2021-22,1.773
+scottish_outturn,16,Registers of Scotland,2022-23,7.447
+scottish_outturn,16,Registers of Scotland,2023-24,10.441
+scottish_outturn,16,Registers of Scotland,2024-25,9.925
+scottish_outturn,17,Revenue Scotland,2017-18,5.5
+scottish_outturn,17,Revenue Scotland,2018-19,7.448
+scottish_outturn,17,Revenue Scotland,2019-20,8.9
+scottish_outturn,17,Revenue Scotland,2020-21,6.604
+scottish_outturn,17,Revenue Scotland,2021-22,6.637
+scottish_outturn,17,Revenue Scotland,2022-23,7.575
+scottish_outturn,17,Revenue Scotland,2023-24,8.361
+scottish_outturn,17,Revenue Scotland,2024-25,9.947
+scottish_outturn,18,Scottish Fiscal Commission,2017-18,1.5
+scottish_outturn,18,Scottish Fiscal Commission,2018-19,1.598
+scottish_outturn,18,Scottish Fiscal Commission,2019-20,1.9
+scottish_outturn,18,Scottish Fiscal Commission,2020-21,1.985
+scottish_outturn,18,Scottish Fiscal Commission,2021-22,1.865
+scottish_outturn,18,Scottish Fiscal Commission,2022-23,2.198
+scottish_outturn,18,Scottish Fiscal Commission,2023-24,2.381
+scottish_outturn,18,Scottish Fiscal Commission,2024-25,2.639
+scottish_outturn,19,Consumer Scotland,2017-18,0.0
+scottish_outturn,19,Consumer Scotland,2018-19,0.0
+scottish_outturn,19,Consumer Scotland,2019-20,0.0
+scottish_outturn,19,Consumer Scotland,2020-21,0.0
+scottish_outturn,19,Consumer Scotland,2021-22,0.0
+scottish_outturn,19,Consumer Scotland,2022-23,1.657
+scottish_outturn,19,Consumer Scotland,2023-24,2.302
+scottish_outturn,19,Consumer Scotland,2024-25,3.548
+scottish_outturn,20,Corporate Running Costs,2017-18,0.0
+scottish_outturn,20,Corporate Running Costs,2018-19,0.0
+scottish_outturn,20,Corporate Running Costs,2019-20,0.0
+scottish_outturn,20,Corporate Running Costs,2020-21,0.0
+scottish_outturn,20,Corporate Running Costs,2021-22,0.0
+scottish_outturn,20,Corporate Running Costs,2022-23,190.335
+scottish_outturn,20,Corporate Running Costs,2023-24,203.654
+scottish_outturn,20,Corporate Running Costs,2024-25,226.656
+scottish_outturn,21,Financial Transactions Repayments,2017-18,0.0
+scottish_outturn,21,Financial Transactions Repayments,2018-19,0.0
+scottish_outturn,21,Financial Transactions Repayments,2019-20,0.0
+scottish_outturn,21,Financial Transactions Repayments,2020-21,0.0
+scottish_outturn,21,Financial Transactions Repayments,2021-22,0.0
+scottish_outturn,21,Financial Transactions Repayments,2022-23,0.0
+scottish_outturn,21,Financial Transactions Repayments,2024-25,25.0
+scottish_outturn,22,Total Finance and Local Government,2017-18,15083.7
+scottish_outturn,22,Total Finance and Local Government,2018-19,16620.649
+scottish_outturn,22,Total Finance and Local Government,2019-20,15853.8
+scottish_outturn,22,Total Finance and Local Government,2020-21,18080.38
+scottish_outturn,22,Total Finance and Local Government,2021-22,18986.414
+scottish_outturn,22,Total Finance and Local Government,2022-23,20840.141
+scottish_outturn,22,Total Finance and Local Government,2023-24,17227.625
+scottish_outturn,22,Total Finance and Local Government,2024-25,14363.666
+scottish_outturn,23,Third Sector Infrastructure and Development,2017-18,21.2
+scottish_outturn,23,Third Sector Infrastructure and Development,2018-19,22.119
+scottish_outturn,23,Third Sector Infrastructure and Development,2019-20,21.9
+scottish_outturn,23,Third Sector Infrastructure and Development,2020-21,140.641
+scottish_outturn,23,Third Sector Infrastructure and Development,2021-22,37.229
+scottish_outturn,23,Third Sector Infrastructure and Development,2022-23,25.723
+scottish_outturn,23,Third Sector Infrastructure and Development,2023-24,21.135
+scottish_outturn,23,Third Sector Infrastructure and Development,2024-25,13.838
+scottish_outturn,24,Discretionary Housing Payments,2024-25,14.827
+scottish_outturn,25,Tackling Child Poverty and Social Justice,2017-18,0.0
+scottish_outturn,25,Tackling Child Poverty and Social Justice,2018-19,0.0
+scottish_outturn,25,Tackling Child Poverty and Social Justice,2019-20,0.0
+scottish_outturn,25,Tackling Child Poverty and Social Justice,2020-21,0.0
+scottish_outturn,25,Tackling Child Poverty and Social Justice,2021-22,0.0
+scottish_outturn,25,Tackling Child Poverty and Social Justice,2022-23,30.793
+scottish_outturn,25,Tackling Child Poverty and Social Justice,2023-24,37.654
+scottish_outturn,25,Tackling Child Poverty and Social Justice,2024-25,39.616
+scottish_outturn,26,Office of the Scottish Charity Regulator,2017-18,3.0
+scottish_outturn,26,Office of the Scottish Charity Regulator,2018-19,2.94
+scottish_outturn,26,Office of the Scottish Charity Regulator,2019-20,3.3
+scottish_outturn,26,Office of the Scottish Charity Regulator,2020-21,3.285
+scottish_outturn,26,Office of the Scottish Charity Regulator,2021-22,3.2966
+scottish_outturn,26,Office of the Scottish Charity Regulator,2022-23,3.39
+scottish_outturn,26,Office of the Scottish Charity Regulator,2023-24,3.331
+scottish_outturn,26,Office of the Scottish Charity Regulator,2024-25,4.205
+scottish_outturn,27,"Equality, Inclusion and Human Rights",2017-18,25.1
+scottish_outturn,27,"Equality, Inclusion and Human Rights",2018-19,23.146
+scottish_outturn,27,"Equality, Inclusion and Human Rights",2019-20,28.1
+scottish_outturn,27,"Equality, Inclusion and Human Rights",2020-21,31.125
+scottish_outturn,27,"Equality, Inclusion and Human Rights",2021-22,39.379
+scottish_outturn,27,"Equality, Inclusion and Human Rights",2022-23,47.374
+scottish_outturn,27,"Equality, Inclusion and Human Rights",2023-24,44.577
+scottish_outturn,27,"Equality, Inclusion and Human Rights",2024-25,92.241
+scottish_outturn,28,Social Security,2017-18,12.4
+scottish_outturn,28,Social Security,2018-19,258.927
+scottish_outturn,28,Social Security,2019-20,149.5
+scottish_outturn,28,Social Security,2020-21,277.972
+scottish_outturn,28,Social Security,2021-22,378.116
+scottish_outturn,28,Social Security,2022-23,472.47
+scottish_outturn,28,Social Security,2023-24,474.338
+scottish_outturn,28,Social Security,2024-25,485.608
+scottish_outturn,29,Social Security Assistance,2017-18,0.0
+scottish_outturn,29,Social Security Assistance,2018-19,0.0
+scottish_outturn,29,Social Security Assistance,2019-20,350.8
+scottish_outturn,29,Social Security Assistance,2020-21,3378.346
+scottish_outturn,29,Social Security Assistance,2021-22,3484.374
+scottish_outturn,29,Social Security Assistance,2022-23,4042.128
+scottish_outturn,29,Social Security Assistance,2023-24,5188.592
+scottish_outturn,29,Social Security Assistance,2024-25,5947.49
+scottish_outturn,30,Ukrainian Resettlement,2017-18,0.0
+scottish_outturn,30,Ukrainian Resettlement,2018-19,0.0
+scottish_outturn,30,Ukrainian Resettlement,2019-20,0.0
+scottish_outturn,30,Ukrainian Resettlement,2020-21,0.0
+scottish_outturn,30,Ukrainian Resettlement,2021-22,0.0
+scottish_outturn,30,Ukrainian Resettlement,2022-23,231.085
+scottish_outturn,30,Ukrainian Resettlement,2023-24,167.344
+scottish_outturn,31,Housing and Regeneration,2017-18,0.0
+scottish_outturn,31,Housing and Regeneration,2018-19,0.0
+scottish_outturn,31,Housing and Regeneration,2019-20,0.0
+scottish_outturn,31,Housing and Regeneration,2020-21,0.0
+scottish_outturn,31,Housing and Regeneration,2021-22,0.0
+scottish_outturn,31,Housing and Regeneration,2022-23,0.0
+scottish_outturn,31,Housing and Regeneration,2023-24,0.0
+scottish_outturn,32,Connected Communities,2017-18,0.0
+scottish_outturn,32,Connected Communities,2018-19,0.0
+scottish_outturn,32,Connected Communities,2019-20,0.0
+scottish_outturn,32,Connected Communities,2020-21,0.0
+scottish_outturn,32,Connected Communities,2021-22,3.789
+scottish_outturn,32,Connected Communities,2022-23,0.0
+scottish_outturn,32,Connected Communities,2023-24,0.0
+scottish_outturn,33,Scottish Futures Fund (SJC&PR),2017-18,0.0
+scottish_outturn,33,Scottish Futures Fund (SJC&PR),2018-19,0.0
+scottish_outturn,33,Scottish Futures Fund (SJC&PR),2019-20,0.0
+scottish_outturn,33,Scottish Futures Fund (SJC&PR),2020-21,0.0
+scottish_outturn,33,Scottish Futures Fund (SJC&PR),2021-22,0.0
+scottish_outturn,33,Scottish Futures Fund (SJC&PR),2022-23,0.0
+scottish_outturn,33,Scottish Futures Fund (SJC&PR),2023-24,0.0
+scottish_outturn,34,Welfare Reform Mitigation,2017-18,0.0
+scottish_outturn,34,Welfare Reform Mitigation,2018-19,0.0
+scottish_outturn,34,Welfare Reform Mitigation,2019-20,0.0
+scottish_outturn,34,Welfare Reform Mitigation,2020-21,0.0
+scottish_outturn,34,Welfare Reform Mitigation,2021-22,0.0
+scottish_outturn,34,Welfare Reform Mitigation,2022-23,0.0
+scottish_outturn,34,Welfare Reform Mitigation,2023-24,0.0
+scottish_outturn,35,Social Justice & Regeneration,2017-18,60.1
+scottish_outturn,35,Social Justice & Regeneration,2018-19,67.334
+scottish_outturn,35,Social Justice & Regeneration,2019-20,76.7
+scottish_outturn,35,Social Justice & Regeneration,2020-21,160.537
+scottish_outturn,35,Social Justice & Regeneration,2021-22,19.837
+scottish_outturn,35,Social Justice & Regeneration,2022-23,0.0
+scottish_outturn,35,Social Justice & Regeneration,2023-24,0.0
+scottish_outturn,36,Total Social Justice,2017-18,121.8
+scottish_outturn,36,Total Social Justice,2018-19,374.466
+scottish_outturn,36,Total Social Justice,2019-20,630.3
+scottish_outturn,36,Total Social Justice,2020-21,3991.906
+scottish_outturn,36,Total Social Justice,2021-22,3966.0206
+scottish_outturn,36,Total Social Justice,2022-23,4852.963
+scottish_outturn,36,Total Social Justice,2023-24,5936.971
+scottish_outturn,36,Total Social Justice,2024-25,6597.825
+scottish_outturn,37,Learning,2017-18,213.3
+scottish_outturn,37,Learning,2018-19,257.3
+scottish_outturn,37,Learning,2019-20,293.3
+scottish_outturn,37,Learning,2020-21,382.609
+scottish_outturn,37,Learning,2021-22,304.88861
+scottish_outturn,37,Learning,2022-23,222.491
+scottish_outturn,37,Learning,2023-24,176.87
+scottish_outturn,37,Learning,2024-25,178.389
+scottish_outturn,38,Education Reform,2017-18,0.0
+scottish_outturn,38,Education Reform,2018-19,0.0
+scottish_outturn,38,Education Reform,2019-20,0.0
+scottish_outturn,38,Education Reform,2020-21,0.0
+scottish_outturn,38,Education Reform,2021-22,0.0
+scottish_outturn,38,Education Reform,2022-23,105.245
+scottish_outturn,38,Education Reform,2023-24,88.066
+scottish_outturn,38,Education Reform,2024-25,89.562
+scottish_outturn,39,Education Scotland,2017-18,0.0
+scottish_outturn,39,Education Scotland,2018-19,0.0
+scottish_outturn,39,Education Scotland,2019-20,0.0
+scottish_outturn,39,Education Scotland,2020-21,0.0
+scottish_outturn,39,Education Scotland,2021-22,0.0
+scottish_outturn,39,Education Scotland,2022-23,42.609
+scottish_outturn,39,Education Scotland,2023-24,45.258
+scottish_outturn,39,Education Scotland,2024-25,46.334
+scottish_outturn,40,Children and Families,2017-18,155.0
+scottish_outturn,40,Children and Families,2018-19,133.2
+scottish_outturn,40,Children and Families,2019-20,153.3
+scottish_outturn,40,Children and Families,2020-21,176.203
+scottish_outturn,40,Children and Families,2021-22,167.539
+scottish_outturn,40,Children and Families,2022-23,204.6
+scottish_outturn,40,Children and Families,2023-24,184.368
+scottish_outturn,40,Children and Families,2024-25,205.003
+scottish_outturn,41,Higher Education and Student Support,2017-18,881.0
+scottish_outturn,41,Higher Education and Student Support,2018-19,1583.8
+scottish_outturn,41,Higher Education and Student Support,2019-20,1143.4
+scottish_outturn,41,Higher Education and Student Support,2020-21,1239.53
+scottish_outturn,41,Higher Education and Student Support,2021-22,300.872
+scottish_outturn,41,Higher Education and Student Support,2022-23,444.284
+scottish_outturn,41,Higher Education and Student Support,2023-24,1344.907
+scottish_outturn,41,Higher Education and Student Support,2024-25,1055.106
+scottish_outturn,42,Scottish Funding Council,2017-18,1645.3
+scottish_outturn,42,Scottish Funding Council,2018-19,2014.9
+scottish_outturn,42,Scottish Funding Council,2019-20,2124.0
+scottish_outturn,42,Scottish Funding Council,2020-21,2055.581
+scottish_outturn,42,Scottish Funding Council,2021-22,1999.029
+scottish_outturn,42,Scottish Funding Council,2022-23,1984.291
+scottish_outturn,42,Scottish Funding Council,2023-24,2034.073
+scottish_outturn,42,Scottish Funding Council,2024-25,2029.87
+scottish_outturn,43,Lifelong Learning and Skills,2017-18,0.0
+scottish_outturn,43,Lifelong Learning and Skills,2018-19,0.0
+scottish_outturn,43,Lifelong Learning and Skills,2019-20,0.0
+scottish_outturn,43,Lifelong Learning and Skills,2020-21,0.0
+scottish_outturn,43,Lifelong Learning and Skills,2021-22,0.0
+scottish_outturn,43,Lifelong Learning and Skills,2022-23,276.336
+scottish_outturn,43,Lifelong Learning and Skills,2023-24,254.29
+scottish_outturn,43,Lifelong Learning and Skills,2024-25,251.275
+scottish_outturn,44,Advanced Learning and Science,2017-18,5.1
+scottish_outturn,44,Advanced Learning and Science,2018-19,5.835
+scottish_outturn,44,Advanced Learning and Science,2019-20,10.3
+scottish_outturn,44,Advanced Learning and Science,2020-21,15.247
+scottish_outturn,44,Advanced Learning and Science,2021-22,16.719
+scottish_outturn,44,Advanced Learning and Science,2022-23,0.0
+scottish_outturn,44,Advanced Learning and Science,2023-24,0.0
+scottish_outturn,45,Early Learning & Childcare Programme,2017-18,0.0
+scottish_outturn,45,Early Learning & Childcare Programme,2018-19,7.714
+scottish_outturn,45,Early Learning & Childcare Programme,2019-20,6.3
+scottish_outturn,45,Early Learning & Childcare Programme,2020-21,27.844
+scottish_outturn,45,Early Learning & Childcare Programme,2021-22,13.755
+scottish_outturn,45,Early Learning & Childcare Programme,2022-23,0.0
+scottish_outturn,45,Early Learning & Childcare Programme,2023-24,0.0
+scottish_outturn,46,Skills & Training,2017-18,239.9
+scottish_outturn,46,Skills & Training,2018-19,251.0
+scottish_outturn,46,Skills & Training,2019-20,262.0
+scottish_outturn,46,Skills & Training,2020-21,271.247
+scottish_outturn,46,Skills & Training,2021-22,263.15
+scottish_outturn,46,Skills & Training,2022-23,0.0
+scottish_outturn,46,Skills & Training,2023-24,0.0
+scottish_outturn,46,Skills & Training,2024-25,0.0
+scottish_outturn,47,Total Education and Skills,2017-18,3139.6
+scottish_outturn,47,Total Education and Skills,2018-19,4253.749
+scottish_outturn,47,Total Education and Skills,2019-20,3992.6
+scottish_outturn,47,Total Education and Skills,2020-21,4168.261
+scottish_outturn,47,Total Education and Skills,2021-22,3065.95261
+scottish_outturn,47,Total Education and Skills,2022-23,3279.856
+scottish_outturn,47,Total Education and Skills,2023-24,4127.832
+scottish_outturn,47,Total Education and Skills,2024-25,3855.539
+scottish_outturn,48,Community Justice,2017-18,26.1
+scottish_outturn,48,Community Justice,2018-19,29.4
+scottish_outturn,48,Community Justice,2019-20,32.2
+scottish_outturn,48,Community Justice,2020-21,38.298
+scottish_outturn,48,Community Justice,2021-22,49.542
+scottish_outturn,48,Community Justice,2022-23,60.081
+scottish_outturn,48,Community Justice,2023-24,65.817
+scottish_outturn,48,Community Justice,2024-25,80.036
+scottish_outturn,49,Judiciary,2017-18,32.9
+scottish_outturn,49,Judiciary,2018-19,34.3
+scottish_outturn,49,Judiciary,2019-20,36.3
+scottish_outturn,49,Judiciary,2020-21,35.826
+scottish_outturn,49,Judiciary,2021-22,41.161
+scottish_outturn,49,Judiciary,2022-23,37.118
+scottish_outturn,49,Judiciary,2023-24,40.791
+scottish_outturn,49,Judiciary,2024-25,47.564
+scottish_outturn,50,Criminal Injuries Compensation,2017-18,13.6
+scottish_outturn,50,Criminal Injuries Compensation,2018-19,17.004
+scottish_outturn,50,Criminal Injuries Compensation,2019-20,15.2
+scottish_outturn,50,Criminal Injuries Compensation,2020-21,21.275
+scottish_outturn,50,Criminal Injuries Compensation,2021-22,15.709
+scottish_outturn,50,Criminal Injuries Compensation,2022-23,19.338
+scottish_outturn,50,Criminal Injuries Compensation,2023-24,19.14
+scottish_outturn,50,Criminal Injuries Compensation,2024-25,18.645
+scottish_outturn,51,Legal Aid,2017-18,140.9
+scottish_outturn,51,Legal Aid,2018-19,135.561
+scottish_outturn,51,Legal Aid,2019-20,158.6
+scottish_outturn,51,Legal Aid,2020-21,134.008
+scottish_outturn,51,Legal Aid,2021-22,133.622
+scottish_outturn,51,Legal Aid,2022-23,157.867
+scottish_outturn,51,Legal Aid,2023-24,182.872
+scottish_outturn,51,Legal Aid,2024-25,186.768
+scottish_outturn,52,Police Central Government,2017-18,54.9
+scottish_outturn,52,Police Central Government,2018-19,60.814
+scottish_outturn,52,Police Central Government,2019-20,63.2
+scottish_outturn,52,Police Central Government,2020-21,75.366
+scottish_outturn,52,Police Central Government,2021-22,71.80105
+scottish_outturn,52,Police Central Government,2022-23,76.7
+scottish_outturn,52,Police Central Government,2023-24,62.863
+scottish_outturn,52,Police Central Government,2024-25,56.919
+scottish_outturn,53,Safer and Stronger Communities,2017-18,4.4
+scottish_outturn,53,Safer and Stronger Communities,2018-19,4.921
+scottish_outturn,53,Safer and Stronger Communities,2019-20,10.1
+scottish_outturn,53,Safer and Stronger Communities,2020-21,11.037
+scottish_outturn,53,Safer and Stronger Communities,2021-22,11.221
+scottish_outturn,53,Safer and Stronger Communities,2022-23,13.184
+scottish_outturn,53,Safer and Stronger Communities,2023-24,6.643
+scottish_outturn,53,Safer and Stronger Communities,2024-25,6.555
+scottish_outturn,54,Police and Fire Pensions,2017-18,406.1
+scottish_outturn,54,Police and Fire Pensions,2018-19,425.21
+scottish_outturn,54,Police and Fire Pensions,2019-20,493.5
+scottish_outturn,54,Police and Fire Pensions,2020-21,458.641
+scottish_outturn,54,Police and Fire Pensions,2021-22,514.86
+scottish_outturn,54,Police and Fire Pensions,2022-23,620.737
+scottish_outturn,54,Police and Fire Pensions,2023-24,579.325
+scottish_outturn,54,Police and Fire Pensions,2024-25,638.643
+scottish_outturn,55,Scottish Prison Service,2017-18,341.3
+scottish_outturn,55,Scottish Prison Service,2018-19,349.7
+scottish_outturn,55,Scottish Prison Service,2019-20,373.3
+scottish_outturn,55,Scottish Prison Service,2020-21,414.365
+scottish_outturn,55,Scottish Prison Service,2021-22,444.506
+scottish_outturn,55,Scottish Prison Service,2022-23,497.71
+scottish_outturn,55,Scottish Prison Service,2023-24,526.189
+scottish_outturn,55,Scottish Prison Service,2024-25,627.8
+scottish_outturn,56,Justice Analysis and Digital Transformation,2017-18,0.0
+scottish_outturn,56,Justice Analysis and Digital Transformation,2018-19,0.0
+scottish_outturn,56,Justice Analysis and Digital Transformation,2019-20,0.0
+scottish_outturn,56,Justice Analysis and Digital Transformation,2020-21,0.0
+scottish_outturn,56,Justice Analysis and Digital Transformation,2021-22,0.0
+scottish_outturn,56,Justice Analysis and Digital Transformation,2022-23,0.0
+scottish_outturn,56,Justice Analysis and Digital Transformation,2023-24,5.663
+scottish_outturn,56,Justice Analysis and Digital Transformation,2024-25,10.433
+scottish_outturn,57,Civil Law and Legal System,2017-18,0.0
+scottish_outturn,57,Civil Law and Legal System,2018-19,0.0
+scottish_outturn,57,Civil Law and Legal System,2019-20,0.0
+scottish_outturn,57,Civil Law and Legal System,2020-21,0.0
+scottish_outturn,57,Civil Law and Legal System,2021-22,0.0
+scottish_outturn,57,Civil Law and Legal System,2022-23,0.0
+scottish_outturn,57,Civil Law and Legal System,2023-24,11.62
+scottish_outturn,57,Civil Law and Legal System,2024-25,12.509
+scottish_outturn,58,"Renewal, Recovery and Transformation Fund",2017-18,0.0
+scottish_outturn,58,"Renewal, Recovery and Transformation Fund",2018-19,0.0
+scottish_outturn,58,"Renewal, Recovery and Transformation Fund",2019-20,0.0
+scottish_outturn,58,"Renewal, Recovery and Transformation Fund",2020-21,0.0
+scottish_outturn,58,"Renewal, Recovery and Transformation Fund",2021-22,0.0
+scottish_outturn,58,"Renewal, Recovery and Transformation Fund",2022-23,0.0
+scottish_outturn,58,"Renewal, Recovery and Transformation Fund",2023-24,0.0
+scottish_outturn,59,Secure Scotland and Veterans,2017-18,0.0
+scottish_outturn,59,Secure Scotland and Veterans,2018-19,0.0
+scottish_outturn,59,Secure Scotland and Veterans,2019-20,0.0
+scottish_outturn,59,Secure Scotland and Veterans,2020-21,0.0
+scottish_outturn,59,Secure Scotland and Veterans,2021-22,0.0
+scottish_outturn,59,Secure Scotland and Veterans,2022-23,0.0
+scottish_outturn,59,Secure Scotland and Veterans,2023-24,7.97
+scottish_outturn,59,Secure Scotland and Veterans,2024-25,4.267
+scottish_outturn,60,Victim and Witness Support,2017-18,0.0
+scottish_outturn,60,Victim and Witness Support,2018-19,0.0
+scottish_outturn,60,Victim and Witness Support,2019-20,0.0
+scottish_outturn,60,Victim and Witness Support,2020-21,0.0
+scottish_outturn,60,Victim and Witness Support,2021-22,0.0
+scottish_outturn,60,Victim and Witness Support,2022-23,0.0
+scottish_outturn,60,Victim and Witness Support,2023-24,20.185
+scottish_outturn,60,Victim and Witness Support,2024-25,20.782
+scottish_outturn,61,Miscellaneous,2017-18,26.1
+scottish_outturn,61,Miscellaneous,2018-19,30.9
+scottish_outturn,61,Miscellaneous,2019-20,43.6
+scottish_outturn,61,Miscellaneous,2020-21,45.785
+scottish_outturn,61,Miscellaneous,2021-22,47.277
+scottish_outturn,61,Miscellaneous,2022-23,50.262
+scottish_outturn,61,Miscellaneous,2023-24,0.0
+scottish_outturn,62,Scottish Police Authority,2017-18,1202.3
+scottish_outturn,62,Scottish Police Authority,2018-19,1269.6
+scottish_outturn,62,Scottish Police Authority,2019-20,1313.9
+scottish_outturn,62,Scottish Police Authority,2020-21,1267.005
+scottish_outturn,62,Scottish Police Authority,2021-22,1412.241
+scottish_outturn,62,Scottish Police Authority,2022-23,1505.369
+scottish_outturn,62,Scottish Police Authority,2023-24,1522.098
+scottish_outturn,62,Scottish Police Authority,2024-25,1571.823
+scottish_outturn,63,Scottish Fire and Rescue Services,2017-18,322.2
+scottish_outturn,63,Scottish Fire and Rescue Services,2018-19,324.178
+scottish_outturn,63,Scottish Fire and Rescue Services,2019-20,339.9
+scottish_outturn,63,Scottish Fire and Rescue Services,2020-21,335.386
+scottish_outturn,63,Scottish Fire and Rescue Services,2021-22,344.58
+scottish_outturn,63,Scottish Fire and Rescue Services,2022-23,381.082
+scottish_outturn,63,Scottish Fire and Rescue Services,2023-24,395.397
+scottish_outturn,63,Scottish Fire and Rescue Services,2024-25,387.46
+scottish_outturn,64,Scottish Courts and Tribunal Service,2017-18,108.4
+scottish_outturn,64,Scottish Courts and Tribunal Service,2018-19,131.7
+scottish_outturn,64,Scottish Courts and Tribunal Service,2019-20,141.1
+scottish_outturn,64,Scottish Courts and Tribunal Service,2020-21,145.299
+scottish_outturn,64,Scottish Courts and Tribunal Service,2021-22,171.38
+scottish_outturn,64,Scottish Courts and Tribunal Service,2022-23,183.187
+scottish_outturn,64,Scottish Courts and Tribunal Service,2023-24,191.115
+scottish_outturn,64,Scottish Courts and Tribunal Service,2024-25,204.7
+scottish_outturn,65,Total Justice and Home Affairs,2017-18,2679.2
+scottish_outturn,65,Total Justice and Home Affairs,2018-19,2813.288
+scottish_outturn,65,Total Justice and Home Affairs,2019-20,3020.9
+scottish_outturn,65,Total Justice and Home Affairs,2020-21,2982.291
+scottish_outturn,65,Total Justice and Home Affairs,2021-22,3257.90005
+scottish_outturn,65,Total Justice and Home Affairs,2022-23,3602.635
+scottish_outturn,65,Total Justice and Home Affairs,2023-24,3637.688
+scottish_outturn,65,Total Justice and Home Affairs,2024-25,3874.904
+scottish_outturn,66,Rail Services,2017-18,776.0
+scottish_outturn,66,Rail Services,2018-19,787.4
+scottish_outturn,66,Rail Services,2019-20,996.7
+scottish_outturn,66,Rail Services,2020-21,1580.989
+scottish_outturn,66,Rail Services,2021-22,1515.477
+scottish_outturn,66,Rail Services,2022-23,2006.652
+scottish_outturn,66,Rail Services,2023-24,1470.898
+scottish_outturn,66,Rail Services,2024-25,1688.933
+scottish_outturn,67,Concessionary Fares and Bus Services,2017-18,253.2
+scottish_outturn,67,Concessionary Fares and Bus Services,2018-19,263.412
+scottish_outturn,67,Concessionary Fares and Bus Services,2019-20,275.7
+scottish_outturn,67,Concessionary Fares and Bus Services,2020-21,402.756
+scottish_outturn,67,Concessionary Fares and Bus Services,2021-22,384.692
+scottish_outturn,67,Concessionary Fares and Bus Services,2022-23,414.073
+scottish_outturn,67,Concessionary Fares and Bus Services,2023-24,393.193
+scottish_outturn,67,Concessionary Fares and Bus Services,2024-25,446.915
+scottish_outturn,68,"Active Travel, Low Carbon and Other Transport Policy",2017-18,185.4
+scottish_outturn,68,"Active Travel, Low Carbon and Other Transport Policy",2018-19,193.451
+scottish_outturn,68,"Active Travel, Low Carbon and Other Transport Policy",2019-20,201.3
+scottish_outturn,68,"Active Travel, Low Carbon and Other Transport Policy",2020-21,294.268
+scottish_outturn,68,"Active Travel, Low Carbon and Other Transport Policy",2021-22,289.097
+scottish_outturn,68,"Active Travel, Low Carbon and Other Transport Policy",2022-23,252.676
+scottish_outturn,68,"Active Travel, Low Carbon and Other Transport Policy",2023-24,221.358
+scottish_outturn,68,"Active Travel, Low Carbon and Other Transport Policy",2024-25,202.293
+scottish_outturn,69,"Trunk Road Network: Safety, Adaptation, Maintenance and Improvement",2017-18,804.1
+scottish_outturn,69,"Trunk Road Network: Safety, Adaptation, Maintenance and Improvement",2018-19,649.9
+scottish_outturn,69,"Trunk Road Network: Safety, Adaptation, Maintenance and Improvement",2019-20,718.4
+scottish_outturn,69,"Trunk Road Network: Safety, Adaptation, Maintenance and Improvement",2020-21,620.912
+scottish_outturn,69,"Trunk Road Network: Safety, Adaptation, Maintenance and Improvement",2021-22,838.283
+scottish_outturn,69,"Trunk Road Network: Safety, Adaptation, Maintenance and Improvement",2022-23,873.026
+scottish_outturn,69,"Trunk Road Network: Safety, Adaptation, Maintenance and Improvement",2023-24,764.748
+scottish_outturn,69,"Trunk Road Network: Safety, Adaptation, Maintenance and Improvement",2024-25,797.613
+scottish_outturn,70,Ferry Services,2017-18,237.8
+scottish_outturn,70,Ferry Services,2018-19,211.3
+scottish_outturn,70,Ferry Services,2019-20,245.1
+scottish_outturn,70,Ferry Services,2020-21,250.241
+scottish_outturn,70,Ferry Services,2021-22,258.174
+scottish_outturn,70,Ferry Services,2022-23,302.94
+scottish_outturn,70,Ferry Services,2023-24,385.233
+scottish_outturn,70,Ferry Services,2024-25,437.2
+scottish_outturn,71,Air Services,2017-18,57.5
+scottish_outturn,71,Air Services,2018-19,95.8
+scottish_outturn,71,Air Services,2019-20,63.5
+scottish_outturn,71,Air Services,2020-21,114.163
+scottish_outturn,71,Air Services,2021-22,98.123
+scottish_outturn,71,Air Services,2022-23,88.593
+scottish_outturn,71,Air Services,2023-24,88.419
+scottish_outturn,71,Air Services,2024-25,93.72
+scottish_outturn,72,Total Transport,2017-18,2314.0
+scottish_outturn,72,Total Transport,2018-19,2201.263
+scottish_outturn,72,Total Transport,2019-20,2500.7
+scottish_outturn,72,Total Transport,2020-21,3263.329
+scottish_outturn,72,Total Transport,2021-22,3383.846
+scottish_outturn,72,Total Transport,2022-23,3937.96
+scottish_outturn,72,Total Transport,2023-24,3323.849
+scottish_outturn,72,Total Transport,2024-25,3666.674
+scottish_outturn,73,Digital,2017-18,63.5
+scottish_outturn,73,Digital,2018-19,13.07
+scottish_outturn,73,Digital,2019-20,33.5
+scottish_outturn,73,Digital,2020-21,103.376
+scottish_outturn,73,Digital,2021-22,146.356
+scottish_outturn,73,Digital,2022-23,149.0
+scottish_outturn,73,Digital,2023-24,148.838
+scottish_outturn,73,Digital,2024-25,191.006
+scottish_outturn,74,Employability,2017-18,35.3
+scottish_outturn,74,Employability,2018-19,45.173
+scottish_outturn,74,Employability,2019-20,45.9
+scottish_outturn,74,Employability,2020-21,87.109
+scottish_outturn,74,Employability,2021-22,71.76
+scottish_outturn,74,Employability,2022-23,89.49
+scottish_outturn,74,Employability,2023-24,92.296
+scottish_outturn,74,Employability,2024-25,98.643
+scottish_outturn,75,"Enterprise, Trade and Investment",2017-18,304.4
+scottish_outturn,75,"Enterprise, Trade and Investment",2018-19,433.0
+scottish_outturn,75,"Enterprise, Trade and Investment",2019-20,407.6
+scottish_outturn,75,"Enterprise, Trade and Investment",2020-21,1437.288
+scottish_outturn,75,"Enterprise, Trade and Investment",2021-22,880.034
+scottish_outturn,75,"Enterprise, Trade and Investment",2022-23,461.989
+scottish_outturn,75,"Enterprise, Trade and Investment",2023-24,487.687
+scottish_outturn,75,"Enterprise, Trade and Investment",2024-25,426.894
+scottish_outturn,76,Rural Economy Enterprise,2017-18,76.4
+scottish_outturn,76,Rural Economy Enterprise,2018-19,91.8
+scottish_outturn,76,Rural Economy Enterprise,2019-20,81.1
+scottish_outturn,76,Rural Economy Enterprise,2020-21,111.749
+scottish_outturn,76,Rural Economy Enterprise,2021-22,109.135
+scottish_outturn,76,Rural Economy Enterprise,2022-23,0.0
+scottish_outturn,76,Rural Economy Enterprise,2023-24,0.0
+scottish_outturn,77,European Structural Funds,2017-18,0.0
+scottish_outturn,77,European Structural Funds,2018-19,0.0
+scottish_outturn,77,European Structural Funds,2019-20,0.0
+scottish_outturn,77,European Structural Funds,2020-21,0.0
+scottish_outturn,77,European Structural Funds,2021-22,0.0
+scottish_outturn,77,European Structural Funds,2022-23,0.0
+scottish_outturn,77,European Structural Funds,2023-24,0.0
+scottish_outturn,77,European Structural Funds,2024-25,-104.124
+scottish_outturn,78,European Regional Development Fund,2017-18,-4.5
+scottish_outturn,78,European Regional Development Fund,2018-19,0.0
+scottish_outturn,78,European Regional Development Fund,2019-20,0.0
+scottish_outturn,78,European Regional Development Fund,2020-21,-0.716
+scottish_outturn,78,European Regional Development Fund,2021-22,-0.448
+scottish_outturn,78,European Regional Development Fund,2022-23,0.463
+scottish_outturn,78,European Regional Development Fund,2023-24,0.0
+scottish_outturn,78,European Regional Development Fund,2024-25,-1.336
+scottish_outturn,79,ESF Programme Operation,2017-18,0.0
+scottish_outturn,79,ESF Programme Operation,2018-19,0.0
+scottish_outturn,79,ESF Programme Operation,2019-20,0.0
+scottish_outturn,79,ESF Programme Operation,2020-21,0.0
+scottish_outturn,79,ESF Programme Operation,2021-22,0.0
+scottish_outturn,79,ESF Programme Operation,2022-23,0.0
+scottish_outturn,79,ESF Programme Operation,2023-24,0.0
+scottish_outturn,80,Economic and Scientific Advice,2017-18,3.6
+scottish_outturn,80,Economic and Scientific Advice,2018-19,7.774
+scottish_outturn,80,Economic and Scientific Advice,2019-20,15.2
+scottish_outturn,80,Economic and Scientific Advice,2020-21,12.583
+scottish_outturn,80,Economic and Scientific Advice,2021-22,10.8
+scottish_outturn,80,Economic and Scientific Advice,2022-23,11.552
+scottish_outturn,80,Economic and Scientific Advice,2023-24,16.208
+scottish_outturn,80,Economic and Scientific Advice,2024-25,13.847
+scottish_outturn,81,Organisational Readiness,2017-18,0.0
+scottish_outturn,81,Organisational Readiness,2018-19,0.0
+scottish_outturn,81,Organisational Readiness,2019-20,0.0
+scottish_outturn,81,Organisational Readiness,2020-21,0.0
+scottish_outturn,81,Organisational Readiness,2021-22,0.0
+scottish_outturn,81,Organisational Readiness,2022-23,22.803
+scottish_outturn,81,Organisational Readiness,2023-24,36.811
+scottish_outturn,81,Organisational Readiness,2024-25,40.616
+scottish_outturn,82,Government Business and Constitutional Relations,2017-18,11.1
+scottish_outturn,82,Government Business and Constitutional Relations,2018-19,11.347
+scottish_outturn,82,Government Business and Constitutional Relations,2019-20,12.7
+scottish_outturn,82,Government Business and Constitutional Relations,2020-21,24.817
+scottish_outturn,82,Government Business and Constitutional Relations,2021-22,55.136
+scottish_outturn,82,Government Business and Constitutional Relations,2022-23,10.06
+scottish_outturn,82,Government Business and Constitutional Relations,2023-24,7.914
+scottish_outturn,82,Government Business and Constitutional Relations,2024-25,8.282
+scottish_outturn,83,Regeneration,2017-18,0.0
+scottish_outturn,83,Regeneration,2018-19,0.0
+scottish_outturn,83,Regeneration,2019-20,0.0
+scottish_outturn,83,Regeneration,2020-21,0.0
+scottish_outturn,83,Regeneration,2021-22,0.0
+scottish_outturn,83,Regeneration,2022-23,0.0
+scottish_outturn,83,Regeneration,2023-24,50.123
+scottish_outturn,83,Regeneration,2024-25,23.611
+scottish_outturn,84,Scottish National Investment Bank,2017-18,0.0
+scottish_outturn,84,Scottish National Investment Bank,2018-19,0.0
+scottish_outturn,84,Scottish National Investment Bank,2019-20,0.0
+scottish_outturn,84,Scottish National Investment Bank,2020-21,64.401
+scottish_outturn,84,Scottish National Investment Bank,2021-22,154.464
+scottish_outturn,84,Scottish National Investment Bank,2022-23,175.438
+scottish_outturn,84,Scottish National Investment Bank,2023-24,248.986
+scottish_outturn,84,Scottish National Investment Bank,2024-25,233.975
+scottish_outturn,85,Cities Investment and Strategy,2017-18,43.7
+scottish_outturn,85,Cities Investment and Strategy,2018-19,91.711
+scottish_outturn,85,Cities Investment and Strategy,2019-20,114.9
+scottish_outturn,85,Cities Investment and Strategy,2020-21,218.322
+scottish_outturn,85,Cities Investment and Strategy,2021-22,343.132
+scottish_outturn,85,Cities Investment and Strategy,2022-23,192.373
+scottish_outturn,85,Cities Investment and Strategy,2023-24,154.246
+scottish_outturn,85,Cities Investment and Strategy,2024-25,156.273
+scottish_outturn,86,Ferguson Marine,2017-18,0.0
+scottish_outturn,86,Ferguson Marine,2018-19,0.0
+scottish_outturn,86,Ferguson Marine,2019-20,16.2
+scottish_outturn,86,Ferguson Marine,2020-21,84.732
+scottish_outturn,86,Ferguson Marine,2021-22,115.132
+scottish_outturn,86,Ferguson Marine,2022-23,129.515
+scottish_outturn,86,Ferguson Marine,2023-24,76.807
+scottish_outturn,86,Ferguson Marine,2024-25,63.28
+scottish_outturn,87,Tourism,2017-18,50.4
+scottish_outturn,87,Tourism,2018-19,54.6
+scottish_outturn,87,Tourism,2019-20,61.5
+scottish_outturn,87,Tourism,2020-21,137.715
+scottish_outturn,87,Tourism,2021-22,113.815
+scottish_outturn,87,Tourism,2022-23,71.863
+scottish_outturn,87,Tourism,2023-24,0.0
+scottish_outturn,88,Tourism and Major Events,2017-18,0.0
+scottish_outturn,88,Tourism and Major Events,2018-19,0.0
+scottish_outturn,88,Tourism and Major Events,2019-20,0.0
+scottish_outturn,88,Tourism and Major Events,2020-21,0.0
+scottish_outturn,88,Tourism and Major Events,2021-22,0.0
+scottish_outturn,88,Tourism and Major Events,2022-23,0.0
+scottish_outturn,88,Tourism and Major Events,2023-24,83.714
+scottish_outturn,88,Tourism and Major Events,2024-25,53.422
+scottish_outturn,89,Gaelic,2017-18,0.0
+scottish_outturn,89,Gaelic,2018-19,0.0
+scottish_outturn,89,Gaelic,2019-20,0.0
+scottish_outturn,89,Gaelic,2020-21,0.0
+scottish_outturn,89,Gaelic,2021-22,0.0
+scottish_outturn,89,Gaelic,2022-23,0.0
+scottish_outturn,89,Gaelic,2023-24,27.322
+scottish_outturn,89,Gaelic,2024-25,25.73
+scottish_outturn,90,"Redress, Relations and Response",2017-18,0.0
+scottish_outturn,90,"Redress, Relations and Response",2018-19,0.0
+scottish_outturn,90,"Redress, Relations and Response",2019-20,0.0
+scottish_outturn,90,"Redress, Relations and Response",2020-21,0.0
+scottish_outturn,90,"Redress, Relations and Response",2021-22,0.0
+scottish_outturn,90,"Redress, Relations and Response",2022-23,0.0
+scottish_outturn,90,"Redress, Relations and Response",2023-24,483.371
+scottish_outturn,90,"Redress, Relations and Response",2024-25,40.418
+scottish_outturn,91,"Total Deputy First Minister, Economy and Gaelic",2017-18,583.9
+scottish_outturn,91,"Total Deputy First Minister, Economy and Gaelic",2018-19,748.475
+scottish_outturn,91,"Total Deputy First Minister, Economy and Gaelic",2019-20,788.6
+scottish_outturn,91,"Total Deputy First Minister, Economy and Gaelic",2020-21,2281.376
+scottish_outturn,91,"Total Deputy First Minister, Economy and Gaelic",2021-22,1999.316
+scottish_outturn,91,"Total Deputy First Minister, Economy and Gaelic",2022-23,1314.546
+scottish_outturn,91,"Total Deputy First Minister, Economy and Gaelic",2023-24,1914.323
+scottish_outturn,91,"Total Deputy First Minister, Economy and Gaelic",2024-25,1270.537
+scottish_outturn,92,Housing and Building Standards,2017-18,633.9
+scottish_outturn,92,Housing and Building Standards,2018-19,787.7
+scottish_outturn,92,Housing and Building Standards,2019-20,877.0
+scottish_outturn,92,Housing and Building Standards,2020-21,890.568
+scottish_outturn,92,Housing and Building Standards,2021-22,624.0
+scottish_outturn,92,Housing and Building Standards,2022-23,577.266
+scottish_outturn,92,Housing and Building Standards,2023-24,615.232
+scottish_outturn,92,Housing and Building Standards,2024-25,408.928
+scottish_outturn,93,Cladding Remediation,2017-18,0.0
+scottish_outturn,93,Cladding Remediation,2018-19,0.0
+scottish_outturn,93,Cladding Remediation,2019-20,0.0
+scottish_outturn,93,Cladding Remediation,2020-21,0.0
+scottish_outturn,93,Cladding Remediation,2021-22,0.0
+scottish_outturn,93,Cladding Remediation,2022-23,1.154
+scottish_outturn,93,Cladding Remediation,2023-24,9.068
+scottish_outturn,93,Cladding Remediation,2024-25,5.854
+scottish_outturn,94,Scottish Housing Regulator,2017-18,4.0
+scottish_outturn,94,Scottish Housing Regulator,2018-19,4.237
+scottish_outturn,94,Scottish Housing Regulator,2019-20,4.6
+scottish_outturn,94,Scottish Housing Regulator,2020-21,4.512
+scottish_outturn,94,Scottish Housing Regulator,2021-22,4.435
+scottish_outturn,94,Scottish Housing Regulator,2022-23,4.904
+scottish_outturn,94,Scottish Housing Regulator,2023-24,5.254
+scottish_outturn,94,Scottish Housing Regulator,2024-25,5.419
+scottish_outturn,95,Energy Efficiency and Decarbonisation,2017-18,33.8
+scottish_outturn,95,Energy Efficiency and Decarbonisation,2018-19,89.5
+scottish_outturn,95,Energy Efficiency and Decarbonisation,2019-20,62.3
+scottish_outturn,95,Energy Efficiency and Decarbonisation,2020-21,170.412
+scottish_outturn,95,Energy Efficiency and Decarbonisation,2021-22,79.536
+scottish_outturn,95,Energy Efficiency and Decarbonisation,2022-23,97.0
+scottish_outturn,95,Energy Efficiency and Decarbonisation,2023-24,256.0
+scottish_outturn,95,Energy Efficiency and Decarbonisation,2024-25,295.58
+scottish_outturn,96,Total Housing,2017-18,671.7
+scottish_outturn,96,Total Housing,2018-19,881.437
+scottish_outturn,96,Total Housing,2019-20,943.9
+scottish_outturn,96,Total Housing,2020-21,1065.492
+scottish_outturn,96,Total Housing,2021-22,707.971
+scottish_outturn,96,Total Housing,2022-23,680.324
+scottish_outturn,96,Total Housing,2023-24,885.554
+scottish_outturn,96,Total Housing,2024-25,715.781
+scottish_outturn,97,Agricultural Support and Related,2017-18,146.4
+scottish_outturn,97,Agricultural Support and Related,2018-19,177.847
+scottish_outturn,97,Agricultural Support and Related,2019-20,170.7
+scottish_outturn,97,Agricultural Support and Related,2020-21,734.902
+scottish_outturn,97,Agricultural Support and Related,2021-22,683.91
+scottish_outturn,97,Agricultural Support and Related,2022-23,684.847
+scottish_outturn,97,Agricultural Support and Related,2023-24,658.572
+scottish_outturn,97,Agricultural Support and Related,2024-25,666.196
+scottish_outturn,98,Rural Services,2017-18,174.9
+scottish_outturn,98,Rural Services,2018-19,-35.4
+scottish_outturn,98,Rural Services,2019-20,60.8
+scottish_outturn,98,Rural Services,2020-21,-116.917
+scottish_outturn,98,Rural Services,2021-22,42.906
+scottish_outturn,98,Rural Services,2022-23,51.59
+scottish_outturn,98,Rural Services,2023-24,51.815
+scottish_outturn,98,Rural Services,2024-25,49.823
+scottish_outturn,99,Marine Funding,2017-18,0.0
+scottish_outturn,99,Marine Funding,2018-19,0.0
+scottish_outturn,99,Marine Funding,2019-20,0.0
+scottish_outturn,99,Marine Funding,2020-21,0.0
+scottish_outturn,99,Marine Funding,2021-22,0.0
+scottish_outturn,99,Marine Funding,2022-23,0.0
+scottish_outturn,99,Marine Funding,2023-24,12.484
+scottish_outturn,99,Marine Funding,2024-25,9.483
+scottish_outturn,100,Fisheries ,2017-18,5.4
+scottish_outturn,100,Fisheries ,2018-19,5.011
+scottish_outturn,100,Fisheries ,2019-20,6.5
+scottish_outturn,100,Fisheries ,2020-21,21.923
+scottish_outturn,100,Fisheries ,2021-22,13.258
+scottish_outturn,100,Fisheries ,2022-23,0.0
+scottish_outturn,100,Fisheries ,2023-24,0.0
+scottish_outturn,101,Marine,2017-18,57.8
+scottish_outturn,101,Marine,2018-19,54.624
+scottish_outturn,101,Marine,2019-20,66.3
+scottish_outturn,101,Marine,2020-21,79.465
+scottish_outturn,101,Marine,2021-22,78.179
+scottish_outturn,101,Marine,2022-23,93.35
+scottish_outturn,101,Marine,2023-24,77.398
+scottish_outturn,101,Marine,2024-25,92.804
+scottish_outturn,102,Islands,2017-18,0.0
+scottish_outturn,102,Islands,2018-19,0.0
+scottish_outturn,102,Islands,2019-20,0.0
+scottish_outturn,102,Islands,2020-21,0.0
+scottish_outturn,102,Islands,2021-22,9.214
+scottish_outturn,102,Islands,2022-23,7.526
+scottish_outturn,102,Islands,2023-24,6.621
+scottish_outturn,102,Islands,2024-25,5.115
+scottish_outturn,103,Land Reform,2017-18,0.0
+scottish_outturn,103,Land Reform,2018-19,0.0
+scottish_outturn,103,Land Reform,2019-20,0.0
+scottish_outturn,103,Land Reform,2020-21,13.005
+scottish_outturn,103,Land Reform,2021-22,10.248
+scottish_outturn,103,Land Reform,2022-23,10.256
+scottish_outturn,103,Land Reform,2023-24,13.651
+scottish_outturn,103,Land Reform,2024-25,9.516
+scottish_outturn,104,Forestry Commission ,2017-18,67.4
+scottish_outturn,104,Forestry Commission ,2018-19,68.4
+scottish_outturn,104,Forestry Commission ,2019-20,0.0
+scottish_outturn,104,Forestry Commission ,2020-21,0.0
+scottish_outturn,104,Forestry Commission ,2021-22,0.0
+scottish_outturn,104,Forestry Commission ,2022-23,0.0
+scottish_outturn,104,Forestry Commission ,2023-24,0.0
+scottish_outturn,105,Scottish Forestry,2017-18,0.0
+scottish_outturn,105,Scottish Forestry,2018-19,0.0
+scottish_outturn,105,Scottish Forestry,2019-20,53.6
+scottish_outturn,105,Scottish Forestry,2020-21,44.182
+scottish_outturn,105,Scottish Forestry,2021-22,57.141
+scottish_outturn,105,Scottish Forestry,2022-23,60.593
+scottish_outturn,105,Scottish Forestry,2023-24,87.48
+scottish_outturn,105,Scottish Forestry,2024-25,69.694
+scottish_outturn,106,Forestry and Land Scotland,2017-18,0.0
+scottish_outturn,106,Forestry and Land Scotland,2018-19,0.0
+scottish_outturn,106,Forestry and Land Scotland,2019-20,19.4
+scottish_outturn,106,Forestry and Land Scotland,2020-21,22.4
+scottish_outturn,106,Forestry and Land Scotland,2021-22,43.69
+scottish_outturn,106,Forestry and Land Scotland,2022-23,30.065
+scottish_outturn,106,Forestry and Land Scotland,2023-24,45.566
+scottish_outturn,106,Forestry and Land Scotland,2024-25,37.479
+scottish_outturn,107,Natural Resources and Peatland,2017-18,0.0
+scottish_outturn,107,Natural Resources and Peatland,2018-19,0.0
+scottish_outturn,107,Natural Resources and Peatland,2019-20,0.0
+scottish_outturn,107,Natural Resources and Peatland,2020-21,0.0
+scottish_outturn,107,Natural Resources and Peatland,2021-22,0.0
+scottish_outturn,107,Natural Resources and Peatland,2022-23,0.0
+scottish_outturn,107,Natural Resources and Peatland,2023-24,29.174
+scottish_outturn,107,Natural Resources and Peatland,2024-25,31.628
+scottish_outturn,108,Research Analysis and Other Services,2017-18,63.1
+scottish_outturn,108,Research Analysis and Other Services,2018-19,62.8
+scottish_outturn,108,Research Analysis and Other Services,2019-20,67.8
+scottish_outturn,108,Research Analysis and Other Services,2020-21,63.344
+scottish_outturn,108,Research Analysis and Other Services,2021-22,76.858
+scottish_outturn,108,Research Analysis and Other Services,2022-23,81.289
+scottish_outturn,108,Research Analysis and Other Services,2023-24,83.431
+scottish_outturn,108,Research Analysis and Other Services,2024-25,85.216
+scottish_outturn,109,"Total Rural Affairs, Land Reform and Islands ",2017-18,515.0
+scottish_outturn,109,"Total Rural Affairs, Land Reform and Islands ",2018-19,333.282
+scottish_outturn,109,"Total Rural Affairs, Land Reform and Islands ",2019-20,445.1
+scottish_outturn,109,"Total Rural Affairs, Land Reform and Islands ",2020-21,862.304
+scottish_outturn,109,"Total Rural Affairs, Land Reform and Islands ",2021-22,1015.404
+scottish_outturn,109,"Total Rural Affairs, Land Reform and Islands ",2022-23,1019.516
+scottish_outturn,109,"Total Rural Affairs, Land Reform and Islands ",2023-24,1066.192
+scottish_outturn,109,"Total Rural Affairs, Land Reform and Islands ",2024-25,1056.954
+scottish_outturn,110,Offshore Wind Supply Chain,2017-18,0.0
+scottish_outturn,110,Offshore Wind Supply Chain,2018-19,0.0
+scottish_outturn,110,Offshore Wind Supply Chain,2019-20,0.0
+scottish_outturn,110,Offshore Wind Supply Chain,2020-21,0.0
+scottish_outturn,110,Offshore Wind Supply Chain,2021-22,0.0
+scottish_outturn,110,Offshore Wind Supply Chain,2022-23,0.0
+scottish_outturn,110,Offshore Wind Supply Chain,2023-24,3.565
+scottish_outturn,110,Offshore Wind Supply Chain,2024-25,5.829
+scottish_outturn,111,Energy Transitions,2017-18,0.0
+scottish_outturn,111,Energy Transitions,2018-19,0.0
+scottish_outturn,111,Energy Transitions,2019-20,0.0
+scottish_outturn,111,Energy Transitions,2020-21,0.0
+scottish_outturn,111,Energy Transitions,2021-22,0.0
+scottish_outturn,111,Energy Transitions,2022-23,111.0
+scottish_outturn,111,Energy Transitions,2023-24,28.413
+scottish_outturn,111,Energy Transitions,2024-25,27.646
+scottish_outturn,112,Environmental Services,2017-18,144.8
+scottish_outturn,112,Environmental Services,2018-19,169.4
+scottish_outturn,112,Environmental Services,2019-20,192.5
+scottish_outturn,112,Environmental Services,2020-21,134.245
+scottish_outturn,112,Environmental Services,2021-22,164.793
+scottish_outturn,112,Environmental Services,2022-23,179.0
+scottish_outturn,112,Environmental Services,2023-24,194.794
+scottish_outturn,112,Environmental Services,2024-25,180.302
+scottish_outturn,113,Environmental Standards Scotland,2017-18,0.0
+scottish_outturn,113,Environmental Standards Scotland,2018-19,0.0
+scottish_outturn,113,Environmental Standards Scotland,2019-20,0.0
+scottish_outturn,113,Environmental Standards Scotland,2020-21,0.0
+scottish_outturn,113,Environmental Standards Scotland,2021-22,0.0
+scottish_outturn,113,Environmental Standards Scotland,2022-23,2.0
+scottish_outturn,113,Environmental Standards Scotland,2023-24,2.821
+scottish_outturn,113,Environmental Standards Scotland,2024-25,2.618
+scottish_outturn,114,Climate Change ,2017-18,16.2
+scottish_outturn,114,Climate Change ,2018-19,16.132
+scottish_outturn,114,Climate Change ,2019-20,15.0
+scottish_outturn,114,Climate Change ,2020-21,21.207
+scottish_outturn,114,Climate Change ,2021-22,13.397
+scottish_outturn,114,Climate Change ,2022-23,23.002
+scottish_outturn,114,Climate Change ,2023-24,39.0
+scottish_outturn,115,Domestic Climate Change ,2024-25,30.08
+scottish_outturn,116,International Climate Change,2024-25,14.506
+scottish_outturn,117,Scottish Water,2017-18,22.6
+scottish_outturn,117,Scottish Water,2018-19,110.9
+scottish_outturn,117,Scottish Water,2019-20,114.6
+scottish_outturn,117,Scottish Water,2020-21,124.954
+scottish_outturn,117,Scottish Water,2021-22,127.499
+scottish_outturn,117,Scottish Water,2022-23,-8.975
+scottish_outturn,117,Scottish Water,2023-24,88.89
+scottish_outturn,117,Scottish Water,2024-25,51.321
+scottish_outturn,118,Green Economy,2023-24,0.8
+scottish_outturn,119,Total Climate Action and Energy,2017-18,183.6
+scottish_outturn,119,Total Climate Action and Energy,2018-19,296.432
+scottish_outturn,119,Total Climate Action and Energy,2019-20,322.1
+scottish_outturn,119,Total Climate Action and Energy,2020-21,280.406
+scottish_outturn,119,Total Climate Action and Energy,2021-22,305.689
+scottish_outturn,119,Total Climate Action and Energy,2022-23,306.027
+scottish_outturn,119,Total Climate Action and Energy,2023-24,358.283
+scottish_outturn,119,Total Climate Action and Energy,2024-25,312.302
+scottish_outturn,120,Arts and Culture,2017-18,0.0
+scottish_outturn,120,Arts and Culture,2018-19,0.0
+scottish_outturn,120,Arts and Culture,2019-20,0.0
+scottish_outturn,120,Arts and Culture,2020-21,0.0
+scottish_outturn,120,Arts and Culture,2021-22,0.0
+scottish_outturn,120,Arts and Culture,2022-23,0.0
+scottish_outturn,120,Arts and Culture,2023-24,193.831
+scottish_outturn,120,Arts and Culture,2024-25,192.63
+scottish_outturn,121,External Affairs,2017-18,15.0
+scottish_outturn,121,External Affairs,2018-19,15.583
+scottish_outturn,121,External Affairs,2019-20,18.6
+scottish_outturn,121,External Affairs,2020-21,21.289
+scottish_outturn,121,External Affairs,2021-22,27.353
+scottish_outturn,121,External Affairs,2022-23,25.298
+scottish_outturn,121,External Affairs,2023-24,25.165
+scottish_outturn,121,External Affairs,2024-25,24.481
+scottish_outturn,122,Historic Environment and Architecture,2017-18,0.0
+scottish_outturn,122,Historic Environment and Architecture,2018-19,0.0
+scottish_outturn,122,Historic Environment and Architecture,2019-20,0.0
+scottish_outturn,122,Historic Environment and Architecture,2020-21,0.0
+scottish_outturn,122,Historic Environment and Architecture,2021-22,0.0
+scottish_outturn,122,Historic Environment and Architecture,2022-23,0.0
+scottish_outturn,122,Historic Environment and Architecture,2023-24,73.145
+scottish_outturn,122,Historic Environment and Architecture,2024-25,73.869
+scottish_outturn,123,National Records of Scotland,2017-18,26.3
+scottish_outturn,123,National Records of Scotland,2018-19,34.142
+scottish_outturn,123,National Records of Scotland,2019-20,41.5
+scottish_outturn,123,National Records of Scotland,2020-21,50.759
+scottish_outturn,123,National Records of Scotland,2021-22,61.194
+scottish_outturn,123,National Records of Scotland,2022-23,61.922
+scottish_outturn,123,National Records of Scotland,2023-24,32.345
+scottish_outturn,123,National Records of Scotland,2024-25,33.24
+scottish_outturn,124,Historic Environment  Scotland,2017-18,41.5
+scottish_outturn,124,Historic Environment  Scotland,2018-19,42.7
+scottish_outturn,124,Historic Environment  Scotland,2019-20,40.7
+scottish_outturn,124,Historic Environment  Scotland,2020-21,82.527
+scottish_outturn,124,Historic Environment  Scotland,2021-22,77.021
+scottish_outturn,124,Historic Environment  Scotland,2022-23,65.776
+scottish_outturn,124,Historic Environment  Scotland,2023-24,0.0
+scottish_outturn,125,Culture and Major Events,2017-18,169.7
+scottish_outturn,125,Culture and Major Events,2018-19,185.8
+scottish_outturn,125,Culture and Major Events,2019-20,153.4
+scottish_outturn,125,Culture and Major Events,2020-21,262.763
+scottish_outturn,125,Culture and Major Events,2021-22,458.091
+scottish_outturn,125,Culture and Major Events,2022-23,186.58
+scottish_outturn,125,Culture and Major Events,2023-24,0.0
+scottish_outturn,126,Historic Scotland,2017-18,0.0
+scottish_outturn,126,Historic Scotland,2018-19,0.0
+scottish_outturn,126,Historic Scotland,2019-20,0.0
+scottish_outturn,126,Historic Scotland,2020-21,0.0
+scottish_outturn,126,Historic Scotland,2021-22,0.0
+scottish_outturn,126,Historic Scotland,2022-23,0.0
+scottish_outturn,126,Historic Scotland,2023-24,0.0
+scottish_outturn,127,"Total Constitution, External Affairs and Culture",2017-18,252.5
+scottish_outturn,127,"Total Constitution, External Affairs and Culture",2018-19,278.225
+scottish_outturn,127,"Total Constitution, External Affairs and Culture",2019-20,254.2
+scottish_outturn,127,"Total Constitution, External Affairs and Culture",2020-21,417.338
+scottish_outturn,127,"Total Constitution, External Affairs and Culture",2021-22,623.659
+scottish_outturn,127,"Total Constitution, External Affairs and Culture",2022-23,339.576
+scottish_outturn,127,"Total Constitution, External Affairs and Culture",2023-24,324.486
+scottish_outturn,127,"Total Constitution, External Affairs and Culture",2024-25,324.22
+scottish_outturn,128,Administration,2017-18,184.3
+scottish_outturn,128,Administration,2018-19,188.23
+scottish_outturn,128,Administration,2019-20,0.0
+scottish_outturn,128,Administration,2020-21,0.0
+scottish_outturn,128,Administration,2021-22,0.0
+scottish_outturn,128,Administration,2022-23,0.0
+scottish_outturn,128,Administration,2024-25,0.0
+scottish_outturn,129,Total Administration,2017-18,184.3
+scottish_outturn,129,Total Administration,2018-19,188.23
+scottish_outturn,129,Total Administration,2019-20,0.0
+scottish_outturn,129,Total Administration,2020-21,0.0
+scottish_outturn,129,Total Administration,2021-22,0.0
+scottish_outturn,129,Total Administration,2022-23,0.0
+scottish_outturn,129,Total Administration,2024-25,0.0
+scottish_outturn,130,Crown Office and Procurator Fiscal Service,2017-18,112.8
+scottish_outturn,130,Crown Office and Procurator Fiscal Service,2018-19,121.08
+scottish_outturn,130,Crown Office and Procurator Fiscal Service,2019-20,132.4
+scottish_outturn,130,Crown Office and Procurator Fiscal Service,2020-21,172.45
+scottish_outturn,130,Crown Office and Procurator Fiscal Service,2021-22,176.649
+scottish_outturn,130,Crown Office and Procurator Fiscal Service,2022-23,190.562
+scottish_outturn,130,Crown Office and Procurator Fiscal Service,2023-24,200.792
+scottish_outturn,130,Crown Office and Procurator Fiscal Service,2024-25,223.682
+scottish_outturn,131,Total Crown Office and Procurator Fiscal Service,2017-18,112.8
+scottish_outturn,131,Total Crown Office and Procurator Fiscal Service,2018-19,121.08
+scottish_outturn,131,Total Crown Office and Procurator Fiscal Service,2019-20,132.4
+scottish_outturn,131,Total Crown Office and Procurator Fiscal Service,2020-21,172.45
+scottish_outturn,131,Total Crown Office and Procurator Fiscal Service,2021-22,176.649
+scottish_outturn,131,Total Crown Office and Procurator Fiscal Service,2022-23,190.562
+scottish_outturn,131,Total Crown Office and Procurator Fiscal Service,2023-24,200.792
+scottish_outturn,131,Total Crown Office and Procurator Fiscal Service,2024-25,223.682
+scottish_outturn,132,Total Scottish Government ,2017-18,38561.7
+scottish_outturn,132,Total Scottish Government ,2018-19,42007.472
+scottish_outturn,132,Total Scottish Government ,2019-20,42442.3
+scottish_outturn,132,Total Scottish Government ,2020-21,54342.01
+scottish_outturn,132,Total Scottish Government ,2021-22,55327.95026
+scottish_outturn,132,Total Scottish Government ,2022-23,57213.83
+scottish_outturn,132,Total Scottish Government ,2023-24,58007.777
+scottish_outturn,132,Total Scottish Government ,2024-25,56768.256
+scottish_outturn,134,Last years totals per publication,2017-18,39232.9
+scottish_outturn,134,Last years totals per publication,2018-19,42884.309
+scottish_outturn,134,Last years totals per publication,2019-20,43386.2
+scottish_outturn,134,Last years totals per publication,2020-21,55446.145
+scottish_outturn,134,Last years totals per publication,2021-22,56034.17726
+scottish_outturn,134,Last years totals per publication,2022-23,58000.999
+scottish_outturn,135,difference,2017-18,-671.2
+scottish_outturn,135,difference,2018-19,-876.837
+scottish_outturn,135,difference,2019-20,-943.9
+scottish_outturn,135,difference,2020-21,-1104.135
+scottish_outturn,135,difference,2021-22,-706.227
+scottish_outturn,135,difference,2022-23,-787.169
+scottish_outturn,137,,2022-23,190.562
+scottish_outturn,137,,2023-24,190.562
+scottish_outturn,137,,2024-25,190.562
+scottish_outturn,138,,2022-23,190.562
+scottish_outturn,138,,2023-24,190.562
+scottish_outturn,138,,2024-25,190.562
+scottish_outturn,153,Housing and Building Standards,2017-18,633.9
+scottish_outturn,153,Housing and Building Standards,2018-19,787.7
+scottish_outturn,153,Housing and Building Standards,2019-20,877.0
+scottish_outturn,153,Housing and Building Standards,2020-21,890.568
+scottish_outturn,153,Housing and Building Standards,2021-22,624.0
+scottish_outturn,153,Housing and Building Standards,2022-23,577.266
+scottish_outturn,153,Housing and Building Standards,2023-24,615.232
+scottish_outturn,154,Cladding Remediation,2017-18,0.0
+scottish_outturn,154,Cladding Remediation,2018-19,0.0
+scottish_outturn,154,Cladding Remediation,2019-20,0.0
+scottish_outturn,154,Cladding Remediation,2020-21,0.0
+scottish_outturn,154,Cladding Remediation,2021-22,0.0
+scottish_outturn,154,Cladding Remediation,2022-23,1.154
+scottish_outturn,154,Cladding Remediation,2023-24,9.068
+scottish_outturn,155,Scottish Housing Regulator,2017-18,4.0
+scottish_outturn,155,Scottish Housing Regulator,2018-19,4.237
+scottish_outturn,155,Scottish Housing Regulator,2019-20,4.6
+scottish_outturn,155,Scottish Housing Regulator,2020-21,4.512
+scottish_outturn,155,Scottish Housing Regulator,2021-22,4.435
+scottish_outturn,155,Scottish Housing Regulator,2022-23,4.904
+scottish_outturn,155,Scottish Housing Regulator,2023-24,5.254

@@ -1,0 +1,369 @@
+financial_year,reported_parent_key,organisation_key,months,salary_gbp,mean_monthly_payroll_fte,salary_per_mean_payroll_fte_gbp
+2021-22,competition and markets authority,competition and markets authority,12,48338869.00,832.4167,58070.52
+2021-22,department for business energy and industrial strategy beis,uk space agency,12,11784161.86,258.5917,45570.54
+2021-22,department for education,construction industry training board,12,24352578.48,640.7500,38006.37
+2021-22,department for education,engineering construction industry training board,12,3772582.00,78.5833,48007.41
+2021-22,department for education,institute for apprenticeships and technical education,12,12596575.17,252.0000,49986.41
+2021-22,department for education,located,12,3641284.49,52.3333,69578.68
+2021-22,department for education,office for students,12,16825374.00,370.2500,45443.28
+2021-22,department for education,student loans company ltd,12,86945001.95,3145.8333,27638.15
+2021-22,department for education,the office of the children s commissioner,12,1422262.93,26.8333,53003.59
+2021-22,department for international trade,department for international trade,12,136491883.06,3055.1600,44675.85
+2021-22,department for transport,british transport police authority,12,863598.00,13.2500,65177.21
+2021-22,department for transport,department for transport,12,168855996.51,3534.2500,47777.04
+2021-22,department for transport,driver and vehicle licensing agency,12,142017297.45,5465.3333,25985.11
+2021-22,department for transport,driver and vehicle standards agency,12,131919813.55,4597.7500,28692.25
+2021-22,department for transport,high speed 2,12,117991799.70,1670.1667,70646.72
+2021-22,department for transport,maritime and coastguard agency,12,40926470.58,1188.7500,34428.16
+2021-22,department for transport,northern lighthouse board,12,7803292.13,179.0000,43593.81
+2021-22,department for transport,transport focus,12,2221743.00,43.8333,50686.15
+2021-22,department for transport,trinity house,12,10884327.27,281.5833,38654.02
+2021-22,department for transport,vehicle certification agency,12,7317037.00,196.6667,37205.27
+2021-22,foreign commonwealth and development office,british council,12,52345714.94,1205.9167,43407.41
+2021-22,foreign commonwealth and development office,fcdo services,12,39769022.72,1029.3333,38635.71
+2021-22,foreign commonwealth and development office,foreign commonwealth and development office,12,341334862.29,7092.4167,48126.74
+2021-22,foreign commonwealth and development office,great britain china centre,12,355187.16,7.3333,48434.61
+2021-22,foreign commonwealth and development office,westminster foundation for democracy,12,2746927.13,53.7500,51105.62
+2021-22,foreign commonwealth and development office,wilton park executive agency,12,3020525.08,74.0833,40771.99
+2021-22,hm revenue and customs,hm revenue and customs,12,1965865169.71,59338.4167,33129.72
+2021-22,hm revenue and customs,valuation office,12,124277759.68,3496.0833,35547.71
+2021-22,ministry of defence,defence science and technology laboratory,12,179889370.660000010,4274.5384,42083.93
+2021-22,ministry of defence,national army museum,12,2656720.88,75.0875,35381.67
+2021-22,ministry of defence,national museum of the royal navy,12,5261488.7,174.5125,30149.64
+2021-22,ministry of defence,royal air force museum,12,5047589,180.7742,27922.07
+2021-22,ministry of defence,uk hydrographic office,12,29097530.53,841.1125,34594.10
+2021-22,ministry of justice,her majesty s prison and probation service,12,1596370215.3,57058.8269,27977.62
+2021-22,ministry of justice,hm courts and tribunals service,12,403262448.39,14944.9101,26983.26
+2021-22,ministry of justice,independent monitoring authority,12,2020619.93,46.2583,43681.21
+2021-22,ministry of justice,judicial appointments commission,12,3571281.00,90.3500,39527.18
+2021-22,ministry of justice,legal aid agency,12,36394818.71,1109.5867,32800.34
+2021-22,ministry of justice,ministry of justice,12,253493925.11,5808.3155,43643.28
+2021-22,ministry of justice,parole board,12,5022445.35,164.9083,30455.98
+2021-22,ministry of justice,the office of the public guardian,12,30792021.20,1291.6035,23840.15
+2021-22,ministry of justice,youth justice board for england and wales,12,4242691.6,95.6548,44354.18
+2021-22,northern ireland office,northern ireland office,12,7885798.18,175.1667,45018.83
+2021-22,office of qualifications and examinations regulation,office of qualifications and examinations regulation,12,12291205.84,275.5000,44614.18
+2021-22,wales office,wales office,12,2064613.62,41.3333,49950.33
+2022-23,,ukaea,12,82277556.41,1701.2592,48362.74
+2022-23,attorney general s departments,attorney general s office,12,2470223.14,50.4018,49010.61
+2022-23,attorney general s departments,crown prosecution service inspectorate,12,1667186.61,26.0058,64108.27
+2022-23,attorney general s departments,government legal department,12,135488678.36,2463.6618,54994.84
+2022-23,cabinet office,cabinet office,12,350136036.15,7039.1626,49741.15
+2022-23,cabinet office,civil service commission,12,945271.39,21.4971,43972.09
+2022-23,cabinet office,crown commercial service,12,31912065.11,778.9167,40969.81
+2022-23,cabinet office,equality and human rights commission,12,9541989.00,208.0833,45856.58
+2022-23,cabinet office,government property agency,12,16929199.00,342.6667,49404.28
+2022-23,department for business energy and industrial strategy beis,advisory conciliation and arbitration service acas,12,31594047.26,946.4025,33383.31
+2022-23,department for business energy and industrial strategy beis,civil nuclear police authority cnpa,12,61584522.08,1575.2838,39094.24
+2022-23,department for business energy and industrial strategy beis,coal authority,12,13096877.74,310.6000,42166.38
+2022-23,department for business energy and industrial strategy beis,committee on climate change ccc,12,2918868.89,46.9533,62165.32
+2022-23,department for business energy and industrial strategy beis,companies house,12,36126668.61,1130.6900,31950.99
+2022-23,department for business energy and industrial strategy beis,competition service,12,1011759.95,20.0450,50474.43
+2022-23,department for business energy and industrial strategy beis,department for business energy and industrial strategy,12,281121567.11,5849.8217,48056.43
+2022-23,department for business energy and industrial strategy beis,hm land registry,12,199052038.94,6060.1819,32845.89
+2022-23,department for business energy and industrial strategy beis,insolvency service,12,54130730.54,1580.9788,34238.74
+2022-23,department for business energy and industrial strategy beis,met office,12,82889767.27,2115.2908,39185.99
+2022-23,department for business energy and industrial strategy beis,nuclear decommissioning authority nda,12,25742870.11,350.0875,73532.67
+2022-23,department for business energy and industrial strategy beis,uk intellectual property office,12,62487928.00,1621.9271,38526.97
+2022-23,department for business energy and industrial strategy beis,uk space agency,12,12215299.67,259.2750,47113.30
+2022-23,department for business energy and industrial strategy beis,ukri,12,300082954.17,7595.7275,39506.81
+2022-23,department for education,construction industry training board,12,25872263.24,660.4167,39175.67
+2022-23,department for education,engineering construction industry training board,12,3998815.00,81.0000,49368.09
+2022-23,department for education,institute for apprenticeships and technical education,12,14958596.73,292.6667,51111.38
+2022-23,department for education,located,12,3723714.95,52.1667,71381.12
+2022-23,department for education,office for students,12,17550560.63,386.1667,45448.15
+2022-23,department for education,student loans company ltd,12,89912691.02,3175.7500,28312.27
+2022-23,department for education,the office of the children s commissioner,12,1609748.55,31.0833,51788.16
+2022-23,department for international trade,uk export finance,12,26771623.22,500.3333,53507.57
+2022-23,department for transport,british transport police authority,12,936467.42,13.2592,70627.92
+2022-23,department for transport,department for transport,12,181051985.29,3695.5467,48991.94
+2022-23,department for transport,driver and vehicle licensing agency,12,150196884.48,5655.3967,26558.15
+2022-23,department for transport,high speed 2,12,129939338.35,1795.4000,72373.48
+2022-23,department for transport,maritime and coastguard agency,12,41993041.69,1172.1342,35826.14
+2022-23,department for transport,northern lighthouse board,12,7937807.51,177.8650,44628.27
+2022-23,department for transport,trinity house,12,10970282.16,274.2500,40001.03
+2022-23,department for transport,vehicle certification agency,12,7613512.50,207.1692,36750.22
+2022-23,department for work and pensions,department for work and pensions,12,2274723667.35,77878.0000,29208.81
+2022-23,department for work and pensions,health and safety executive,12,113111812.85,2602.3333,43465.54
+2022-23,department for work and pensions,money and pensions service,12,26879227.93,457.7500,58720.32
+2022-23,department for work and pensions,the pensions regulator,12,45391330.33,889.9167,51006.27
+2022-23,department of health and social care,care quality commission,12,132153578.00,3119.7500,42360.31
+2022-23,department of health and social care,department of health and social care excl agencies,12,176192000.16,3808.3333,46264.86
+2022-23,department of health and social care,health education england,12,158529472.57,3090.2500,51299.89
+2022-23,department of health and social care,health research authority,12,11038010.64,262.9167,41982.92
+2022-23,department of health and social care,human tissue authority,12,2539397.71,49.9167,50872.74
+2022-23,department of health and social care,medicines and healthcare products regulatory agency,12,56107679.77,1069.8333,52445.25
+2022-23,department of health and social care,national institute for health and care excellence,12,41335476.57,801.7500,51556.57
+2022-23,department of health and social care,nhs blood and transplant,12,194012640.90,5178.6667,37463.82
+2022-23,department of health and social care,nhs business services authority,12,106455131.14,3509.7500,30331.26
+2022-23,department of health and social care,nhs digital,12,160114269.74,3048.8333,52516.57
+2022-23,department of health and social care,nhs england,12,667420213.85,11086.5833,60200.71
+2022-23,department of health and social care,uk health security agency,12,265890137.27,5237.9167,50762.57
+2022-23,food standards agency,food standards agency,12,56866471.00,1473.4167,38594.97
+2022-23,hm revenue and customs,hm revenue and customs,12,2231633121.55,63275.7500,35268.38
+2022-23,home office,disclosure and barring service,12,34461621.3300000045,1099.5161,31342.53
+2022-23,home office,gangmasters and labour abuse authority,12,3883354.99,112.8558,34409.87
+2022-23,home office,home office excl agencies,12,1255649580.95999997,37348.3271,33619.97
+2022-23,home office,independent office for police conduct,12,37707708,994.1167,37930.87
+2022-23,home office,office of the immigration services commissioner,12,2310933.80,57.3833,40271.86
+2022-23,home office,security industry authority,12,11537965.69,300.7108,38368.97
+2022-23,ministry of justice,hm courts and tribunals service,12,402167809.209999984,14548.6452,27642.97
+2022-23,ministry of justice,independent monitoring authority for the citizens rights agreements,12,2310361.19000000002,47.0933,49059.20
+2022-23,ministry of justice,judicial appointments commission,12,3589637.01999999993,90.5333,39649.89
+2022-23,ministry of justice,legal aid agency,12,36355463.0200000005,1090.0232,33352.93
+2022-23,ministry of justice,ministry of justice,12,276771358.980000004,6568.6006,42135.51
+2022-23,ministry of justice,parole board,12,5807983.92000000007,187.1833,31028.32
+2022-23,ministry of justice,the office of the public guardian,12,34959153.5000000005,1421.5010,24593.13
+2022-23,ministry of justice,youth justice board for england and wales,12,4465501.71000000031,97.5242,45788.67
+2022-23,office of qualifications and examinations regulation,office of qualifications and examinations regulation,12,14274929.53,322.5000,44263.35
+2022-23,united kingdom statistics authority,united kingdom statistics authority,12,192554001.55,5309.8575,36263.50
+2023-24,attorney general s departments,attorney general s office,12,2728981.10,50.6766,53850.88
+2023-24,attorney general s departments,crown prosecution service inspectorate,12,1666166.43,23.8616,69826.17
+2023-24,attorney general s departments,government legal department,12,154830382.94,2621.6233,59058.97
+2023-24,cabinet office,cabinet office,12,307549526.36,5884.6497,52263.01
+2023-24,cabinet office,central civil service fast stream,12,54303952.69,1633.1110,33251.84
+2023-24,cabinet office,civil service commission,12,918483.84,18.2154,50423.35
+2023-24,cabinet office,crown commercial service,12,30315984.70,688.7575,44015.47
+2023-24,cabinet office,equality and human rights commission,12,10397568.00,210.1575,49475.12
+2023-24,cabinet office,government commercial organisation,12,114849094.52,1474.7379,77877.63
+2023-24,cabinet office,government property agency,12,20710691.65,385.3967,53738.64
+2023-24,competition and markets authority,competition and markets authority,12,62841978.54,984.2417,63848.12
+2023-24,department for education,construction industry training board,12,31264413.40,749.6667,41704.42
+2023-24,department for education,department for education,12,323698593.41,6831.5000,47383.24
+2023-24,department for education,education and skills funding agency,12,31279451.88,711.3333,43972.99
+2023-24,department for education,engineering construction industry training board,12,4727028.09,93.2500,50691.99
+2023-24,department for education,institute for apprenticeships and technical education,12,16901933.02,326.5833,51753.81
+2023-24,department for education,located,12,3772025.17,52.7500,71507.59
+2023-24,department for education,office for students,12,20800368.87,432.9167,48047.05
+2023-24,department for education,standards and testing agency,12,5566005.81,125.4167,44380.11
+2023-24,department for education,student loans company ltd,12,98473651.85,3274.3333,30074.41
+2023-24,department for education,teaching regulation authority,12,3116204.52,90.1667,34560.49
+2023-24,department for education,the office of the children s commissioner,12,1617339.89,31.0833,52032.38
+2023-24,department for transport,active travel england,12,4142077.32,78.8333,52542.21
+2023-24,department for transport,british transport police authority,12,830112.45,12.4167,66854.69
+2023-24,department for transport,department for transport,12,202805338.37,3752.4167,54046.59
+2023-24,department for transport,driver and vehicle licensing agency,12,155077944.00,5464.0833,28381.33
+2023-24,department for transport,driver and vehicle standards agency,12,150191063.00,4612.3333,32562.92
+2023-24,department for transport,high speed 2,12,154370462.12,1926.0000,80150.81
+2023-24,department for transport,maritime and coastguard agency,12,44209771.14,1205.9167,36660.72
+2023-24,department for transport,northern lighthouse board,12,8460610.47,180.4167,46894.84
+2023-24,department for transport,transport focus,12,2392244.00,41.6667,57413.86
+2023-24,department for transport,trinity house,12,12088830.25,279.2500,43290.35
+2023-24,department for transport,vehicle certification agency,12,8718544.89,221.6667,39331.78
+2023-24,department of health and social care,care quality commission,12,132658037.00,3243.3333,40901.76
+2023-24,department of health and social care,department of health and social care excl agencies,12,170085064.70,3214.1667,52917.31
+2023-24,department of health and social care,health research authority,12,10841347.74,241.2500,44938.23
+2023-24,department of health and social care,human fertilisation and embryology authority,12,3308659.18,67.7500,48836.30
+2023-24,department of health and social care,human tissue authority,12,2859609.43,54.0000,52955.73
+2023-24,department of health and social care,national institute for health and care excellence,12,46965040.59,785.2500,59809.03
+2023-24,department of health and social care,nhs blood and transplant,12,225616432.05,5513.7500,40918.87
+2023-24,department of health and social care,nhs england,12,1030746285.76,15451.0000,66710.65
+2023-24,department of health and social care,nhs resolution,12,34280125.71,671.9167,51018.42
+2023-24,food standards agency,food standards agency,12,63305071.00,1516.3333,41748.78
+2023-24,hm revenue and customs,valuation office,12,144913476.99,3648.5833,39717.74
+2023-24,home office,disclosure and barring service,12,39476312.3599999994,1168.4538,33785.08
+2023-24,home office,gangmasters and labour abuse authority,12,3964889.72,112.0992,35369.48
+2023-24,home office,home office excl agencies,12,1572937519.02000003,44134.2242,35639.86
+2023-24,home office,independent office for police conduct,12,40189924,989.5942,40612.53
+2023-24,home office,office of the immigration services commissioner,12,2516667.78,59.7808,42098.24
+2023-24,ministry of defence,defence science and technology laboratory,12,228522979.08,4972.2500,45959.67
+2023-24,ministry of defence,ministry of defence,12,2274200196.73,38918.3333,58435.19
+2023-24,ministry of defence,national army museum,12,3464424.68,88.4167,39182.94
+2023-24,ministry of defence,uk hydrographic office,12,37494304.09,936.7500,40025.95
+2023-24,ministry of justice,children and family court advisory and support services,12,123582384.079999961,2028.5753,60920.78
+2023-24,ministry of justice,criminal cases review commission,12,6399798,100.4200,63730.31
+2023-24,ministry of justice,criminal injuries compensation authority,12,9172594.3799999994,306.1355,29962.53
+2023-24,ministry of justice,hm courts and tribunals service,12,443310419.830000035,14490.7224,30592.71
+2023-24,ministry of justice,hm prison and probation service,12,2041345994.62999994,63973.6934,31909.15
+2023-24,ministry of justice,independent monitoring authority for the citizens rights agreements,12,2462640.11000000006,53.5317,46003.43
+2023-24,ministry of justice,judicial appointments commission,12,4178701.52999999983,98.0033,42638.36
+2023-24,ministry of justice,legal aid agency,12,41411259.8700000016,1142.1865,36256.13
+2023-24,ministry of justice,ministry of justice,12,321914868.509999997,7163.0651,44940.94
+2023-24,ministry of justice,parole board,12,6847601.67000000004,207.6250,32980.62
+2023-24,ministry of justice,the office of the public guardian,12,44548841.2100000016,1629.0039,27347.29
+2023-24,ministry of justice,youth justice board for england and wales,12,4667579.57000000000,92.5775,50418.08
+2023-24,northern ireland office,northern ireland office,12,7533480.34,157.4450,47848.33
+2023-24,office of qualifications and examinations regulation,office of qualifications and examinations regulation,12,16014242.85,343.6667,46598.18
+2023-24,united kingdom statistics authority,united kingdom statistics authority,12,210208605.07,5159.1350,40744.93
+2024-25,attorney general s departments,attorney general s office,12,2992931.76,51.9708,57588.74
+2024-25,attorney general s departments,crown prosecution service inspectorate,12,1485905.87,20.4910,72515.21
+2024-25,attorney general s departments,government legal department,12,177919561.25,2903.6449,61274.56
+2024-25,attorney general s departments,serious fraud office,12,26526480.6599999990,513.3478,51673.51
+2024-25,cabinet office,cabinet office,12,339603010.81,6521.2996,52075.97
+2024-25,cabinet office,central civil service fast stream,12,60351107.83,1815.2225,33247.22
+2024-25,cabinet office,crown commercial service,12,30749384.29,634.3250,48475.76
+2024-25,cabinet office,government commercial organisation,12,118885134.99,1510.1697,78723.03
+2024-25,charity commission,charity commission,12,18570698.78,440.0000,42206.13
+2024-25,competition and markets authority,competition and markets authority,12,72956338.28,1102.1583,66194.06
+2024-25,department for education,construction industry training board,12,39171922.19,842.7667,46480.15
+2024-25,department for education,department for education,12,342223405.70,6937.3417,49330.63
+2024-25,department for education,engineering construction industry training board,12,5110727.37,99.9667,51124.32
+2024-25,department for education,institute for apprenticeships and technical education,12,16585460.52,279.6150,59315.35
+2024-25,department for education,located,12,4005645.86,52.6208,76122.81
+2024-25,department for education,office for students,12,24117505.65,469.5148,51366.87
+2024-25,department for education,standards and testing agency,12,6285636.07,133.7183,47006.54
+2024-25,department for education,student loans company ltd,12,103552718.77,3146.0744,32914.90
+2024-25,department for education,teaching regulation authority,12,3356388.26,96.1933,34892.11
+2024-25,department for education,the office of the children s commissioner,12,1580505.72,28.4250,55602.66
+2024-25,department for energy security and net zero desnz,civil nuclear police authority cnpa,12,70952456.44,1609.7440,44076.86
+2024-25,department for energy security and net zero desnz,department for energy security and net zero desnz,12,250181032.38,4498.6542,55612.42
+2024-25,department for energy security and net zero desnz,north sea transitory authority nsta,12,16877298.86,225.7500,74761.01
+2024-25,department for energy security and net zero desnz,nuclear decommissioning authority nda,12,30249041.49,368.9317,81990.91
+2024-25,department for energy security and net zero desnz,ukaea,12,108482448.97,2000.5755,54225.62
+2024-25,department for transport,active travel england,12,4685246.69,82.4045,56856.68
+2024-25,department for transport,british transport police authority,12,844871.96,12.9683,65148.85
+2024-25,department for transport,department for transport,12,198489228.02,3778.1667,52535.86
+2024-25,department for transport,driver and vehicle licensing agency,12,168567175.54,5592.8333,30139.85
+2024-25,department for transport,driver and vehicle standards agency,12,146571451.81,4569.0000,32079.55
+2024-25,department for transport,high speed 2,12,143469831.79,1936.5833,74084.00
+2024-25,department for transport,maritime and coastguard agency,12,47922652.63,1223.2500,39176.50
+2024-25,department for transport,northern lighthouse board,12,8960251.50,180.9542,49516.69
+2024-25,department for transport,transport focus,12,2469837.00,41.8542,59010.54
+2024-25,department for transport,trinity house,12,13009308.20,284.6167,45708.17
+2024-25,department for transport,vehicle certification agency,12,9227542.87,225.4733,40925.21
+2024-25,department for work and pensions,department for work and pensions,12,2744518098.93,83314.1667,32941.79
+2024-25,department for work and pensions,health and safety executive,12,130813288.69,2911.3333,44932.43
+2024-25,department for work and pensions,money and pensions service,12,30956394.42,481.7500,64258.21
+2024-25,department for work and pensions,the pensions regulator,12,53137380.24,911.2500,58312.63
+2024-25,department of health and social care,care quality commission,12,134831217.00,3451.8333,39060.76
+2024-25,department of health and social care,department of health and social care excl agencies,12,182137006.13,3427.5000,53139.90
+2024-25,department of health and social care,health research authority,12,11796935.86,245.4933,48054.00
+2024-25,department of health and social care,human fertilisation and embryology authority,12,3664006.00,71.0667,51557.31
+2024-25,department of health and social care,human tissue authority,12,3059821.94,55.3383,55292.99
+2024-25,department of health and social care,medicines and healthcare products regulatory agency,12,74064809.40,1375.2500,53855.52
+2024-25,department of health and social care,nhs blood and transplant,12,240552479.44,5769.9167,41690.81
+2024-25,department of health and social care,nhs business services authority,12,153000296.67,4519.0000,33857.11
+2024-25,department of health and social care,nhs england,12,958505840.67,14283.1500,67107.45
+2024-25,department of health and social care,nhs resolution,12,39631743.64,770.1817,51457.66
+2024-25,food standards agency,food standards agency,12,64570401.359999999,1542.5667,41859.07
+2024-25,foreign commonwealth and development office,british council,12,56934429.93,1093.7575,52053.98
+2024-25,foreign commonwealth and development office,fcdo services,12,50133807.53,1153.4250,43465.16
+2024-25,foreign commonwealth and development office,foreign commonwealth and development office,12,418636996.81,8098.5175,51693.04
+2024-25,foreign commonwealth and development office,great britain china centre,12,446211.66,8.3050,53728.07
+2024-25,foreign commonwealth and development office,westminster foundation for democracy,12,3131635.37,64.3333,48678.27
+2024-25,foreign commonwealth and development office,wilton park executive agency,12,3450002.23,82.9150,41608.90
+2024-25,hm revenue and customs,hm revenue and customs,12,2404295972.59,61181.7500,39297.60
+2024-25,home office,disclosure and barring service,12,42521742.0800000008,1210.1425,35137.80
+2024-25,home office,gangmasters and labour abuse authority,12,3854036.2599999998,105.3808,36572.46
+2024-25,home office,home office excl agencies,12,1837747243.93999993,48875.6641,37600.46
+2024-25,home office,independent office for police conduct,12,39168515,920.1558,42567.26
+2024-25,home office,security industry authority,12,14236622.8900000000,337.0708,42236.30
+2024-25,ministry of defence,defence equipment and support,12,478155538.00,11003.9167,43453.21
+2024-25,ministry of defence,defence science and technology laboratory,12,234456020.36,4928.4058,47572.39
+2024-25,ministry of defence,ministry of defence,12,2144013054.42,38005.5833,56413.11
+2024-25,ministry of defence,uk hydrographic office,12,38466541.47,946.7158,40631.56
+2024-25,ministry of justice,children and family court advisory and support services,12,124972475.599999962,2010.7350,62152.63
+2024-25,ministry of justice,criminal cases review commission,12,7011772,109.7408,63893.92
+2024-25,ministry of justice,criminal injuries compensation authority,12,9027975.7100000000,302.4609,29848.40
+2024-25,ministry of justice,hm courts and tribunals service,12,448707272.629999984,14418.1989,31120.90
+2024-25,ministry of justice,hm prison and probation service,12,2152887482.67999991,64823.9504,33211.30
+2024-25,ministry of justice,independent monitoring authority for the citizens rights agreements,12,2647413.18000000003,59.5861,44430.03
+2024-25,ministry of justice,judicial appointments commission,12,4473279.31999999960,98.6750,45333.46
+2024-25,ministry of justice,legal aid agency,12,43466375.4099999994,1203.7012,36110.60
+2024-25,ministry of justice,legal services board,12,3840937.88999999860,38.2283,100473.59
+2024-25,ministry of justice,ministry of justice,12,358944395.219999982,7810.6431,45955.81
+2024-25,ministry of justice,parole board,12,7635341.4100000003,232.4000,32854.31
+2024-25,ministry of justice,the office of the public guardian,12,47644782.8100000017,1701.7119,27998.15
+2024-25,ministry of justice,youth justice board for england and wales,12,4549432.10000000010,90.8017,50102.96
+2024-25,office for standards in education children s services and skills,office for standards in education children s services and skills,12,112014604.15,1943.8333,57625.62
+2024-25,office of qualifications and examinations regulation,office of qualifications and examinations regulation,12,17316695.22,354.3333,48871.20
+2025-26,attorney general s departments,attorney general s office,12,3614561.48,60.4732,59771.30
+2025-26,attorney general s departments,crown prosecution service,12,353519443.930004894,7431.6440,47569.48
+2025-26,attorney general s departments,crown prosecution service inspectorate,12,1827103.45,25.3577,72053.32
+2025-26,attorney general s departments,government legal department,12,197507294.42,3077.8500,64170.54
+2025-26,attorney general s departments,serious fraud office,12,29619574.6100000028,563.4965,52563.90
+2025-26,cabinet office,cabinet office,12,321779393.69,6084.6947,52883.41
+2025-26,cabinet office,central civil service fast stream,12,70264426.60,2029.3358,34624.35
+2025-26,cabinet office,civil service commission,12,1411785.22,26.5793,53116.01
+2025-26,cabinet office,crown commercial service,12,34989089.96,701.2500,49895.32
+2025-26,cabinet office,government commercial organisation,12,122570235.93,1526.2571,80307.72
+2025-26,cabinet office,government property agency,12,24017389.40,422.6667,56823.48
+2025-26,charity commission,charity commission,12,18315514.27,420.6667,43539.26
+2025-26,competition and markets authority,competition and markets authority,12,70478013.00,1020.5117,69061.45
+2025-26,department for culture media and sport,department for culture media and sport,12,58489347.92,1094.4417,53442.18
+2025-26,department for education,construction industry training board,12,47006153.47,977.0000,48112.75
+2025-26,department for education,engineering construction industry training board,12,5910623.15,110.3333,53570.60
+2025-26,department for education,located,12,3852799.05,49.2500,78229.42
+2025-26,department for education,oak national academy,12,7025470.86,101.0000,69559.12
+2025-26,department for education,office for students,12,27103259.98,496.0833,54634.49
+2025-26,department for education,student loans company ltd,12,106513596.70,3091.0000,34459.27
+2025-26,department for education,the office of the children s commissioner,12,1724638.46,28.6667,60161.81
+2025-26,department for science innovation and technology dsit,department for science inovation and technology dsit,12,179038070.00,3189.1042,56140.55
+2025-26,department for science innovation and technology dsit,information commissioner s office ico,12,53287148.88,1076.8687,49483.42
+2025-26,department for science innovation and technology dsit,met office,12,105172671.00,2376.0896,44262.92
+2025-26,department for science innovation and technology dsit,uk intellectual property office,12,78278590.00,1646.3600,47546.46
+2025-26,department for science innovation and technology dsit,uk space agency,12,16567276.88,317.1533,52237.44
+2025-26,department for science innovation and technology dsit,ukri,12,392831727.43,7575.7617,51853.76
+2025-26,department for transport,british transport police authority,12,786111.00,10.8475,72469.32
+2025-26,department for transport,department for transport,12,225190274.74,3397.3750,66283.61
+2025-26,department for transport,driver and vehicle licensing agency,12,172587199.80,5450.1732,31666.37
+2025-26,department for transport,driver and vehicle standards agency,12,169912919.00,4838.7117,35115.32
+2025-26,department for transport,high speed 2,12,144823352.11,1863.3792,77720.81
+2025-26,department for transport,maritime and coastguard agency,12,49393752.17,1225.9233,40291.06
+2025-26,department for transport,northern lighthouse board,12,9527885.30,189.0892,50388.32
+2025-26,department for transport,trinity house,12,14367209.83,303.8328,47286.57
+2025-26,department for transport,vehicle certification agency,12,10489903.70,246.4300,42567.48
+2025-26,department for work and pensions,department for work and pensions,12,2911003819.69,84430.1667,34478.24
+2025-26,department for work and pensions,health and safety executive,12,152969515.90,3029.6667,50490.54
+2025-26,department for work and pensions,money and pensions service,12,35598843.74,573.7500,62045.92
+2025-26,department for work and pensions,the pensions regulator,12,56508996.74,940.2500,60099.97
+2025-26,department of health and social care,care quality commission,12,144770366.00,3473.0000,41684.53
+2025-26,department of health and social care,department of health and social care excl agencies,12,203757552.88,3440.5833,59221.80
+2025-26,department of health and social care,health research authority,12,13071147.75,259.0833,50451.52
+2025-26,department of health and social care,human fertilisation and embryology authority,12,3877109.91,78.0000,49706.54
+2025-26,department of health and social care,human tissue authority,12,3418258.02,59.2500,57692.12
+2025-26,department of health and social care,medicines and healthcare products regulatory agency,12,83263854.74,1527.7500,54500.97
+2025-26,department of health and social care,national institute for health and care excellence,12,47880417.04,770.8333,62115.14
+2025-26,department of health and social care,nhs blood and transplant,12,258785582.90,5987.0000,43224.58
+2025-26,department of health and social care,nhs business services authority,12,179890380.79,5070.5833,35477.26
+2025-26,department of health and social care,nhs england,12,997809906.80,14264.4167,69950.98
+2025-26,department of health and social care,nhs resolution,12,43912348.43,829.8333,52917.07
+2025-26,department of health and social care,uk health security agency,12,292123389.32,5545.0833,52681.51
+2025-26,food standards agency,food standards agency,12,67819541.33,1540.5833,44021.99
+2025-26,foreign commonwealth and development office,british council,12,56757904.70,977.9467,58037.83
+2025-26,foreign commonwealth and development office,fcdo services,12,54931421.68,1154.8317,47566.60
+2025-26,foreign commonwealth and development office,foreign commonwealth and development office,12,426168187.66,7795.8817,54665.81
+2025-26,foreign commonwealth and development office,great britain china centre,12,512563.57,9.3217,54986.26
+2025-26,foreign commonwealth and development office,westminster foundation for democracy,12,3608028.62,66.8917,53938.39
+2025-26,foreign commonwealth and development office,wilton park executive agency,12,3568058.34,83.2792,42844.55
+2025-26,hm revenue and customs,hm revenue and customs,12,2600370177.72,64170.5242,40522.81
+2025-26,hm revenue and customs,valuation office agency,12,164854573.57,3903.7192,42230.13
+2025-26,hm treasury,government internal audit agency,12,24941568.33,427.5067,58341.94
+2025-26,hm treasury,hm treasury,12,116332147.54,2093.9717,55555.74
+2025-26,hm treasury,office of budget responsibility,12,3474892.03,50.6800,68565.35
+2025-26,hm treasury,uk government investments,12,12961346.50,144.4858,89706.69
+2025-26,home office,disclosure and barring service,12,45587047.1300000014,1247.5256,36541.97
+2025-26,home office,gangmasters and labour abuse authority,12,4191493.53999999876,108.4650,38643.74
+2025-26,home office,home office excl agencies,12,1983682929.78000014,48404.6136,40981.28
+2025-26,home office,independent office for police conduct,12,40923732,941.5892,43462.41
+2025-26,home office,national crime agency,12,279541795.120000005,5737.0100,48726.04
+2025-26,home office,security industry authority,12,15117765.5699999994,348.8900,43331.04
+2025-26,ministry of defence,defence equipment and support,12,491464170.73,10251.5833,47940.32
+2025-26,ministry of defence,defence science and technology laboratory,12,236462560.97,4699.7500,50313.86
+2025-26,ministry of defence,ministry of defence,12,2231869789.01,35097.7500,63590.11
+2025-26,ministry of defence,submarine delivery agency,12,143709203.59,2438.1667,58941.50
+2025-26,ministry of defence,uk hydrographic office,12,39201431.58,922.0833,42513.98
+2025-26,ministry of housing communities and local government,hm land registry,12,247490475.71,6273.9917,39447.05
+2025-26,ministry of housing communities and local government,homes england,12,92752834.20,1526.3000,60769.73
+2025-26,ministry of housing communities and local government,housing ombudsman service,12,26049106.31,529.3333,49211.16
+2025-26,ministry of housing communities and local government,leasehold advisory service,12,1745239.53,30.2167,57757.51
+2025-26,ministry of housing communities and local government,ministry of housing communities and local government,12,202678980.26,3790.8833,53464.84
+2025-26,ministry of housing communities and local government,planning inspectorate,12,49632909.50,971.3917,51094.64
+2025-26,ministry of housing communities and local government,queen elizabeth ii conference centre,12,2550846.21,51.0500,49967.60
+2025-26,ministry of housing communities and local government,regulator of social housing,12,21268280.00,340.5917,62445.10
+2025-26,ministry of housing communities and local government,valuation tribunal service,12,2782795.84,59.8500,46496.17
+2025-26,ministry of justice,children and family court advisory and support services,12,134394628.709999966,2019.0909,66561.95
+2025-26,ministry of justice,criminal cases review commission,12,7831905,116.9800,66950.80
+2025-26,ministry of justice,criminal injuries compensation authority,12,10419227.9300000003,328.2084,31745.77
+2025-26,ministry of justice,hm courts and tribunals service,12,473884548.389999989,14540.8470,32589.89
+2025-26,ministry of justice,hm prison and probation service,12,2279043030.41000024,64495.5881,35336.42
+2025-26,ministry of justice,independent monitoring authority for the citizens rights agreements,12,2857780.32000000001,57.4308,49760.38
+2025-26,ministry of justice,judicial appointments commission,12,4893250.26999999976,107.2842,45610.18
+2025-26,ministry of justice,legal aid agency,12,46810931.9300000019,1243.1668,37654.59
+2025-26,ministry of justice,legal services board,12,4335036.12999999989,43.2775,100168.45
+2025-26,ministry of justice,ministry of justice,12,391726037.570000018,8088.4513,48430.29
+2025-26,ministry of justice,parole board,12,7848217.8200000000,231.8333,33852.84
+2025-26,ministry of justice,the office of the public guardian,12,49073912.5500000027,1692.2944,28998.45
+2025-26,ministry of justice,youth justice board for england and wales,12,4729363.48000000004,92.4308,51166.51
+2025-26,office for standards in education children s services and skills,office for standards in education children s services and skills,12,122288650.84,2028.1667,60295.17
+2025-26,office of qualifications and examinations regulation,office of qualifications and examinations regulation,12,17464634.84,337.3333,51772.63

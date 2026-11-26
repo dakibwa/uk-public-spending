@@ -1,0 +1,19 @@
+financial_year,department,share_of_baseline_pct,reported_efficiencies_gbp_m,other_savings_gbp_m,measurement,source_id,source_table
+2025-26,DHSC,5.2,6355,3993,departmental outturn,save_0,Table 1
+2025-26,MoD,2.1,439,377,departmental outturn,save_0,Table 1
+2025-26,DfE,2.3,984,1152,departmental outturn,save_0,Table 1
+2025-26,HO,3.4,253,367,departmental outturn,save_0,Table 1
+2025-26,MoJ,2.2,159,96,departmental outturn,save_0,Table 1
+2025-26,HMRC,2.4,137,0,departmental outturn,save_0,Table 1
+2025-26,DWP,4.4,417,31,departmental outturn,save_0,Table 1
+2025-26,DESNZ,2.8,0,50,departmental outturn,save_0,Table 1
+2025-26,DEFRA,9.4,54,379,departmental outturn,save_0,Table 1
+2025-26,DBT,3.5,23,41,departmental outturn,save_0,Table 1
+2025-26,HMT,3.4,12,1,departmental outturn,save_0,Table 1
+2025-26,CO,14.8,61,62,departmental outturn,save_0,Table 1
+2025-26,FCDO,4.7,64,36,departmental outturn,save_0,Table 1
+2025-26,MHCLG,15.7,7,588,departmental outturn,save_0,Table 1
+2025-26,DCMS,3.4,23,28,departmental outturn,save_0,Table 1
+2025-26,DfT,2.3,190,0,departmental outturn,save_0,Table 1
+2025-26,DSIT,10.6,12,31,latest estimate,save_0,Table 1
+2025-26,TOTAL,4.1,9192,7231,published total,save_0,Table 1

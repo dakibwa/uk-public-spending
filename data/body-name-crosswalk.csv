@@ -1,0 +1,684 @@
+series,source_label,source_rows,govuk_slug,match_basis
+civil_service_grade_records,Accountant in Bankruptcy,165,,unmatched
+civil_service_grade_records,Active Travel England,84,active-travel-england,name or documented alias
+civil_service_grade_records,"Advisory, Conciliation and Arbitration Service",165,acas,name or documented alias
+civil_service_grade_records,Animal and Plant Health Agency,165,animal-and-plant-health-agency,name or documented alias
+civil_service_grade_records,Attorney General's Office,165,attorney-generals-office,name or documented alias
+civil_service_grade_records,Building Digital UK,84,building-digital-uk,name or documented alias
+civil_service_grade_records,Cabinet Office (excl. agencies),145,cabinet-office,name or documented alias
+civil_service_grade_records,Cabinet Office (excl. agencies) 4,14,cabinet-office,name or documented alias
+civil_service_grade_records,Cabinet Office (excl. agencies) 6,6,cabinet-office,name or documented alias
+civil_service_grade_records,Central Civil Service Fast Stream,84,,unmatched
+civil_service_grade_records,"Centre for Environment, Fisheries and Aquaculture Science",165,centre-for-environment-fisheries-and-aquaculture-science,name or documented alias
+civil_service_grade_records,Charity Commission,165,charity-commission,name or documented alias
+civil_service_grade_records,Companies House,165,companies-house,name or documented alias
+civil_service_grade_records,Competition and Markets Authority,165,competition-and-markets-authority,name or documented alias
+civil_service_grade_records,Consumer Scotland,42,,unmatched
+civil_service_grade_records,Criminal Injuries Compensation Authority,165,criminal-injuries-compensation-authority,name or documented alias
+civil_service_grade_records,Crown Commercial Service,165,crown-commercial-service,name or documented alias
+civil_service_grade_records,Crown Office and Procurator Fiscal Service,165,,unmatched
+civil_service_grade_records,Crown Prosecution Service,165,crown-prosecution-service,name or documented alias
+civil_service_grade_records,Crown Prosecution Service Inspectorate,60,,unmatched
+civil_service_grade_records,Debt Management Office,60,,unmatched
+civil_service_grade_records,Defence Electronics & Components Agency 4,14,,unmatched
+civil_service_grade_records,Defence Electronics & Components Agency 5,6,,unmatched
+civil_service_grade_records,Defence Electronics and Components Agency,83,,unmatched
+civil_service_grade_records,Defence Equipment and Support,165,defence-equipment-and-support,name or documented alias
+civil_service_grade_records,Defence Science and Technology Laboratory,165,defence-science-and-technology-laboratory,name or documented alias
+civil_service_grade_records,Department for Business and Trade (excl. agencies),63,department-for-business-and-trade,name or documented alias
+civil_service_grade_records,"Department for Business, Energy and Industrial Strategy (excl. agencies)",102,department-for-business-energy-and-industrial-strategy,name or documented alias
+civil_service_grade_records,"Department for Culture, Media and Sport",63,department-for-culture-media-and-sport,name or documented alias
+civil_service_grade_records,"Department for Culture, Media and Sport (excl. agencies)",21,department-for-culture-media-and-sport,name or documented alias
+civil_service_grade_records,"Department for Digital, Culture, Media and Sport",81,department-for-digital-culture-media-and-sport,name or documented alias
+civil_service_grade_records,Department for Education,40,department-for-education,name or documented alias
+civil_service_grade_records,Department for Education (excl. agencies),125,department-for-education,name or documented alias
+civil_service_grade_records,Department for Energy Security and Net Zero,63,department-for-energy-security-and-net-zero,name or documented alias
+civil_service_grade_records,"Department for Environment, Food and Rural Affairs (excl. agencies)",165,department-for-environment-food-rural-affairs,name or documented alias
+civil_service_grade_records,Department for Exiting the European Union,20,department-for-exiting-the-european-union,name or documented alias
+civil_service_grade_records,Department for International Development,40,department-for-international-development,name or documented alias
+civil_service_grade_records,Department for International Trade,102,department-for-international-trade,name or documented alias
+civil_service_grade_records,"Department for Levelling Up, Housing and Communities (excl. agencies)",21,department-for-levelling-up-housing-and-communities,name or documented alias
+civil_service_grade_records,"Department for Levelling Up, Housing and Communities (excl. agencies) [Note 13]",42,,unmatched
+civil_service_grade_records,"Department for Science, Innovation and Technology (excl. agencies)",63,department-for-science-innovation-and-technology,name or documented alias
+civil_service_grade_records,Department for Transport (excl. agencies),158,department-for-transport,name or documented alias
+civil_service_grade_records,Department for Transport (excl. agencies) [Note 25],7,,unmatched
+civil_service_grade_records,Department for Work and Pensions,40,department-for-work-pensions,name or documented alias
+civil_service_grade_records,Department for Work and Pensions (excl. agencies),125,department-for-work-pensions,name or documented alias
+civil_service_grade_records,Department of Health and Social Care (excl. agencies),165,department-of-health-and-social-care,name or documented alias
+civil_service_grade_records,Disclosure Scotland,165,,unmatched
+civil_service_grade_records,Driver and Vehicle Licensing Agency,165,driver-and-vehicle-licensing-agency,name or documented alias
+civil_service_grade_records,Driver and Vehicle Standards Agency,165,driver-and-vehicle-standards-agency,name or documented alias
+civil_service_grade_records,ESTYN,60,estyn,name or documented alias
+civil_service_grade_records,Education Scotland,165,,unmatched
+civil_service_grade_records,Education and Skills Funding Agency,144,education-and-skills-funding-agency,name or documented alias
+civil_service_grade_records,Estyn,105,estyn,name or documented alias
+civil_service_grade_records,FCDO Services,105,fcdo-services,name or documented alias
+civil_service_grade_records,FCDO Services 6,14,fcdo-services,name or documented alias
+civil_service_grade_records,FCDO Services 8,6,fcdo-services,name or documented alias
+civil_service_grade_records,FCO Services,40,fco-services,name or documented alias
+civil_service_grade_records,Food Standards Agency,165,food-standards-agency,name or documented alias
+civil_service_grade_records,Food Standards Scotland,165,,unmatched
+civil_service_grade_records,Foreign and Commonwealth Office (excl. agencies),40,foreign-commonwealth-office,name or documented alias
+civil_service_grade_records,"Foreign, Commonwealth and Development Office (excl. agencies)",105,foreign-commonwealth-development-office,name or documented alias
+civil_service_grade_records,"Foreign, Commonwealth and Development Office (excl. agencies) 5",14,foreign-commonwealth-development-office,name or documented alias
+civil_service_grade_records,"Foreign, Commonwealth and Development Office (excl. agencies) 7",6,foreign-commonwealth-development-office,name or documented alias
+civil_service_grade_records,Forestry and Land Scotland,125,,unmatched
+civil_service_grade_records,Forestry and Land Scotland 6,14,,unmatched
+civil_service_grade_records,Forestry and Land Scotland 7,6,,unmatched
+civil_service_grade_records,Government Actuary's Department,165,government-actuarys-department,name or documented alias
+civil_service_grade_records,Government Commercial Organisation,84,,unmatched
+civil_service_grade_records,Government Internal Audit Agency,165,government-internal-audit-agency,name or documented alias
+civil_service_grade_records,Government Legal Department,165,government-legal-department,name or documented alias
+civil_service_grade_records,Government Property Agency,145,government-property-agency,name or documented alias
+civil_service_grade_records,Government Property Agency 4,14,government-property-agency,name or documented alias
+civil_service_grade_records,Government Property Agency 5,6,government-property-agency,name or documented alias
+civil_service_grade_records,Government in Parliament,40,,unmatched
+civil_service_grade_records,HM Courts and Tribunals Service,125,hm-courts-and-tribunals-service,name or documented alias
+civil_service_grade_records,HM Crown Prosecution Service Inspectorate,105,hm-crown-prosecution-service-inspectorate,name or documented alias
+civil_service_grade_records,HM Land Registry,165,land-registry,name or documented alias
+civil_service_grade_records,HM Prison and Probation Service,125,hm-prison-and-probation-service,name or documented alias
+civil_service_grade_records,HM Revenue and Customs,40,hm-revenue-customs,name or documented alias
+civil_service_grade_records,HM Revenue and Customs (excl. agencies),125,hm-revenue-customs,name or documented alias
+civil_service_grade_records,HM Treasury,40,hm-treasury,name or documented alias
+civil_service_grade_records,HM Treasury (excl. agencies),125,hm-treasury,name or documented alias
+civil_service_grade_records,Health and Safety Executive,165,health-and-safety-executive,name or documented alias
+civil_service_grade_records,Her Majesty's Courts and Tribunals Service,40,,unmatched
+civil_service_grade_records,Her Majesty's Prison and Probation Service,40,,unmatched
+civil_service_grade_records,Home Office,125,home-office,name or documented alias
+civil_service_grade_records,Home Office (excl. agencies),20,home-office,name or documented alias
+civil_service_grade_records,Home Office (incl. agencies),20,,unmatched
+civil_service_grade_records,Insolvency Service,60,insolvency-service,name or documented alias
+civil_service_grade_records,Institute for Apprenticeships and Technical Education,124,institute-for-apprenticeships-and-technical-education,name or documented alias
+civil_service_grade_records,Institute for Apprenticeships and Technical Education 6,14,institute-for-apprenticeships-and-technical-education,name or documented alias
+civil_service_grade_records,Institute for Apprenticeships and Technical Education 8,6,institute-for-apprenticeships-and-technical-education,name or documented alias
+civil_service_grade_records,Intellectual Property Office,105,intellectual-property-office,name or documented alias
+civil_service_grade_records,Legal Aid Agency,165,legal-aid-agency,name or documented alias
+civil_service_grade_records,Maritime and Coastguard Agency,165,maritime-and-coastguard-agency,name or documented alias
+civil_service_grade_records,Medicines and Healthcare Products Regulatory Agency,165,medicines-and-healthcare-products-regulatory-agency,name or documented alias
+civil_service_grade_records,Met Office,165,met-office,name or documented alias
+civil_service_grade_records,Ministry of Defence,20,ministry-of-defence,name or documented alias
+civil_service_grade_records,Ministry of Defence (excl. agencies),125,ministry-of-defence,name or documented alias
+civil_service_grade_records,Ministry of Defence 5,14,ministry-of-defence,name or documented alias
+civil_service_grade_records,Ministry of Defence 6 7,6,ministry-of-defence,name or documented alias
+civil_service_grade_records,"Ministry of Housing, Communities and Local Government (excl. agencies)",102,ministry-of-housing-communities-local-government,name or documented alias
+civil_service_grade_records,Ministry of Justice (excl. agencies),165,ministry-of-justice,name or documented alias
+civil_service_grade_records,National Crime Agency,165,national-crime-agency,name or documented alias
+civil_service_grade_records,National Infrastructure Commission,144,national-infrastructure-commission,name or documented alias
+civil_service_grade_records,National Records of Scotland,165,national-records-of-scotland,name or documented alias
+civil_service_grade_records,National Savings and Investments,165,nsandi,name or documented alias
+civil_service_grade_records,Northern Ireland Office,165,northern-ireland-office,name or documented alias
+civil_service_grade_records,Office for Budget Responsibility,165,office-for-budget-responsibility,name or documented alias
+civil_service_grade_records,"Office for Standards in Education, Children's Services and Skills",165,ofsted,name or documented alias
+civil_service_grade_records,Office of Gas and Electricity Markets,165,ofgem,name or documented alias
+civil_service_grade_records,Office of Qualifications and Examinations Regulation,125,ofqual,name or documented alias
+civil_service_grade_records,Office of Rail and Road,165,office-of-rail-and-road,name or documented alias
+civil_service_grade_records,Office of the Public Guardian,165,office-of-the-public-guardian,name or documented alias
+civil_service_grade_records,Office of the Scottish Charity Regulator,165,,unmatched
+civil_service_grade_records,Office of the Secretary of State for Scotland (incl. Office of the Advocate General for Scotland),105,,unmatched
+civil_service_grade_records,Office of the Secretary of State for Wales,105,office-of-the-secretary-of-state-for-wales,name or documented alias
+civil_service_grade_records,Ofqual,40,ofqual,name or documented alias
+civil_service_grade_records,Planning Inspectorate,165,planning-inspectorate,name or documented alias
+civil_service_grade_records,Public Health England,60,public-health-england,name or documented alias
+civil_service_grade_records,Queen Elizabeth II Centre,165,,unmatched
+civil_service_grade_records,Registers of Scotland,165,,unmatched
+civil_service_grade_records,Revenue Scotland,165,,unmatched
+civil_service_grade_records,Royal Fleet Auxiliary,165,,unmatched
+civil_service_grade_records,Rural Payments Agency,165,rural-payments-agency,name or documented alias
+civil_service_grade_records,Scotland Office (incl. Office of the Advocate General for Scotland),60,,unmatched
+civil_service_grade_records,Scottish Courts and Tribunals Service,165,,unmatched
+civil_service_grade_records,Scottish Fiscal Commission,165,,unmatched
+civil_service_grade_records,Scottish Forestry,125,,unmatched
+civil_service_grade_records,Scottish Forestry 7,14,,unmatched
+civil_service_grade_records,Scottish Forestry 8,6,,unmatched
+civil_service_grade_records,Scottish Government (excl. agencies),165,the-scottish-government,name or documented alias
+civil_service_grade_records,Scottish Housing Regulator,165,,unmatched
+civil_service_grade_records,Scottish Prison Service,165,,unmatched
+civil_service_grade_records,Scottish Public Pensions Agency,165,,unmatched
+civil_service_grade_records,Serious Fraud Office,165,serious-fraud-office,name or documented alias
+civil_service_grade_records,Skills England,21,skills-england,name or documented alias
+civil_service_grade_records,Social Security Scotland,145,,unmatched
+civil_service_grade_records,Social Security Scotland 10,6,,unmatched
+civil_service_grade_records,Social Security Scotland 8,14,,unmatched
+civil_service_grade_records,Standards and Testing Agency,165,standards-and-testing-agency,name or documented alias
+civil_service_grade_records,Student Awards Agency for Scotland,165,,unmatched
+civil_service_grade_records,Submarine Delivery Agency,125,submarine-delivery-agency,name or documented alias
+civil_service_grade_records,Submarine Delivery Agency 5,14,submarine-delivery-agency,name or documented alias
+civil_service_grade_records,Submarine Delivery Agency 6,6,submarine-delivery-agency,name or documented alias
+civil_service_grade_records,Teaching Regulation Agency,145,teaching-regulation-agency,name or documented alias
+civil_service_grade_records,Teaching Regulation Agency 7,14,teaching-regulation-agency,name or documented alias
+civil_service_grade_records,Teaching Regulation Agency 9,6,teaching-regulation-agency,name or documented alias
+civil_service_grade_records,The Insolvency Service,105,insolvency-service,name or documented alias
+civil_service_grade_records,The National Archives,165,the-national-archives,name or documented alias
+civil_service_grade_records,Transport Scotland,165,,unmatched
+civil_service_grade_records,UK Debt Management Office,105,uk-debt-management-office,name or documented alias
+civil_service_grade_records,UK Export Finance,165,uk-export-finance,name or documented alias
+civil_service_grade_records,UK Health Security Agency,63,uk-health-security-agency,name or documented alias
+civil_service_grade_records,UK Health Security Agency [Note 12],42,,unmatched
+civil_service_grade_records,UK Hydrographic Office,165,uk-hydrographic-office,name or documented alias
+civil_service_grade_records,UK Intellectual Property Office,60,,unmatched
+civil_service_grade_records,UK Space Agency,165,uk-space-agency,name or documented alias
+civil_service_grade_records,UK Statistics Authority,105,uk-statistics-authority,name or documented alias
+civil_service_grade_records,UK Supreme Court,165,supreme-court-of-the-united-kingdom,name or documented alias
+civil_service_grade_records,United Kingdom Statistics Authority,60,,unmatched
+civil_service_grade_records,Valuation Office Agency,165,valuation-office-agency,name or documented alias
+civil_service_grade_records,Vehicle Certification Agency,165,vehicle-certification-agency,name or documented alias
+civil_service_grade_records,Veterinary Medicines Directorate,165,veterinary-medicines-directorate,name or documented alias
+civil_service_grade_records,Wales Office,60,wales-office,name or documented alias
+civil_service_grade_records,Water Services Regulation Authority,145,the-water-services-regulation-authority,name or documented alias
+civil_service_grade_records,Water Services Regulation Authority 11,6,the-water-services-regulation-authority,name or documented alias
+civil_service_grade_records,Water Services Regulation Authority 9,14,the-water-services-regulation-authority,name or documented alias
+civil_service_grade_records,Welsh Government,40,welsh-government,name or documented alias
+civil_service_grade_records,Welsh Government (excl. agencies),125,welsh-government,name or documented alias
+civil_service_grade_records,Welsh Revenue Authority,145,,unmatched
+civil_service_grade_records,Welsh Revenue Authority 10,14,,unmatched
+civil_service_grade_records,Welsh Revenue Authority 12,6,,unmatched
+civil_service_grade_records,Wilton Park,165,wilton-park,name or documented alias
+monthly_workforce_records,Active Travel England,50,active-travel-england,name or documented alias
+monthly_workforce_records,Advisory Conciliation & Arbitration Service (ACAS),39,,unmatched
+monthly_workforce_records,Advisory Conciliation and Arbitration Service,18,acas,name or documented alias
+monthly_workforce_records,Agriculture and Horticulture Development Board,140,agriculture-and-horticulture-development-board,name or documented alias
+monthly_workforce_records,Animal and Plant Health Agency,140,animal-and-plant-health-agency,name or documented alias
+monthly_workforce_records,Attorney General's Office,99,attorney-generals-office,name or documented alias
+monthly_workforce_records,Big Lottery Fund,10,big-lottery-fund,name or documented alias
+monthly_workforce_records,British Council,60,british-council,name or documented alias
+monthly_workforce_records,British Transport Police Authority,70,british-transport-police-authority,name or documented alias
+monthly_workforce_records,Building Digital UK (BDUK),6,,unmatched
+monthly_workforce_records,Building Digital UK - (BDUK),32,,unmatched
+monthly_workforce_records,Cabinet Office,64,cabinet-office,name or documented alias
+monthly_workforce_records,Care Quality Commission,70,care-quality-commission,name or documented alias
+monthly_workforce_records,Central Civil Service Fast Stream,52,,unmatched
+monthly_workforce_records,Centre for Environment Fisheries and Aquaculture Science,21,centre-for-environment-fisheries-and-aquaculture-science,name or documented alias
+monthly_workforce_records,"Centre for Environment, Fisheries and Aquaculture Science",119,centre-for-environment-fisheries-and-aquaculture-science,name or documented alias
+monthly_workforce_records,Charity Commission,62,charity-commission,name or documented alias
+monthly_workforce_records,Children and Family Court Advisory and Support Services,67,,unmatched
+monthly_workforce_records,Civil Nuclear Police Authority,12,civil-nuclear-police-authority,name or documented alias
+monthly_workforce_records,Civil Nuclear Police Authority (CNPA),60,,unmatched
+monthly_workforce_records,Civil Service Commission,65,civil-service-commission,name or documented alias
+monthly_workforce_records,Coal Authority,51,the-coal-authority,name or documented alias
+monthly_workforce_records,Committee on Climate Change,12,committee-on-climate-change,name or documented alias
+monthly_workforce_records,Committee on Climate Change (CCC),60,,unmatched
+monthly_workforce_records,Commonwealth Scholarship Commission,59,,unmatched
+monthly_workforce_records,Companies House,57,companies-house,name or documented alias
+monthly_workforce_records,Competition Service,57,competition-service,name or documented alias
+monthly_workforce_records,Competition and Markets Authority,64,competition-and-markets-authority,name or documented alias
+monthly_workforce_records,Construction Industry Training Board,66,construction-industry-training-board,name or documented alias
+monthly_workforce_records,Consumer Council for Water,140,consumer-council-for-water,name or documented alias
+monthly_workforce_records,Criminal Cases Review Commission,67,criminal-cases-review-commission,name or documented alias
+monthly_workforce_records,Criminal Injuries Compensation Authority,70,criminal-injuries-compensation-authority,name or documented alias
+monthly_workforce_records,Crown Commercial Service,54,crown-commercial-service,name or documented alias
+monthly_workforce_records,Crown Commercial Services,10,,unmatched
+monthly_workforce_records,Crown Prosecution Service,27,crown-prosecution-service,name or documented alias
+monthly_workforce_records,Crown Prosecution Service Inspectorate,99,,unmatched
+monthly_workforce_records,Debt Management Office,3,,unmatched
+monthly_workforce_records,Defence Electronics and Components Agency,88,,unmatched
+monthly_workforce_records,Defence Equipment and Support,119,defence-equipment-and-support,name or documented alias
+monthly_workforce_records,Defence Science & Technology Laboratory,12,defence-science-and-technology-laboratory,name or documented alias
+monthly_workforce_records,Defence Science and Technology Laboratory,107,defence-science-and-technology-laboratory,name or documented alias
+monthly_workforce_records,Department For Transport,23,department-for-transport,name or documented alias
+monthly_workforce_records,Department for Business and Trade,23,department-for-business-and-trade,name or documented alias
+monthly_workforce_records,"Department for Business, Energy and Industrial Strategy",34,department-for-business-energy-and-industrial-strategy,name or documented alias
+monthly_workforce_records,Department for Communities and Local Government,3,,unmatched
+monthly_workforce_records,"Department for Culture, Media and Sport",38,department-for-culture-media-and-sport,name or documented alias
+monthly_workforce_records,"Department for Digital, Culture, Media and Sport",2,department-for-digital-culture-media-and-sport,name or documented alias
+monthly_workforce_records,Department for Education,70,department-for-education,name or documented alias
+monthly_workforce_records,Department for Energy Security & Net Zero (DESNZ),26,,unmatched
+monthly_workforce_records,Department for Energy Security and Net Zero,12,department-for-energy-security-and-net-zero,name or documented alias
+monthly_workforce_records,Department for Environment Food and Rural Affairs,21,department-for-environment-food-rural-affairs,name or documented alias
+monthly_workforce_records,"Department for Environment, Food and Rural Affairs",119,department-for-environment-food-rural-affairs,name or documented alias
+monthly_workforce_records,Department for International Trade,12,department-for-international-trade,name or documented alias
+monthly_workforce_records,Department for International Trade (Domestic),3,,unmatched
+monthly_workforce_records,Department for International Trade (Overseas UK Based & Locally Employed),3,,unmatched
+monthly_workforce_records,"Department for Levelling Up, Housing and Communities",30,department-for-levelling-up-housing-and-communities,name or documented alias
+monthly_workforce_records,"Department for Science, Innovation and Technology (DSIT)",1,,unmatched
+monthly_workforce_records,"Department for Science, Inovation &Technology (DSIT)",36,,unmatched
+monthly_workforce_records,"Department for Science, Inovation and Technology (DSIT)",1,,unmatched
+monthly_workforce_records,Department for Transport,47,department-for-transport,name or documented alias
+monthly_workforce_records,Department for Work and Pensions,62,department-for-work-pensions,name or documented alias
+monthly_workforce_records,Department of Health (excl agencies),8,,unmatched
+monthly_workforce_records,Department of Health and Social Care (excl agencies),60,,unmatched
+monthly_workforce_records,Department of Health and Social Care (excluding agencies),2,,unmatched
+monthly_workforce_records,Disclosure and Barring Service,65,disclosure-and-barring-service,name or documented alias
+monthly_workforce_records,Driver & Vehicle Licensing Agency,4,driver-and-vehicle-licensing-agency,name or documented alias
+monthly_workforce_records,Driver and Vehicle Licensing Agency,66,driver-and-vehicle-licensing-agency,name or documented alias
+monthly_workforce_records,Driver and Vehicle Standards Agency,66,driver-and-vehicle-standards-agency,name or documented alias
+monthly_workforce_records,Driving Standards Agency,4,driving-standards-agency,name or documented alias
+monthly_workforce_records,Ebbsfleet Development Corporation,3,ebbsfleet-development-corporation,name or documented alias
+monthly_workforce_records,Education & Skills Funding Agency,51,education-and-skills-funding-agency,name or documented alias
+monthly_workforce_records,Engineering Construction Industry Training Board,66,engineering-construction-industry-training-board,name or documented alias
+monthly_workforce_records,Environment Agency,140,environment-agency,name or documented alias
+monthly_workforce_records,Equality & Human Rights Commission,10,equality-and-human-rights-commission,name or documented alias
+monthly_workforce_records,Equality and Human Rights Commission,53,equality-and-human-rights-commission,name or documented alias
+monthly_workforce_records,Export Credits Guarantee Department,8,uk-export-finance,name or documented alias
+monthly_workforce_records,FCDO Services,60,fcdo-services,name or documented alias
+monthly_workforce_records,Fair Work Agency,4,fair-work-agency,name or documented alias
+monthly_workforce_records,Financial Reporting Council,23,financial-reporting-council,name or documented alias
+monthly_workforce_records,Food Standards Agency,64,food-standards-agency,name or documented alias
+monthly_workforce_records,"Foreign, Commonwealth & Development Office",60,foreign-commonwealth-development-office,name or documented alias
+monthly_workforce_records,Gangmasters & Labour Abuse Authority,58,gangmasters-and-labour-abuse-authority,name or documented alias
+monthly_workforce_records,Government Commercial Organisation,49,,unmatched
+monthly_workforce_records,Government Internal Audit Agency,24,government-internal-audit-agency,name or documented alias
+monthly_workforce_records,Government Legal Department,99,government-legal-department,name or documented alias
+monthly_workforce_records,Government Property Agency,64,government-property-agency,name or documented alias
+monthly_workforce_records,Great Britain - China Centre,60,great-britain-china-centre,name or documented alias
+monthly_workforce_records,HM Courts and Tribunals Service,70,hm-courts-and-tribunals-service,name or documented alias
+monthly_workforce_records,HM Land Registry,54,land-registry,name or documented alias
+monthly_workforce_records,HM Prison and Probation Service,46,hm-prison-and-probation-service,name or documented alias
+monthly_workforce_records,HM Revenue and Customs,70,hm-revenue-customs,name or documented alias
+monthly_workforce_records,HM Revenue and Customs combined total,2,,unmatched
+monthly_workforce_records,HM Treasury,24,hm-treasury,name or documented alias
+monthly_workforce_records,Health & Social Care Information Centre,11,health-and-social-care-information-centre,name or documented alias
+monthly_workforce_records,Health Education England,28,health-education-england,name or documented alias
+monthly_workforce_records,Health Research Authority,70,health-research-authority,name or documented alias
+monthly_workforce_records,Health Services Safety Investigations Body,14,health-services-safety-investigations-body,name or documented alias
+monthly_workforce_records,Health and Safety Executive,62,health-and-safety-executive,name or documented alias
+monthly_workforce_records,Health and Social Care Information Centre,1,health-and-social-care-information-centre,name or documented alias
+monthly_workforce_records,Her Majesty’s Prison & Probation Service,15,,unmatched
+monthly_workforce_records,Her Majesty’s Prison and Probation Service,9,,unmatched
+monthly_workforce_records,High Speed 2,70,,unmatched
+monthly_workforce_records,Home Office (excl agencies),65,,unmatched
+monthly_workforce_records,Homes England,64,homes-england,name or documented alias
+monthly_workforce_records,Homes and Communities Agency,4,homes-and-communities-agency,name or documented alias
+monthly_workforce_records,Housing Ombudsman Service,68,,unmatched
+monthly_workforce_records,Human Fertilisation & Embryology Authority,65,human-fertilisation-and-embryology-authority,name or documented alias
+monthly_workforce_records,Human Fertilisation and Embryology Authority,5,human-fertilisation-and-embryology-authority,name or documented alias
+monthly_workforce_records,Human Tissue Authority,70,human-tissue-authority,name or documented alias
+monthly_workforce_records,Immigration Advice Authority,22,immigration-advice-authority,name or documented alias
+monthly_workforce_records,Independent Commission for Aid Impact,60,independent-commission-for-aid-impact,name or documented alias
+monthly_workforce_records,Independent Monitoring Authority,14,,unmatched
+monthly_workforce_records,Independent Monitoring Authority for the Citizens’ Rights Agreements,53,independent-monitoring-authority-for-the-citizens-rights-agreements,name or documented alias
+monthly_workforce_records,Independent Office for Police Conduct,53,independent-office-for-police-conduct,name or documented alias
+monthly_workforce_records,Independent Police Complaints Commission,12,independent-police-complaint-commission,name or documented alias
+monthly_workforce_records,Information Commissioner's Office (ICO),38,,unmatched
+monthly_workforce_records,Insolvency Service,46,insolvency-service,name or documented alias
+monthly_workforce_records,Institute for Apprenticeships and Technical Education,53,institute-for-apprenticeships-and-technical-education,name or documented alias
+monthly_workforce_records,Joint Nature Conservation Committee,140,joint-nature-conservation-committee,name or documented alias
+monthly_workforce_records,Judicial Appointments Commission,67,judicial-appointments-commission,name or documented alias
+monthly_workforce_records,Land Registry,17,,unmatched
+monthly_workforce_records,Leasehold Advisory Service,68,leasehold-advisory-service,name or documented alias
+monthly_workforce_records,Legal Aid Agency,70,legal-aid-agency,name or documented alias
+monthly_workforce_records,Legal Services Board,67,legal-services-board,name or documented alias
+monthly_workforce_records,LocatED,17,located,name or documented alias
+monthly_workforce_records,LocatEd,46,located,name or documented alias
+monthly_workforce_records,MHS Business Servises Authority,1,,unmatched
+monthly_workforce_records,Marine Management Organisation,140,marine-management-organisation,name or documented alias
+monthly_workforce_records,Maritime & Coastguard Agency,4,maritime-and-coastguard-agency,name or documented alias
+monthly_workforce_records,Maritime and Coastguard Agency,66,maritime-and-coastguard-agency,name or documented alias
+monthly_workforce_records,Marshall Aid Commemoration Commission,60,marshall-aid-commemoration-commission,name or documented alias
+monthly_workforce_records,Medicines & Healthcare products Regulatory Agency,65,medicines-and-healthcare-products-regulatory-agency,name or documented alias
+monthly_workforce_records,Medicines and Healthcare Products Regulatory Agency,1,medicines-and-healthcare-products-regulatory-agency,name or documented alias
+monthly_workforce_records,Medicines and Healthcare products Regulatory Agency,4,medicines-and-healthcare-products-regulatory-agency,name or documented alias
+monthly_workforce_records,Met Office,72,met-office,name or documented alias
+monthly_workforce_records,Mining Remediation Authority,12,mining-remediation-authority,name or documented alias
+monthly_workforce_records,Mining Remediation Authority (MRA),9,,unmatched
+monthly_workforce_records,Ministry of Defence,119,ministry-of-defence,name or documented alias
+monthly_workforce_records,Ministry of Housing Communities and Local Government,7,ministry-of-housing-communities-local-government,name or documented alias
+monthly_workforce_records,"Ministry of Housing, Communities and Local Government",28,ministry-of-housing-communities-local-government,name or documented alias
+monthly_workforce_records,Ministry of Justice,70,ministry-of-justice,name or documented alias
+monthly_workforce_records,Money & Pensions Service,46,single-financial-guidance-body,name or documented alias
+monthly_workforce_records,Money and Pensions Service,16,single-financial-guidance-body,name or documented alias
+monthly_workforce_records,Monitor,19,monitor,name or documented alias
+monthly_workforce_records,NHS Blood & Transplant,65,nhs-blood-and-transplant,name or documented alias
+monthly_workforce_records,NHS Blood & Transport,1,,unmatched
+monthly_workforce_records,NHS Blood and Transplant,4,nhs-blood-and-transplant,name or documented alias
+monthly_workforce_records,NHS Business Services Authority,69,nhs-business-services-authority,name or documented alias
+monthly_workforce_records,NHS Counter Fraud Authority,14,nhs-counter-fraud-authority,name or documented alias
+monthly_workforce_records,NHS Digital,16,nhs-digital,name or documented alias
+monthly_workforce_records,NHS England,70,nhs-england,name or documented alias
+monthly_workforce_records,NHS Litigation Authority,17,nhs-litigation-authority,name or documented alias
+monthly_workforce_records,NHS Resolution,53,nhs-resolution,name or documented alias
+monthly_workforce_records,NHS Trust Development Authority,19,nhs-trust-development-authority,name or documented alias
+monthly_workforce_records,National Archives,18,the-national-archives,name or documented alias
+monthly_workforce_records,National Army Museum,99,national-army-museum,name or documented alias
+monthly_workforce_records,National Crime Agency,19,national-crime-agency,name or documented alias
+monthly_workforce_records,National Forest Company,126,national-forest-company,name or documented alias
+monthly_workforce_records,National Infrastructure Commission,5,national-infrastructure-commission,name or documented alias
+monthly_workforce_records,National Institute for Health and Care Excellence,70,national-institute-for-clinical-excellence,name or documented alias
+monthly_workforce_records,National Museum of the Royal Navy,98,,unmatched
+monthly_workforce_records,Natural England,140,natural-england,name or documented alias
+monthly_workforce_records,North Sea Transition Authority,12,north-sea-transition-authority,name or documented alias
+monthly_workforce_records,North Sea Transitory Authority (NSTA),26,,unmatched
+monthly_workforce_records,Northern Ireland Human Rights Commission,59,northern-ireland-human-rights-commission,name or documented alias
+monthly_workforce_records,Northern Ireland Office,55,northern-ireland-office,name or documented alias
+monthly_workforce_records,Northern Lighthouse Board,70,northern-lighthouse-board,name or documented alias
+monthly_workforce_records,Nuclear Decommissioning Authority,12,nuclear-decommissioning-authority,name or documented alias
+monthly_workforce_records,Nuclear Decommissioning Authority (NDA),60,,unmatched
+monthly_workforce_records,OFGEM,9,ofgem,name or documented alias
+monthly_workforce_records,OTHER,5,,unmatched
+monthly_workforce_records,Oak National Academy,24,oak-national-academy,name or documented alias
+monthly_workforce_records,Office for Budget Responsibility,10,office-for-budget-responsibility,name or documented alias
+monthly_workforce_records,Office for Environmental Protection,56,office-for-environmental-protection,name or documented alias
+monthly_workforce_records,Office for National Statistics,18,office-for-national-statistics,name or documented alias
+monthly_workforce_records,"Office for Standards in Education, Children's Services and Skills",64,ofsted,name or documented alias
+monthly_workforce_records,Office for Students,70,office-for-students,name or documented alias
+monthly_workforce_records,Office of Budget Responsibility,14,,unmatched
+monthly_workforce_records,Office of Gas and Electricity Market,12,,unmatched
+monthly_workforce_records,Office of Qualifications and Examinations Regulation,67,ofqual,name or documented alias
+monthly_workforce_records,Office of the Immigration Services Commissioner,43,office-of-the-immigration-services-commissioner,name or documented alias
+monthly_workforce_records,Ofwat,15,the-water-services-regulation-authority,name or documented alias
+monthly_workforce_records,Parole Board,67,parole-board,name or documented alias
+monthly_workforce_records,Passenger Focus,1,passenger-focus,name or documented alias
+monthly_workforce_records,Planning Inspectorate,68,planning-inspectorate,name or documented alias
+monthly_workforce_records,Public Health England,9,public-health-england,name or documented alias
+monthly_workforce_records,Queen Elizabeth II Conference Centre,68,queen-elizabeth-ii-conference-centre,name or documented alias
+monthly_workforce_records,Regulator of Social Housing,68,regulator-of-social-housing,name or documented alias
+monthly_workforce_records,Royal Air Force Museum,98,royal-air-force-museum,name or documented alias
+monthly_workforce_records,Royal Botanic Gardens Kew,21,,unmatched
+monthly_workforce_records,"Royal Botanic Gardens, Kew",119,,unmatched
+monthly_workforce_records,Royal Fleet Auxiliary,16,,unmatched
+monthly_workforce_records,Rural Payments Agency,140,rural-payments-agency,name or documented alias
+monthly_workforce_records,Sea Fish Industry Authority,140,,unmatched
+monthly_workforce_records,Security Industry Authority,65,security-industry-authority,name or documented alias
+monthly_workforce_records,Serious Fraud Office,38,serious-fraud-office,name or documented alias
+monthly_workforce_records,Skills England,10,skills-england,name or documented alias
+monthly_workforce_records,Social Work England,16,social-work-england,name or documented alias
+monthly_workforce_records,Standards and Testing Agency,70,standards-and-testing-agency,name or documented alias
+monthly_workforce_records,Student Loans Company Ltd,70,,unmatched
+monthly_workforce_records,Submarine Delivery Agency,19,submarine-delivery-agency,name or documented alias
+monthly_workforce_records,Teaching Regulation Agency,19,teaching-regulation-agency,name or documented alias
+monthly_workforce_records,Teaching Regulation Authority,51,,unmatched
+monthly_workforce_records,The Insolvency Service,11,insolvency-service,name or documented alias
+monthly_workforce_records,The Office for Environmental Protection,6,office-for-environmental-protection,name or documented alias
+monthly_workforce_records,The Office of the Children's Commissioner,70,office-of-the-children-s-commissioner,name or documented alias
+monthly_workforce_records,The Office of the Public Guardian,70,office-of-the-public-guardian,name or documented alias
+monthly_workforce_records,The Pensions Regulator,62,the-pensions-regulator,name or documented alias
+monthly_workforce_records,Trade Remedies Authority,23,trade-remedies-authority,name or documented alias
+monthly_workforce_records,Transport Focus,67,transport-focus,name or documented alias
+monthly_workforce_records,Transport Focus NOT Passenger Focus,1,,unmatched
+monthly_workforce_records,Trinity House,70,trinity-house,name or documented alias
+monthly_workforce_records,UK Atomic Energy Authority,12,uk-atomic-energy-authority,name or documented alias
+monthly_workforce_records,UK Export Finance,44,uk-export-finance,name or documented alias
+monthly_workforce_records,UK Government Investments,21,uk-government-investments,name or documented alias
+monthly_workforce_records,UK Health Security Agency,61,uk-health-security-agency,name or documented alias
+monthly_workforce_records,UK Hydrographic Office,119,uk-hydrographic-office,name or documented alias
+monthly_workforce_records,UK Intellectual Property Office,72,,unmatched
+monthly_workforce_records,UK Research and Innovation (UKRI),2,,unmatched
+monthly_workforce_records,UK Space Agency,67,uk-space-agency,name or documented alias
+monthly_workforce_records,UK Statistics Authority,6,uk-statistics-authority,name or documented alias
+monthly_workforce_records,UKAEA,60,uk-atomic-energy-authority,name or documented alias
+monthly_workforce_records,UKRI,70,uk-research-and-innovation,name or documented alias
+monthly_workforce_records,United Kingdom Statistics Authority,41,,unmatched
+monthly_workforce_records,Valuation Office,49,,unmatched
+monthly_workforce_records,Valuation Office Agency,16,valuation-office-agency,name or documented alias
+monthly_workforce_records,Valuation Tribunal Service,68,valuation-tribunal-service-for-england-valuation-tribunal-service,name or documented alias
+monthly_workforce_records,Vehicle Certification Agency,70,vehicle-certification-agency,name or documented alias
+monthly_workforce_records,Veterinary Medicines Directorate,140,veterinary-medicines-directorate,name or documented alias
+monthly_workforce_records,Wales Office,33,wales-office,name or documented alias
+monthly_workforce_records,Water Services Regulation Authority,7,the-water-services-regulation-authority,name or documented alias
+monthly_workforce_records,Westminster Foundation for Democracy,60,westminster-foundation-for-democracy,name or documented alias
+monthly_workforce_records,Wilton Park Executive Agency,60,,unmatched
+monthly_workforce_records,Youth Justice Board for England and Wales,67,youth-justice-board-for-england-and-wales,name or documented alias
+foi_period_records,Attorney General's Office,82,attorney-generals-office,name or documented alias
+foi_period_records,Cabinet Office,82,cabinet-office,name or documented alias
+foi_period_records,Central Office of Information,14,central-office-of-information,name or documented alias
+foi_period_records,Charity Commission,82,charity-commission,name or documented alias
+foi_period_records,Child Maintenance and Enforcement Commission,17,child-maintenance-and-enforcement-commission,name or documented alias
+foi_period_records,Communities and Local Government,28,,unmatched
+foi_period_records,Competition and Markets Authority,61,competition-and-markets-authority,name or documented alias
+foi_period_records,Crown Prosecution Service,82,crown-prosecution-service,name or documented alias
+foi_period_records,Debt Management Office,82,,unmatched
+foi_period_records,Department for Business and Trade,15,department-for-business-and-trade,name or documented alias
+foi_period_records,"Department for Business, Energy and Industrial Strategy",37,department-for-business-energy-and-industrial-strategy,name or documented alias
+foi_period_records,"Department for Business, Enterprise and Regulatory Reform",2,department-for-business-enterprise-and-regulatory-reform,name or documented alias
+foi_period_records,"Department for Business, Innovation and Skills",34,department-for-business-innovation-skills,name or documented alias
+foi_period_records,"Department for Children, Schools and Families",3,department-for-children-schools-and-families,name or documented alias
+foi_period_records,Department for Communities and Local Government,12,,unmatched
+foi_period_records,Department for Constitutional Affairs,2,department-for-constitutional-affairs,name or documented alias
+foi_period_records,"Department for Culture, Media and Sport",57,department-for-culture-media-and-sport,name or documented alias
+foi_period_records,"Department for Digital, Culture, Media and Sport",25,department-for-digital-culture-media-and-sport,name or documented alias
+foi_period_records,Department for Education,81,department-for-education,name or documented alias
+foi_period_records,Department for Education and Skills,2,department-for-education-and-skills,name or documented alias
+foi_period_records,Department for Energy Security and Net Zero,15,department-for-energy-security-and-net-zero,name or documented alias
+foi_period_records,"Department for Environment, Food and Rural Affairs",82,department-for-environment-food-rural-affairs,name or documented alias
+foi_period_records,Department for Exiting the European Union,20,department-for-exiting-the-european-union,name or documented alias
+foi_period_records,"Department for Innovation, Universities and Skills",2,department-for-innovation-universities-and-skills,name or documented alias
+foi_period_records,Department for International Development,54,department-for-international-development,name or documented alias
+foi_period_records,Department for International Trade,37,department-for-international-trade,name or documented alias
+foi_period_records,"Department for Levelling Up, Housing and Communities",15,department-for-levelling-up-housing-and-communities,name or documented alias
+foi_period_records,"Department for Science, Innovation and Technology",15,department-for-science-innovation-and-technology,name or documented alias
+foi_period_records,Department for Transport,82,department-for-transport,name or documented alias
+foi_period_records,Department for Work and Pensions,82,department-for-work-pensions,name or documented alias
+foi_period_records,Department of Energy and Climate Change,34,department-of-energy-climate-change,name or documented alias
+foi_period_records,Department of Health,40,department-of-health-and-social-care,name or documented alias
+foi_period_records,Department of Health and Social Care,42,department-of-health-and-social-care,name or documented alias
+foi_period_records,Department of Trade and Industry,2,department-of-trade-and-industry,name or documented alias
+foi_period_records,Deputy Prime Minister's Office,2,deputy-prime-ministers-office,name or documented alias
+foi_period_records,Export Credits Guarantee Department,20,uk-export-finance,name or documented alias
+foi_period_records,Food Standards Agency,82,food-standards-agency,name or documented alias
+foi_period_records,Foreign and Commonwealth Office,54,foreign-commonwealth-office,name or documented alias
+foi_period_records,"Foreign, Commonwealth and Development Office",30,foreign-commonwealth-development-office,name or documented alias
+foi_period_records,Government Equalities Office,9,government-equalities-office,name or documented alias
+foi_period_records,Government Legal Department,57,government-legal-department,name or documented alias
+foi_period_records,HM Customs and Excise,2,,unmatched
+foi_period_records,HM Land Registry,82,land-registry,name or documented alias
+foi_period_records,HM Revenue and Customs,82,hm-revenue-customs,name or documented alias
+foi_period_records,HM Treasury,82,hm-treasury,name or documented alias
+foi_period_records,Health and Safety Executive,82,health-and-safety-executive,name or documented alias
+foi_period_records,Home Office,82,home-office,name or documented alias
+foi_period_records,Inland Revenue,2,,unmatched
+foi_period_records,Legal Secretariat to the Law Officers,2,,unmatched
+foi_period_records,Ministry of Defence,82,ministry-of-defence,name or documented alias
+foi_period_records,"Ministry of Housing, Communities and Local Government",27,ministry-of-housing-communities-local-government,name or documented alias
+foi_period_records,Ministry of Justice,82,ministry-of-justice,name or documented alias
+foi_period_records,National Archives,82,the-national-archives,name or documented alias
+foi_period_records,National Savings and Investments,82,nsandi,name or documented alias
+foi_period_records,Northern Ireland Office,82,northern-ireland-office,name or documented alias
+foi_period_records,Office for National Statistics,82,office-for-national-statistics,name or documented alias
+foi_period_records,Office for Standards in Education,33,,unmatched
+foi_period_records,"Office for Standards in Education, Children's Services and Skills",49,ofsted,name or documented alias
+foi_period_records,Office of Fair Trading,21,office-of-fair-trading,name or documented alias
+foi_period_records,Office of Gas and Electricity Markets,57,ofgem,name or documented alias
+foi_period_records,Office of Gas and Electricity Markets (OFGEM),25,,unmatched
+foi_period_records,Office of Rail Regulation,25,office-of-rail-regulation,name or documented alias
+foi_period_records,Office of Rail and Road,57,office-of-rail-and-road,name or documented alias
+foi_period_records,Office of the Deputy Prime Minister,2,,unmatched
+foi_period_records,Ordnance Survey,35,ordnance-survey,name or documented alias
+foi_period_records,Privy Council Office,2,privy-council-office,name or documented alias
+foi_period_records,Royal Mint,35,royal-mint,name or documented alias
+foi_period_records,Rural Payments Agency,82,rural-payments-agency,name or documented alias
+foi_period_records,Scotland Office,82,scotland-office,name or documented alias
+foi_period_records,Serious Fraud Office,82,serious-fraud-office,name or documented alias
+foi_period_records,Treasury Solicitor's Department,25,treasury-solicitor-s-department,name or documented alias
+foi_period_records,UK Export Finance,62,uk-export-finance,name or documented alias
+foi_period_records,Wales Office,81,wales-office,name or documented alias
+foi_period_records,Water Services Regulation Authority,57,the-water-services-regulation-authority,name or documented alias
+foi_period_records,Water Services Regulation Authority (OFWAT),25,,unmatched
+project_snapshot_records,CO,13,cabinet-office,name or documented alias
+project_snapshot_records,DBT,6,department-for-business-and-trade,name or documented alias
+project_snapshot_records,DCMS,10,department-for-digital-culture-media-and-sport,name or documented alias
+project_snapshot_records,DEFRA,23,department-for-environment-food-rural-affairs,name or documented alias
+project_snapshot_records,DESNZ,40,department-for-energy-security-and-net-zero,name or documented alias
+project_snapshot_records,DFE,9,department-for-education,name or documented alias
+project_snapshot_records,DFT,16,department-for-transport,name or documented alias
+project_snapshot_records,DHSC,18,department-of-health-and-social-care,name or documented alias
+project_snapshot_records,DSIT,12,department-for-science-innovation-and-technology,name or documented alias
+project_snapshot_records,DWP,15,department-for-work-pensions,name or documented alias
+project_snapshot_records,DfE,9,department-for-education,name or documented alias
+project_snapshot_records,DfT,19,department-for-transport,name or documented alias
+project_snapshot_records,FCDO,3,foreign-commonwealth-development-office,name or documented alias
+project_snapshot_records,HMLR,2,,unmatched
+project_snapshot_records,HMRC,14,hm-revenue-customs,name or documented alias
+project_snapshot_records,HMT,2,hm-treasury,name or documented alias
+project_snapshot_records,HO,37,home-office,name or documented alias
+project_snapshot_records,MHCLG,21,ministry-of-housing-communities-local-government,name or documented alias
+project_snapshot_records,MOD,44,ministry-of-defence,name or documented alias
+project_snapshot_records,MOJ,18,ministry-of-justice,name or documented alias
+project_snapshot_records,MoD,47,ministry-of-defence,name or documented alias
+project_snapshot_records,MoJ,18,ministry-of-justice,name or documented alias
+project_snapshot_records,NCA,1,national-crime-agency,name or documented alias
+project_snapshot_records,ONS,2,office-for-national-statistics,name or documented alias
+project_snapshot_records,VOA,3,valuation-office-agency,name or documented alias
+savings_records,CO,1,cabinet-office,name or documented alias
+savings_records,DBT,1,department-for-business-and-trade,name or documented alias
+savings_records,DCMS,1,department-for-digital-culture-media-and-sport,name or documented alias
+savings_records,DEFRA,1,department-for-environment-food-rural-affairs,name or documented alias
+savings_records,DESNZ,1,department-for-energy-security-and-net-zero,name or documented alias
+savings_records,DHSC,1,department-of-health-and-social-care,name or documented alias
+savings_records,DSIT,1,department-for-science-innovation-and-technology,name or documented alias
+savings_records,DWP,1,department-for-work-pensions,name or documented alias
+savings_records,DfE,1,department-for-education,name or documented alias
+savings_records,DfT,1,department-for-transport,name or documented alias
+savings_records,FCDO,1,foreign-commonwealth-development-office,name or documented alias
+savings_records,HMRC,1,hm-revenue-customs,name or documented alias
+savings_records,HMT,1,hm-treasury,name or documented alias
+savings_records,HO,1,home-office,name or documented alias
+savings_records,MHCLG,1,ministry-of-housing-communities-local-government,name or documented alias
+savings_records,MoD,1,ministry-of-defence,name or documented alias
+savings_records,MoJ,1,ministry-of-justice,name or documented alias
+savings_records,TOTAL,1,,unmatched
+fraud_series_records,Cabinet Office,12,cabinet-office,name or documented alias
+fraud_series_records,Department for Business & Trade,6,department-for-business-and-trade,name or documented alias
+fraud_series_records,"Department for Business, Energy & Industrial Strategy",6,department-for-business-energy-and-industrial-strategy,name or documented alias
+fraud_series_records,"Department for Culture, Media & Sport",12,department-for-culture-media-and-sport,name or documented alias
+fraud_series_records,Department for Education,12,department-for-education,name or documented alias
+fraud_series_records,Department for Energy Security & Net Zero,6,department-for-energy-security-and-net-zero,name or documented alias
+fraud_series_records,"Department for Environment, Food & Rural Affairs",12,department-for-environment-food-rural-affairs,name or documented alias
+fraud_series_records,Department for International Trade,6,department-for-international-trade,name or documented alias
+fraud_series_records,"Department for Levelling Up, Housing & Communities",12,department-for-levelling-up-housing-and-communities,name or documented alias
+fraud_series_records,"Department for Science, Innovation & Technology",6,department-for-science-innovation-and-technology,name or documented alias
+fraud_series_records,Department for Transport,12,department-for-transport,name or documented alias
+fraud_series_records,Department for Work & Pensions,12,department-for-work-pensions,name or documented alias
+fraud_series_records,Department of Health & Social Care,12,department-of-health-and-social-care,name or documented alias
+fraud_series_records,"Foreign, Commonwealth & Development Office",12,foreign-commonwealth-development-office,name or documented alias
+fraud_series_records,HM Revenue & Customs,12,hm-revenue-customs,name or documented alias
+fraud_series_records,HM Treasury,12,hm-treasury,name or documented alias
+fraud_series_records,Home Office,12,home-office,name or documented alias
+fraud_series_records,Ministry of Defence,10,ministry-of-defence,name or documented alias
+fraud_series_records,Ministry of Defence [footnote 8],2,,unmatched
+fraud_series_records,Ministry of Justice,12,ministry-of-justice,name or documented alias
+fraud_series_records,Total,12,,unmatched
+fraud_series_records,UK Export Finance,6,uk-export-finance,name or documented alias
+regional_spending_records,Armed Forces Pension and Compensation Schemes,65,,unmatched
+regional_spending_records,Cabinet Office,665,cabinet-office,name or documented alias
+regional_spending_records,Cabinet Office: Civil Superannuation,130,,unmatched
+regional_spending_records,Central Exchequer (BOE),5,,unmatched
+regional_spending_records,Central Exchequer (CG),30,,unmatched
+regional_spending_records,Central Exchequer (LG),5,,unmatched
+regional_spending_records,Central Exchequer (PC),5,,unmatched
+regional_spending_records,Central Exchequer (PSP),5,,unmatched
+regional_spending_records,Charity Commission,130,charity-commission,name or documented alias
+regional_spending_records,Competition and Markets Authority,130,competition-and-markets-authority,name or documented alias
+regional_spending_records,Crown Estate Office,65,,unmatched
+regional_spending_records,Crown Prosecution Service,260,crown-prosecution-service,name or documented alias
+regional_spending_records,Department for Business and Trade,3645,department-for-business-and-trade,name or documented alias
+regional_spending_records,"Department for Culture, Media and Sport",6790,department-for-culture-media-and-sport,name or documented alias
+regional_spending_records,Department for Education,10205,department-for-education,name or documented alias
+regional_spending_records,Department for Energy Security and Net Zero,5985,department-for-energy-security-and-net-zero,name or documented alias
+regional_spending_records,"Department for Environment, Food and Rural Affairs",10140,department-for-environment-food-rural-affairs,name or documented alias
+regional_spending_records,"Department for Science, Innovation and Technology",4840,department-for-science-innovation-and-technology,name or documented alias
+regional_spending_records,Department for Transport,10795,department-for-transport,name or documented alias
+regional_spending_records,Department for Work and Pensions,4760,department-for-work-pensions,name or documented alias
+regional_spending_records,Department of Health and Social Care,3575,department-of-health-and-social-care,name or documented alias
+regional_spending_records,Electoral Commission,135,the-electoral-commission,name or documented alias
+regional_spending_records,Export Credits Guarantee Department,260,uk-export-finance,name or documented alias
+regional_spending_records,Food Standards Agency,195,food-standards-agency,name or documented alias
+regional_spending_records,"Foreign, Commonwealth and Development Office",440,foreign-commonwealth-development-office,name or documented alias
+regional_spending_records,"Foreign, Commonwealth and Development Office: Overseas Superannuation",5,,unmatched
+regional_spending_records,Government Actuary’s Department,15,government-actuarys-department,name or documented alias
+regional_spending_records,HM Land Registry,130,land-registry,name or documented alias
+regional_spending_records,HM Procurator General and Treasury Solicitor,390,government-legal-department,name or documented alias
+regional_spending_records,HM Revenue and Customs,2270,hm-revenue-customs,name or documented alias
+regional_spending_records,HM Treasury,695,hm-treasury,name or documented alias
+regional_spending_records,Home Office,2130,home-office,name or documented alias
+regional_spending_records,House of Commons: Administration,130,,unmatched
+regional_spending_records,House of Commons: Members,65,,unmatched
+regional_spending_records,House of Lords,260,,unmatched
+regional_spending_records,Independent Parliamentary Standards Authority,15,independent-parliamentary-standards-authority,name or documented alias
+regional_spending_records,Local Government Boundary Commission for England,130,,unmatched
+regional_spending_records,Local Government England,2990,,unmatched
+regional_spending_records,Local Government Northern Ireland,70,,unmatched
+regional_spending_records,Local Government Scotland,285,,unmatched
+regional_spending_records,Local Government Wales,295,,unmatched
+regional_spending_records,Ministry of Defence,675,ministry-of-defence,name or documented alias
+regional_spending_records,"Ministry of Housing, Communities and Local Government",21740,ministry-of-housing-communities-local-government,name or documented alias
+regional_spending_records,Ministry of Justice,3055,ministry-of-justice,name or documented alias
+regional_spending_records,Ministry of Justice: Judicial Pensions Scheme,65,,unmatched
+regional_spending_records,National Audit Office,130,,unmatched
+regional_spending_records,National Crime Agency,10,national-crime-agency,name or documented alias
+regional_spending_records,National Health Service Pension Scheme,65,,unmatched
+regional_spending_records,National Savings and Investments,10,nsandi,name or documented alias
+regional_spending_records,Northern Ireland Executive,880,northern-ireland-executive,name or documented alias
+regional_spending_records,Northern Ireland Office,45,northern-ireland-office,name or documented alias
+regional_spending_records,"Office for Standards In Education, Children's Services and Skills",130,ofsted,name or documented alias
+regional_spending_records,Office of Gas and Electricity Markets,390,ofgem,name or documented alias
+regional_spending_records,Office of Qualifications and Examinations Regulation,130,ofqual,name or documented alias
+regional_spending_records,Office of Rail and Road,325,office-of-rail-and-road,name or documented alias
+regional_spending_records,Office of the Parliamentary Commissioner for Administration and the Health Service Commissioner for England,10,,unmatched
+regional_spending_records,Parliamentary Works Grant,10,,unmatched
+regional_spending_records,Royal Mail Statutory Pension Scheme,65,,unmatched
+regional_spending_records,Scotland Office and Office of the Advocate General,20,,unmatched
+regional_spending_records,Scottish Government,1550,the-scottish-government,name or documented alias
+regional_spending_records,Security and Intelligence Agencies,10,,unmatched
+regional_spending_records,Serious Fraud Office,130,serious-fraud-office,name or documented alias
+regional_spending_records,Teachers' Pension Scheme (England and Wales),260,,unmatched
+regional_spending_records,The National Archives,130,the-national-archives,name or documented alias
+regional_spending_records,The Statistics Board,130,uk-statistics-authority,name or documented alias
+regional_spending_records,United Kingdom Atomic Energy Authority Pension Schemes,65,,unmatched
+regional_spending_records,United Kingdom Supreme Court,10,supreme-court-of-the-united-kingdom,name or documented alias
+regional_spending_records,Wales Office,10,wales-office,name or documented alias
+regional_spending_records,Water Services Regulation Authority,130,the-water-services-regulation-authority,name or documented alias
+regional_spending_records,Welsh Government,1005,welsh-government,name or documented alias
+treasury_group_records,ARMED FORCES PENSION AND COMPENSATION SCHEMES (GROUP),101,,unmatched
+treasury_group_records,CABINET OFFICE (GROUP),3579,cabinet-office,name or documented alias
+treasury_group_records,CABINET OFFICE: CIVIL SUPERANNUATION (GROUP),131,,unmatched
+treasury_group_records,CHARITY COMMISSION (GROUP),58,charity-commission,name or documented alias
+treasury_group_records,COMPETITION AND MARKETS AUTHORITY (GROUP),132,competition-and-markets-authority,name or documented alias
+treasury_group_records,CROWN ESTATE OFFICE (GROUP),6,,unmatched
+treasury_group_records,CROWN PROSECUTION SERVICE (GROUP),525,crown-prosecution-service,name or documented alias
+treasury_group_records,"DEPARTMENT FOR BUSINESS, INNOVATION, SCIENCE AND TRADE (GROUP)",17125,department-for-business-innovation-science-and-trade,name or documented alias
+treasury_group_records,"DEPARTMENT FOR DIGITAL, CULTURE, MEDIA AND SPORT (GROUP)",10600,department-for-digital-culture-media-and-sport,name or documented alias
+treasury_group_records,DEPARTMENT FOR EDUCATION (GROUP),12482,department-for-education,name or documented alias
+treasury_group_records,DEPARTMENT FOR ENERGY SECURITY AND NET ZERO (GROUP),7086,department-for-energy-security-and-net-zero,name or documented alias
+treasury_group_records,"DEPARTMENT FOR ENVIRONMENT, FOOD AND RURAL AFFAIRS (GROUP)",37971,department-for-environment-food-rural-affairs,name or documented alias
+treasury_group_records,"DEPARTMENT FOR SCIENCE, INNOVATION AND TECHNOLOGY (GROUP)",14036,department-for-science-innovation-and-technology,name or documented alias
+treasury_group_records,DEPARTMENT FOR TRANSPORT (GROUP),7840,department-for-transport,name or documented alias
+treasury_group_records,DEPARTMENT FOR WORK AND PENSIONS (GROUP),6797,department-for-work-pensions,name or documented alias
+treasury_group_records,DEPARTMENT OF HEALTH (GROUP),7398,department-of-health-and-social-care,name or documented alias
+treasury_group_records,ELECTORAL COMMISSION (GROUP),196,the-electoral-commission,name or documented alias
+treasury_group_records,EXPORT CREDITS GUARANTEE DEPARTMENT (GROUP),261,uk-export-finance,name or documented alias
+treasury_group_records,FOOD STANDARDS AGENCY (GROUP),360,food-standards-agency,name or documented alias
+treasury_group_records,"FOREIGN, COMMONWEALTH AND DEVELOPMENT OFFICE (GROUP)",1332,foreign-commonwealth-development-office,name or documented alias
+treasury_group_records,"FOREIGN, COMMONWEALTH AND DEVELOPMENT OFFICE: OVERSEAS SUPERANNUATION (GROUP)",36,,unmatched
+treasury_group_records,GOVERNMENT ACTUARY'S DEPARTMENT (GROUP),112,government-actuarys-department,name or documented alias
+treasury_group_records,HM LAND REGISTRY (GROUP),290,land-registry,name or documented alias
+treasury_group_records,HM PROCURATOR GENERAL AND TREASURY SOLICITOR (GROUP),586,government-legal-department,name or documented alias
+treasury_group_records,HM REVENUE AND CUSTOMS (GROUP),1344,hm-revenue-customs,name or documented alias
+treasury_group_records,HM TREASURY (GROUP),1607,hm-treasury,name or documented alias
+treasury_group_records,HMT CENTRAL EXCHEQUER (GROUP),15,,unmatched
+treasury_group_records,HOME OFFICE (GROUP),10195,home-office,name or documented alias
+treasury_group_records,HOUSE OF COMMONS: ADMINISTRATION (GROUP),316,,unmatched
+treasury_group_records,HOUSE OF COMMONS: MEMBERS (GROUP),42,,unmatched
+treasury_group_records,HOUSE OF LORDS (GROUP),201,,unmatched
+treasury_group_records,INDEPENDENT PARLIAMENTARY STANDARDS AUTHORITY (GROUP),126,independent-parliamentary-standards-authority,name or documented alias
+treasury_group_records,LOCAL GOVERNMENT BOUNDARY COMMISSION FOR ENGLAND (GROUP),45,,unmatched
+treasury_group_records,LOCAL GOVERNMENT ENGLAND (GROUP),1876,,unmatched
+treasury_group_records,LOCAL GOVERNMENT NORTHERN IRELAND (GROUP),287,,unmatched
+treasury_group_records,LOCAL GOVERNMENT SCOTLAND (GROUP),1299,,unmatched
+treasury_group_records,LOCAL GOVERNMENT WALES (GROUP),1569,,unmatched
+treasury_group_records,MINISTRY OF DEFENCE (GROUP),1864,ministry-of-defence,name or documented alias
+treasury_group_records,"MINISTRY OF HOUSING, COMMUNITIES AND LOCAL GOVERNMENT (GROUP)",8494,ministry-of-housing-communities-local-government,name or documented alias
+treasury_group_records,MINISTRY OF JUSTICE (GROUP),7480,ministry-of-justice,name or documented alias
+treasury_group_records,MINISTRY OF JUSTICE: JUDICIAL PENSIONS SCHEME (GROUP),88,,unmatched
+treasury_group_records,NATIONAL AUDIT OFFICE (GROUP),100,,unmatched
+treasury_group_records,NATIONAL CRIME AGENCY (GROUP),370,national-crime-agency,name or documented alias
+treasury_group_records,NATIONAL HEALTH SERVICE PENSION SCHEME (GROUP),126,,unmatched
+treasury_group_records,NATIONAL SAVINGS AND INVESTMENTS (GROUP),124,nsandi,name or documented alias
+treasury_group_records,NORTHERN IRELAND EXECUTIVE (GROUP),8157,northern-ireland-executive,name or documented alias
+treasury_group_records,NORTHERN IRELAND OFFICE (GROUP),193,northern-ireland-office,name or documented alias
+treasury_group_records,"OFFICE FOR STANDARDS IN EDUCATION, CHILDREN'S SERVICES AND SKILLS (GROUP)",446,ofsted,name or documented alias
+treasury_group_records,OFFICE OF GAS AND ELECTRICITY MARKETS (GROUP),293,ofgem,name or documented alias
+treasury_group_records,OFFICE OF QUALIFICATIONS AND EXAMINATIONS REGULATION (GROUP),226,ofqual,name or documented alias
+treasury_group_records,OFFICE OF RAIL AND ROAD (GROUP),767,office-of-rail-and-road,name or documented alias
+treasury_group_records,OFFICE OF THE PARLIAMENTARY COMMISSIONER FOR ADMINISTRATION AND THE HEALTH SERVICE COMMISSIONER FOR ENGLAND (GROUP),242,,unmatched
+treasury_group_records,PARLIAMENTARY WORKS GRANT (GROUP),13,,unmatched
+treasury_group_records,ROYAL MAIL STATUTORY PENSION SCHEME (GROUP),16,,unmatched
+treasury_group_records,SCOTLAND OFFICE AND OFFICE OF THE ADVOCATE GENERAL (GROUP),80,,unmatched
+treasury_group_records,SCOTTISH GOVERNMENT (GROUP),3683,the-scottish-government,name or documented alias
+treasury_group_records,SERIOUS FRAUD OFFICE (GROUP),339,serious-fraud-office,name or documented alias
+treasury_group_records,TEACHERS' PENSION SCHEME (ENGLAND AND WALES) (GROUP),122,,unmatched
+treasury_group_records,THE NATIONAL ARCHIVES (GROUP),398,the-national-archives,name or documented alias
+treasury_group_records,THE STATISTICS BOARD (GROUP),71,uk-statistics-authority,name or documented alias
+treasury_group_records,UNITED KINGDOM ATOMIC ENERGY AUTHORITY PENSION SCHEMES (GROUP),131,,unmatched
+treasury_group_records,UNITED KINGDOM SUPREME COURT (GROUP),69,supreme-court-of-the-united-kingdom,name or documented alias
+treasury_group_records,WALES OFFICE (GROUP),81,wales-office,name or documented alias
+treasury_group_records,WATER SERVICES REGULATION AUTHORITY (GROUP),376,the-water-services-regulation-authority,name or documented alias
+treasury_group_records,WELSH ASSEMBLY GOVERNMENT (GROUP),12444,welsh-government,name or documented alias

@@ -1,0 +1,47 @@
+govuk_slug,name,type,directory_status,linked_accounts_publications_as_publisher,civil_service_grade_records,monthly_workforce_records,foi_period_records,project_snapshot_records,savings_records,fraud_series_records,regional_spending_records,treasury_group_records,directory_url
+attorney-generals-office,Attorney General's Office,Ministerial department,live,12,165,99,82,0,0,0,0,0,https://www.gov.uk/government/organisations/attorney-generals-office
+cabinet-office,Cabinet Office,Ministerial department,live,128,165,64,82,13,1,12,665,3579,https://www.gov.uk/government/organisations/cabinet-office
+charity-commission,The Charity Commission,Non-ministerial department,live,40,165,62,82,0,0,0,130,58,https://www.gov.uk/government/organisations/charity-commission
+competition-and-markets-authority,Competition and Markets Authority,Non-ministerial department,live,29,165,64,61,0,0,0,130,132,https://www.gov.uk/government/organisations/competition-and-markets-authority
+crown-prosecution-service,Crown Prosecution Service,Non-ministerial department,exempt,17,165,27,82,0,0,0,260,525,https://www.gov.uk/government/organisations/crown-prosecution-service
+department-for-business-innovation-science-and-trade,"Department for Business, Innovation, Science and Trade",Ministerial department,live,1,0,0,0,0,0,0,0,17125,https://www.gov.uk/government/organisations/department-for-business-innovation-science-and-trade
+department-for-digital-culture-media-and-sport,"Department for Digital, Culture, Media and Sport",Ministerial department,live,1,81,2,25,10,1,0,0,10600,https://www.gov.uk/government/organisations/department-for-digital-culture-media-and-sport
+department-for-education,Department for Education,Ministerial department,live,62,165,70,81,18,1,12,10205,12482,https://www.gov.uk/government/organisations/department-for-education
+department-for-energy-security-and-net-zero,Department for Energy Security and Net Zero,Ministerial department,live,17,63,12,15,40,1,6,5985,7086,https://www.gov.uk/government/organisations/department-for-energy-security-and-net-zero
+department-for-environment-food-rural-affairs,"Department for Environment, Food & Rural Affairs",Ministerial department,live,93,165,140,82,23,1,12,10140,37971,https://www.gov.uk/government/organisations/department-for-environment-food-rural-affairs
+department-for-transport,Department for Transport,Ministerial department,live,145,158,70,82,35,1,12,10795,7840,https://www.gov.uk/government/organisations/department-for-transport
+department-for-work-pensions,Department for Work and Pensions,Ministerial department,live,100,165,62,82,15,1,12,4760,6797,https://www.gov.uk/government/organisations/department-for-work-pensions
+department-of-health-and-social-care,Department of Health and Social Care,Ministerial department,live,131,165,0,82,18,1,12,3575,7398,https://www.gov.uk/government/organisations/department-of-health-and-social-care
+food-standards-agency,Food Standards Agency,Non-ministerial department,live,15,165,64,82,0,0,0,195,360,https://www.gov.uk/government/organisations/food-standards-agency
+foreign-commonwealth-development-office,"Foreign, Commonwealth & Development Office",Ministerial department,live,55,125,60,30,3,1,12,440,1332,https://www.gov.uk/government/organisations/foreign-commonwealth-development-office
+forestry-commission,Forestry Commission,Non-ministerial department,live,26,0,0,0,0,0,0,0,0,https://www.gov.uk/government/organisations/forestry-commission
+government-actuarys-department,Government Actuary's Department,Non-ministerial department,live,20,165,0,0,0,0,0,15,112,https://www.gov.uk/government/organisations/government-actuarys-department
+government-legal-department,Government Legal Department,Non-ministerial department,live,18,165,99,57,0,0,0,390,586,https://www.gov.uk/government/organisations/government-legal-department
+hm-revenue-customs,HM Revenue & Customs,Non-ministerial department,live,77,165,70,82,14,1,12,2270,1344,https://www.gov.uk/government/organisations/hm-revenue-customs
+hm-treasury,HM Treasury,Ministerial department,live,295,165,24,82,2,1,12,695,1607,https://www.gov.uk/government/organisations/hm-treasury
+home-office,Home Office,Ministerial department,live,92,145,0,82,37,1,12,2130,10195,https://www.gov.uk/government/organisations/home-office
+land-registry,HM Land Registry,Non-ministerial department,live,17,165,54,82,0,0,0,130,290,https://www.gov.uk/government/organisations/land-registry
+ministry-of-defence,Ministry of Defence,Ministerial department,live,114,165,119,82,91,1,10,675,1864,https://www.gov.uk/government/organisations/ministry-of-defence
+ministry-of-housing-communities-local-government,"Ministry of Housing, Communities and Local Government",Ministerial department,live,8,102,35,27,21,1,0,21740,8494,https://www.gov.uk/government/organisations/ministry-of-housing-communities-local-government
+ministry-of-justice,Ministry of Justice,Ministerial department,live,137,165,70,82,36,1,12,3055,7480,https://www.gov.uk/government/organisations/ministry-of-justice
+national-crime-agency,National Crime Agency,Non-ministerial department,exempt,8,165,19,0,1,0,0,10,370,https://www.gov.uk/government/organisations/national-crime-agency
+northern-ireland-executive,Northern Ireland Executive,Devolved government,exempt,0,0,0,0,0,0,0,880,8157,https://www.gov.uk/government/organisations/northern-ireland-executive
+northern-ireland-office,Northern Ireland Office,Ministerial department,live,83,165,55,82,0,0,0,45,193,https://www.gov.uk/government/organisations/northern-ireland-office
+nsandi,National Savings and Investments,Non-ministerial department,exempt,16,165,0,82,0,0,0,10,124,https://www.gov.uk/government/organisations/nsandi
+office-of-rail-and-road,Office of Rail and Road,Non-ministerial department,exempt,12,165,0,57,0,0,0,325,767,https://www.gov.uk/government/organisations/office-of-rail-and-road
+office-of-the-advocate-general-for-scotland,Office of the Advocate General for Scotland,Ministerial department,live,15,0,0,0,0,0,0,0,0,https://www.gov.uk/government/organisations/office-of-the-advocate-general-for-scotland
+office-of-the-leader-of-the-house-of-lords,Office of the Leader of the House of Lords,Ministerial department,live,0,0,0,0,0,0,0,0,0,https://www.gov.uk/government/organisations/office-of-the-leader-of-the-house-of-lords
+ofgem,Ofgem,Non-ministerial department,exempt,17,165,9,57,0,0,0,390,293,https://www.gov.uk/government/organisations/ofgem
+ofqual,Ofqual,Non-ministerial department,live,24,165,67,0,0,0,0,130,226,https://www.gov.uk/government/organisations/ofqual
+ofsted,Ofsted,Non-ministerial department,live,44,165,64,49,0,0,0,130,446,https://www.gov.uk/government/organisations/ofsted
+scotland-office,Scotland Office,Ministerial department,live,6,0,0,82,0,0,0,0,0,https://www.gov.uk/government/organisations/scotland-office
+serious-fraud-office,Serious Fraud Office,Non-ministerial department,live,11,165,38,82,0,0,0,130,339,https://www.gov.uk/government/organisations/serious-fraud-office
+supreme-court-of-the-united-kingdom,Supreme Court of the United Kingdom,Non-ministerial department,exempt,13,165,0,0,0,0,0,10,69,https://www.gov.uk/government/organisations/supreme-court-of-the-united-kingdom
+the-national-archives,The National Archives,Non-ministerial department,exempt,16,165,18,82,0,0,0,130,398,https://www.gov.uk/government/organisations/the-national-archives
+the-office-of-the-leader-of-the-house-of-commons,Office of the Leader of the House of Commons,Ministerial department,live,0,0,0,0,0,0,0,0,0,https://www.gov.uk/government/organisations/the-office-of-the-leader-of-the-house-of-commons
+the-scottish-government,The Scottish Government,Devolved government,exempt,7,165,0,0,0,0,0,1550,3683,https://www.gov.uk/government/organisations/the-scottish-government
+the-water-services-regulation-authority,Ofwat,Non-ministerial department,exempt,14,165,22,57,0,0,0,130,376,https://www.gov.uk/government/organisations/the-water-services-regulation-authority
+uk-export-finance,UK Export Finance,Ministerial department,live,26,165,52,82,0,0,6,260,261,https://www.gov.uk/government/organisations/uk-export-finance
+uk-statistics-authority,UK Statistics Authority,Non-ministerial department,exempt,5,105,6,0,0,0,0,130,71,https://www.gov.uk/government/organisations/uk-statistics-authority
+wales-office,Wales Office,Ministerial department,live,2,60,33,81,0,0,0,10,81,https://www.gov.uk/government/organisations/wales-office
+welsh-government,Welsh Government,Devolved government,exempt,4,165,0,0,0,0,0,1005,12444,https://www.gov.uk/government/organisations/welsh-government
