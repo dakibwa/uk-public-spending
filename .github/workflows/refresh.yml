@@ -4,10 +4,14 @@ on:
     - cron: '23 4 * * 1'
   workflow_dispatch:
     inputs:
-      refresh_sources:
-        description: Collect new evidence and publish a dated release
-        type: boolean
-        default: false
+      mode:
+        description: Verify the checkout, publish its checked dataset, or collect a fresh edition
+        type: choice
+        default: verify
+        options:
+          - verify
+          - publish_checkout
+          - refresh
 permissions:
   contents: write
 concurrency:
@@ -29,7 +33,7 @@ jobs:
           sudo apt-get -qq update
           sudo apt-get -qq install poppler-utils
       - name: Look for new evidence
-        if: github.event_name == 'schedule' || inputs.refresh_sources
+        if: github.event_name == 'schedule' || inputs.mode == 'refresh'
         run: |
           day=$(date -u +%F)
           python scripts/discovery.py --as-of "$day"
@@ -50,20 +54,27 @@ jobs:
           python scripts/database.py --output "$RELEASE_DIR/uk-public-spending.sqlite" --gzip
           python scripts/verify.py "$RELEASE_DIR/uk-public-spending.sqlite"
       - name: Publish checked release
-        if: github.event_name == 'schedule' || inputs.refresh_sources
+        if: github.event_name == 'schedule' || inputs.mode == 'refresh' || inputs.mode == 'publish_checkout'
         env:
           GH_TOKEN: ${{ github.token }}
+          RELEASE_MODE: ${{ inputs.mode }}
         run: |
           python scripts/package_release.py "$RELEASE_DIR"
           cd "$RELEASE_DIR"
           sha256sum --check SHA256SUMS
           day=$(date -u +%F)
           tag="data-$day-run-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          if [ "$RELEASE_MODE" = publish_checkout ]; then
+            day=$(awk -F, 'NR==2 {print $4}' "$GITHUB_WORKSPACE/data/discovery-counts.csv")
+            tag="data-$day"
+          fi
           gh release create "$tag" uk-public-spending.sqlite.gz uk-public-spending-csv.tar.gz investigation-leads.csv SHA256SUMS --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "UK public spending evidence · $day" --notes "Checked SQLite, CSV tables and a spreadsheet of investigation leads. The full CSV archive includes source and table checksums." --latest
           cd "$GITHUB_WORKSPACE"
           printf 'published_utc,release\n%s,https://github.com/%s/releases/tag/%s\n' "$day" "$GITHUB_REPOSITORY" "$tag" > latest-release.csv
           git config user.name github-actions
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add latest-release.csv
-          git commit -m "Record the $day public data release"
-          git push origin HEAD:main
+          if ! git diff --cached --quiet; then
+            git commit -m "Record the $day public data release"
+            git push origin HEAD:main
+          fi
