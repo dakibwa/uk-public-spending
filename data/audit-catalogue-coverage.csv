@@ -1,0 +1,10 @@
+publisher,coverage_unit,listed_records,text_examined,passages_with_wording_and_amount,coverage_detail
+Audit Scotland,publication URLs in all advertised XML sitemaps,5707,0,0,English publication paths. The title is derived from the URL. Publication dates and report text require the linked source.
+Audit Wales,all linked catalogue pages,2330,0,0,235 paginated listing pages. Duplicate publication URLs collapsed. The individual report text is available at the source.
+National Audit Office,briefing,121,105,0,Published WordPress REST records. Text screening covers the API content field; downloads are linked where the field exposes them.
+National Audit Office,insight,200,199,3,Published WordPress REST records. Text screening covers the API content field; downloads are linked where the field exposes them.
+National Audit Office,overview,280,280,1,Published WordPress REST records. Text screening covers the API content field; downloads are linked where the field exposes them.
+National Audit Office,report,2793,2127,122,Published WordPress REST records. Text screening covers the API content field; downloads are linked where the field exposes them.
+Northern Ireland Audit Office,all linked catalogue pages,533,0,0,27 paginated listing pages. Duplicate publication URLs collapsed. The individual report text is available at the source.
+Public Accounts Committee,all committee publications in modern API,4531,222,10,"Reports, Treasury responses and correspondence by Committee ID 127. 325 report HTML landing pages selected. Older multipage reports may expose only their contents on that page."
+Public Accounts Committee,legacy session links,13,0,0,Session indexes for the pre-API archive; each link may contain multiple reports.
