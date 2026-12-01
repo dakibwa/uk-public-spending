@@ -5,13 +5,18 @@ import hashlib
 import io
 import json
 import os
+import random
 import re
 import shutil
 import tempfile
+import threading
 import time
 from contextlib import contextmanager
+from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 from urllib.error import HTTPError, URLError
+from urllib.parse import urlparse
 from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -20,6 +25,47 @@ CACHE = Path(os.environ.get("UK_SPENDING_CACHE", ROOT / ".cache"))
 GOV = "https://www.gov.uk"
 csv.field_size_limit(64 * 1024 * 1024)
 
+_HOST_LOCK = threading.Lock()
+_HOST_NEXT = {}
+_MIN_HOST_GAP = 0.15
+_MAX_ATTEMPTS = 8
+
+
+def _wait_for_host(host):
+    with _HOST_LOCK:
+        now = time.monotonic()
+        target = max(now, _HOST_NEXT.get(host, 0.0))
+        _HOST_NEXT[host] = target + _MIN_HOST_GAP
+    wait = target - now
+    if wait > 0:
+        time.sleep(wait)
+
+
+def _backoff_host(host, delay):
+    until = time.monotonic() + delay
+    with _HOST_LOCK:
+        if until > _HOST_NEXT.get(host, 0.0):
+            _HOST_NEXT[host] = until
+
+
+def _retry_delay(exc, attempt):
+    if isinstance(exc, HTTPError) and exc.headers:
+        retry = (exc.headers.get("Retry-After") or "").strip()
+        if retry.isdigit():
+            return max(1.0, float(retry)) + random.uniform(0.25, 1.0)
+        if retry:
+            try:
+                when = parsedate_to_datetime(retry)
+                if when.tzinfo is None:
+                    when = when.replace(tzinfo=timezone.utc)
+                seconds = (when - datetime.now(timezone.utc)).total_seconds()
+                if seconds > 0:
+                    return seconds + random.uniform(0.25, 1.0)
+            except (TypeError, ValueError):
+                pass
+    base = min(60.0, float(2 ** (attempt + 1)))
+    return base + random.uniform(0.5, 2.0)
+
 
 def fetch(url):
     """Cache public responses for a consistent build. Use a fresh cache to update."""
@@ -27,7 +73,11 @@ def fetch(url):
     path = CACHE / hashlib.sha256(url.encode()).hexdigest()
     if path.exists():
         return path
-    for attempt in range(5):
+    host = urlparse(url).netloc.lower()
+    for attempt in range(_MAX_ATTEMPTS):
+        if path.exists():
+            return path
+        _wait_for_host(host)
         try:
             req = Request(url, headers={"User-Agent": "UK-Public-Spending research/1.0"})
             with tempfile.NamedTemporaryFile(dir=CACHE, delete=False) as tmp:
@@ -41,10 +91,14 @@ def fetch(url):
                     temp.unlink(missing_ok=True)
             break
         except (HTTPError, URLError, TimeoutError, ConnectionError) as exc:
-            if attempt == 4 or isinstance(exc, HTTPError) and exc.code not in {408, 429, 500, 502, 503, 504}:
+            retryable = not isinstance(exc, HTTPError) or exc.code in {408, 429, 500, 502, 503, 504}
+            if attempt == _MAX_ATTEMPTS - 1 or not retryable:
                 raise
-            retry = exc.headers.get("Retry-After", "") if isinstance(exc, HTTPError) else ""
-            time.sleep(int(retry) if retry.isdigit() else 2 ** (attempt + 1))
+            delay = _retry_delay(exc, attempt)
+            if isinstance(exc, HTTPError) and exc.code in {429, 503}:
+                _backoff_host(host, delay)
+            else:
+                time.sleep(delay)
     return path
 
 
